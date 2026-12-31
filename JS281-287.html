@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<title>JavaScript 281-287</title>
+	</head>
+	<body>
+		<script>
+			// 281.1
+			let arr_281_1 = [1, 4, 9, 16];
+			let result_281_1 = arr_281_1.map(Math.sqrt);
+			console.log(result_281_1);
+		</script>
+
+		<script>
+			// 281.2
+			console.log(['a', 'b', 'c'].map((elem_281_2) => elem_281_2 + '!'));
+		</script>
+
+		<script>
+			// 281.3
+			console.log(['abc', 'def'].map((elem_281_3) => elem_281_3.split('').reverse().join('')));
+		</script>
+
+		<script>
+			// 281.4
+			let arr_281_4 = ['123', '456', '789'];
+			console.log(arr_281_4.map((elem_281_4) => elem_281_4.split('').map(Number)));
+		</script>
+
+		<script>
+			// 281.5
+			let arr_281_5 = [1, 2, 3, 4];
+			console.log(arr_281_5.map((elem_281_5, index_281_5) => elem_281_5 * index_281_5));
+		</script>
+
+		<script>
+			// 282.1
+			let sum_282_1 = 0;
+			[1, 2, 3, 4].forEach((elem_282_1) => (sum_282_1 += elem_282_1 ** 2));
+			console.log(sum_282_1);
+		</script>
+
+		<script>
+			// 283.1
+			console.log([-2, 0, 3, -4].filter((elem_283_1) => elem_283_1 > 0));
+		</script>
+
+		<script>
+			// 283.2
+			console.log([-2, 0, 3, -4].filter((elem_283_2) => elem_283_2 < 0));
+		</script>
+
+		<script>
+			// 283.3
+			console.log([-2, 0, 3, 7, 12].filter((elem_283_3) => elem_283_3 > 0 && elem_283_3 < 10));
+		</script>
+
+		<script>
+			// 283.4
+			console.log(['hello', 'javascript', 'hi'].filter((elem_283_4) => elem_283_4.length > 5));
+		</script>
+
+		<script>
+			// 283.5
+			console.log([10, 20, 5, 15].filter((elem_283_5, index_283_5) => elem_283_5 * index_283_5 < 30));
+		</script>
+
+		<script>
+			// 283.6
+			console.log([1, 2, [3, 4], 5, [6, 7]].filter((elem_283_6) => !Array.isArray(elem_283_6)));
+		</script>
+
+		<script>
+			// 284.1
+			console.log([1, 2, 3].every((elem_284_1) => elem_284_1 > 0));
+		</script>
+
+		<script>
+			// 284.2
+			console.log([1, 2, 3].every((elem_284_2, index_284_2) => elem_284_2 * index_284_2 < 30));
+		</script>
+
+		<script>
+			// 285.1
+			console.log([-2, 0, 3].some((elem_285_1) => elem_285_1 > 0));
+		</script>
+
+		<script>
+			// 285.2
+			console.log([10, 20, 16].some((elem_285_2, index_285_2) => elem_285_2 * index_285_2 > 30));
+		</script>
+	</body>
+</html>

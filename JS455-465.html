@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>JavaScript 455-465</title></head>
+<body>
+<section id="task_455_1">
+	<h2>455.1</h2>
+	<ol id="list_455_1"></ol>
+</section>
+<script>
+// 455.1
+let li_455_1=document.createElement('li');li_455_1.textContent='item';document.querySelector('#list_455_1').append(li_455_1);
+</script>
+
+<section id="task_455_2">
+	<h2>455.2</h2>
+	<ol id="list_455_2"></ol><button id="button_455_2">add</button>
+</section>
+<script>
+// 455.2
+document.querySelector('#button_455_2').onclick=()=>{let li_455_2=document.createElement('li');li_455_2.textContent='item';document.querySelector('#list_455_2').append(li_455_2);};
+</script>
+
+<section id="task_456_1">
+	<h2>456.1</h2>
+	<ol id="list_456_1"></ol><button id="button_456_1">add</button>
+</section>
+<script>
+// 456.1
+let list_456_1=document.querySelector('#list_456_1');document.querySelector('#button_456_1').onclick=()=>{let li_456_1=document.createElement('li');li_456_1.textContent='item';li_456_1.onclick=()=>li_456_1.textContent+='!';list_456_1.append(li_456_1);};
+</script>
+
+<section id="task_457_1">
+	<h2>457.1</h2>
+	<ul id="list_457_1"></ul>
+</section>
+<script>
+// 457.1
+let list_457_1=document.querySelector('#list_457_1');for(let i_457_1=1;i_457_1<=10;i_457_1++){let li_457_1=document.createElement('li');li_457_1.textContent=i_457_1;list_457_1.append(li_457_1);}
+</script>
+
+<section id="task_458_1">
+	<h2>458.1</h2>
+	<div id="parent_458_1"></div><p id="result_458_1"></p>
+</section>
+<script>
+// 458.1
+let parent_458_1=document.querySelector('#parent_458_1');for(let i_458_1=0;i_458_1<5;i_458_1++){let input_458_1=document.createElement('input');input_458_1.onblur=()=>document.querySelector('#result_458_1').textContent=input_458_1.value;parent_458_1.append(input_458_1);}
+</script>
+
+<section id="task_459_1">
+	<h2>459.1</h2>
+	<ul id="list_459_1"><li>1</li><li>2</li><li>3</li></ul>
+</section>
+<script>
+// 459.1
+for(let li_459_1 of document.querySelectorAll('#list_459_1 li'))li_459_1.onclick=()=>li_459_1.remove();
+</script>
+
+<section id="task_459_2">
+	<h2>459.2</h2>
+	<ul id="parent_459_2"><li>1</li><li>2</li><li>3</li></ul><button id="button_459_2">remove</button>
+</section>
+<script>
+// 459.2
+document.querySelector('#button_459_2').onclick=()=>document.querySelector('#parent_459_2').lastElementChild?.remove();
+</script>
+
+<section id="task_460_1">
+	<h2>460.1</h2>
+	<ul id="list_460_1"><li>text</li><li>text</li></ul>
+</section>
+<script>
+// 460.1
+let list_460_1=document.querySelector('#list_460_1');list_460_1.prepend(Object.assign(document.createElement('li'),{textContent:'start'}));list_460_1.append(Object.assign(document.createElement('li'),{textContent:'finish'}));
+</script>
+
+<section id="task_461_1">
+	<h2>461.1</h2>
+	<ul><li>text</li><li id="elem_461_1">text</li></ul>
+</section>
+<script>
+// 461.1
+let elem_461_1=document.querySelector('#elem_461_1');elem_461_1.before(Object.assign(document.createElement('li'),{textContent:'new'}));
+</script>
+
+<section id="task_461_2">
+	<h2>461.2</h2>
+	<ul><li>text</li><li id="elem_461_2">text</li></ul>
+</section>
+<script>
+// 461.2
+let elem_461_2=document.querySelector('#elem_461_2');let li_461_2=document.createElement('li');li_461_2.textContent='new';li_461_2.onclick=()=>li_461_2.textContent+='!';elem_461_2.before(li_461_2);
+</script>
+
+<section id="task_462_1">
+	<h2>462.1</h2>
+	<div id="elem_462_1"><p>text</p></div>
+</section>
+<script>
+// 462.1
+document.querySelector('#elem_462_1').insertAdjacentHTML('beforebegin','<p>!!!</p>');
+</script>
+
+<section id="task_462_2">
+	<h2>462.2</h2>
+	<div id="elem_462_2"><p>text</p></div>
+</section>
+<script>
+// 462.2
+document.querySelector('#elem_462_2').insertAdjacentHTML('afterend','<p>!!!</p>');
+</script>
+
+<section id="task_462_3">
+	<h2>462.3</h2>
+	<div id="elem_462_3"><p>text</p></div>
+</section>
+<script>
+// 462.3
+document.querySelector('#elem_462_3').insertAdjacentHTML('afterbegin','<p>!!!</p>');
+</script>
+
+<section id="task_462_4">
+	<h2>462.4</h2>
+	<div id="elem_462_4"><p>text</p></div>
+</section>
+<script>
+// 462.4
+document.querySelector('#elem_462_4').insertAdjacentHTML('beforeend','<p>!!!</p>');
+</script>
+
+<section id="task_463_1">
+	<h2>463.1</h2>
+	<div id="elem_463_1"></div>
+</section>
+<script>
+// 463.1
+document.querySelector('#elem_463_1').insertAdjacentHTML('beforebegin','<div class="www"><p>text</p><p>text</p><input></div>');
+</script>
+
+<section id="task_464_1">
+	<h2>464.1</h2>
+	<input id="input_464_1"><button id="button_464_1">clone</button>
+</section>
+<script>
+// 464.1
+let input_464_1=document.querySelector('#input_464_1');document.querySelector('#button_464_1').onclick=()=>input_464_1.after(input_464_1.cloneNode(true));
+</script>
+
+<section id="task_465_1">
+	<h2>465.1</h2>
+	<div id="elem_465_1" class="www"></div>
+</section>
+<script>
+// 465.1
+console.log(document.querySelector('#elem_465_1').classList.contains('www'));
+</script>
+
+<section id="task_465_2">
+	<h2>465.2</h2>
+	<p id="elem_465_2"></p>
+</section>
+<script>
+// 465.2
+console.log(document.querySelector('#elem_465_2').tagName==='P');
+</script>
+
+<section id="task_465_3">
+	<h2>465.3</h2>
+	<div id="elem1_465_3"><p id="elem2_465_3"></p></div>
+</section>
+<script>
+// 465.3
+console.log(document.querySelector('#elem1_465_3').contains(document.querySelector('#elem2_465_3')));
+</script>
+</body>
+</html>

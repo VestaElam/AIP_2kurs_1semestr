@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<title>JavaScript 385-392</title>
+	</head>
+	<body>
+		<section id="task_385_1">
+			<h2>385.1</h2>
+			<ul id="elem_385_1">
+				<li>text</li>
+				<li>text</li>
+				<li>text</li>
+				<li>text</li>
+				<li>text</li>
+			</ul>
+		</section>
+
+		<script>
+			// 385.1
+			let elem_385_1 = document.querySelector('#elem_385_1');
+			elem_385_1.firstElementChild.style.color = 'red';
+		</script>
+
+		<section id="task_385_2">
+			<h2>385.2</h2>
+			<ul id="elem_385_2">
+				<li>text</li>
+				<li>text</li>
+				<li>text</li>
+				<li>text</li>
+				<li>text</li>
+			</ul>
+		</section>
+
+		<script>
+			// 385.2
+			let elem_385_2 = document.querySelector('#elem_385_2');
+			elem_385_2.lastElementChild.style.color = 'red';
+		</script>
+
+		<section id="task_385_3">
+			<h2>385.3</h2>
+			<ul id="elem_385_3">
+				<li>text</li>
+				<li>text</li>
+				<li>text</li>
+				<li>text</li>
+				<li>text</li>
+			</ul>
+		</section>
+
+		<script>
+			// 385.3
+			let elem_385_3 = document.querySelector('#elem_385_3');
+			for (let child_385_3 of elem_385_3.children) {
+				child_385_3.textContent += '!';
+			}
+		</script>
+
+		<section id="task_386_1">
+			<h2>386.1</h2>
+			<div>
+				<ul>
+					<li>text</li>
+					<li>text</li>
+					<li id="elem_386_1">text</li>
+					<li>text</li>
+					<li>text</li>
+				</ul>
+			</div>
+		</section>
+
+		<script>
+			// 386.1
+			let elem_386_1 = document.querySelector('#elem_386_1');
+			elem_386_1.parentElement.style.border = '1px solid red';
+		</script>
+
+		<section id="task_387_1">
+			<h2>387.1</h2>
+			<header>
+				<div>
+					<p>
+						<span id="elem_387_1"></span>
+					</p>
+				</div>
+			</header>
+		</section>
+
+		<script>
+			// 387.1
+			let elem_387_1 = document.querySelector('#elem_387_1');
+			let parent_387_1 = elem_387_1.closest('div');
+			console.log(parent_387_1);
+		</script>
+
+		<section id="task_387_2">
+			<h2>387.2</h2>
+			<header>
+				<div class="www">
+					<p class="www">
+						<span id="elem_387_2"></span>
+					</p>
+				</div>
+			</header>
+		</section>
+
+		<script>
+			// 387.2
+			let elem_387_2 = document.querySelector('#elem_387_2');
+			let parent_387_2 = elem_387_2.closest('.www');
+			console.log(parent_387_2);
+		</script>
+
+		<section id="task_388_1">
+			<h2>388.1</h2>
+			<ul>
+				<li>text</li>
+				<li>text</li>
+				<li id="elem_388_1">text</li>
+				<li>text</li>
+				<li>text</li>
+			</ul>
+		</section>
+
+		<script>
+			// 388.1
+			let elem_388_1 = document.querySelector('#elem_388_1');
+			elem_388_1.previousElementSibling.textContent += '!';
+		</script>
+
+		<section id="task_388_2">
+			<h2>388.2</h2>
+			<ul>
+				<li>text</li>
+				<li>text</li>
+				<li id="elem_388_2">text</li>
+				<li>text</li>
+				<li>text</li>
+			</ul>
+		</section>
+
+		<script>
+			// 388.2
+			let elem_388_2 = document.querySelector('#elem_388_2');
+			elem_388_2.nextElementSibling.textContent += '!';
+		</script>
+
+		<section id="task_388_3">
+			<h2>388.3</h2>
+			<ul>
+				<li>text</li>
+				<li>text</li>
+				<li id="elem_388_3">text</li>
+				<li>text</li>
+				<li>text</li>
+			</ul>
+		</section>
+
+		<script>
+			// 388.3
+			let elem_388_3 = document.querySelector('#elem_388_3');
+			elem_388_3.nextElementSibling.nextElementSibling.textContent += '!';
+		</script>
+
+		<section id="task_388_4">
+			<h2>388.4</h2>
+			<ul>
+				<li>text1</li>
+				<li>text2</li>
+				<li id="elem_388_4">text3</li>
+				<li>text4</li>
+				<li>text5</li>
+			</ul>
+		</section>
+
+		<script>
+			// 388.4
+			let elem_388_4 = document.querySelector('#elem_388_4');
+			let prev_388_4 = elem_388_4.previousElementSibling;
+			let next_388_4 = elem_388_4.nextElementSibling;
+			let text_388_4 = prev_388_4.textContent;
+			prev_388_4.textContent = next_388_4.textContent;
+			next_388_4.textContent = text_388_4;
+		</script>
+
+		<section id="task_389_1">
+			<h2>389.1</h2>
+			<div id="elem_389_1"></div>
+		</section>
+
+		<script>
+			// 389.1
+			let elem_389_1 = document.getElementById('elem_389_1');
+			elem_389_1.textContent = 'text';
+		</script>
+
+		<section id="task_390_1">
+			<h2>390.1</h2>
+			<ul>
+				<li>text</li>
+				<li>text</li>
+				<li>text</li>
+				<li>text</li>
+				<li>text</li>
+			</ul>
+		</section>
+
+		<script>
+			// 390.1
+			let parent_390_1 = document.querySelector('#task_390_1');
+			let elems_390_1 = parent_390_1.getElementsByTagName('li');
+			for (let elem_390_1 of elems_390_1) {
+				elem_390_1.style.color = 'red';
+			}
+		</script>
+
+		<section id="task_391_1">
+			<h2>391.1</h2>
+			<p class="www">elem 1</p>
+			<p class="www">elem 2</p>
+			<p class="www">elem 3</p>
+		</section>
+
+		<script>
+			// 391.1
+			let parent_391_1 = document.querySelector('#task_391_1');
+			let elems_391_1 = parent_391_1.getElementsByClassName('www');
+			for (let elem_391_1 of elems_391_1) {
+				elem_391_1.style.color = 'red';
+			}
+		</script>
+
+		<section id="task_392_1">
+			<h2>392.1</h2>
+			<div id="parent_392_1">
+				<p class="www">text</p>
+				<p class="www">text</p>
+				<p class="www">text</p>
+				<p class="ggg">text</p>
+				<p class="ggg">text</p>
+				<p class="ggg">text</p>
+			</div>
+		</section>
+
+		<script>
+			// 392.1
+			let parent_392_1 = document.querySelector('#parent_392_1');
+			let elems1_392_1 = parent_392_1.querySelectorAll('.www');
+			let elems2_392_1 = parent_392_1.querySelectorAll('.ggg');
+			console.log(elems1_392_1, elems2_392_1);
+		</script>
+	</body>
+</html>

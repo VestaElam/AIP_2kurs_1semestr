@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>JavaScript 433-443</title></head>
+<body>
+<section id="task_435_1">
+	<h2>435.1</h2>
+	<input id="input_435_1" value="hello">
+</section>
+<script>
+// 435.1
+'use strict'; let input_435_1=document.querySelector('#input_435_1'); input_435_1.onblur=function parent_435_1(){console.log(this.value); function child_435_1(){console.log(this?.value);} child_435_1();};
+</script>
+
+<section id="task_437_1">
+	<h2>437.1</h2>
+	<input id="input_437_1" value="3">
+</section>
+<script>
+// 437.1
+'use strict'; let input_437_1=document.querySelector('#input_437_1'); input_437_1.onblur=function func_437_1(){let elem_437_1=this; alert((function(){return elem_437_1.value*elem_437_1.value;})());};
+</script>
+
+<section id="task_438_1">
+	<h2>438.1</h2>
+	<input id="input_438_1" value="3">
+</section>
+<script>
+// 438.1
+let input_438_1=document.querySelector('#input_438_1'); input_438_1.onblur=function func_438_1(){function square_438_1(elem_438_1){return elem_438_1.value*elem_438_1.value;} alert(square_438_1(this));};
+</script>
+
+<section id="task_439_1">
+	<h2>439.1</h2>
+	<input id="input_439_1" value="3">
+</section>
+<script>
+// 439.1
+let input_439_1=document.querySelector('#input_439_1'); input_439_1.onblur=function func_439_1(){let square_439_1=()=>this.value*this.value; alert(square_439_1());};
+</script>
+
+<section id="task_440_1">
+	<h2>440.1</h2>
+	<input id="elem1_440_1" value="text1"><input id="elem2_440_1" value="text2"><input id="elem3_440_1" value="text3">
+</section>
+<script>
+// 440.1
+function func_440_1(){console.log(this.value);} for(let elem_440_1 of document.querySelectorAll('#task_440_1 input')) func_440_1.call(elem_440_1);
+</script>
+
+<section id="task_441_1">
+	<h2>441.1</h2>
+	<input id="input_441_1" value="hello">
+</section>
+<script>
+// 441.1
+let input_441_1=document.querySelector('#input_441_1'); function func_441_1(surname_441_1,name_441_1){console.log(this.value+', '+name_441_1+' '+surname_441_1);} func_441_1.call(input_441_1,'Smit','John');
+</script>
+
+<section id="task_442_1">
+	<h2>442.1</h2>
+	<input id="input_442_1" value="hello">
+</section>
+<script>
+// 442.1
+let input_442_1=document.querySelector('#input_442_1'); function func_442_1(surname_442_1,name_442_1){console.log(this.value+', '+surname_442_1+' '+name_442_1);} func_442_1.apply(input_442_1,['John','Smit']);
+</script>
+
+<section id="task_443_1">
+	<h2>443.1</h2>
+	<input id="input_443_1" value="hello">
+</section>
+<script>
+// 443.1
+let input_443_1=document.querySelector('#input_443_1'); function func_443_1(name_443_1,surname_443_1){console.log(this.value+', '+name_443_1+' '+surname_443_1);} let bound_443_1=func_443_1.bind(input_443_1); bound_443_1('John','Smit'); bound_443_1('Eric','Luis');
+</script>
+</body>
+</html>

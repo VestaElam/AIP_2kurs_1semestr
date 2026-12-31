@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>JavaScript 487-495</title></head>
+<body>
+<section id="task_487_1">
+	<h2>487.1</h2>
+	<p class="text_487_1">text</p>
+</section>
+<script>
+// 487.1
+function getElem_487_1(selector_487_1){return document.querySelector(selector_487_1);} console.log(getElem_487_1('.text_487_1'));
+</script>
+
+<section id="task_487_2">
+	<h2>487.2</h2>
+	<p class="text_487_2">text</p>
+</section>
+<script>
+// 487.2
+function setAttr_487_2(selector_487_2,attr_487_2,value_487_2){document.querySelector(selector_487_2).setAttribute(attr_487_2,value_487_2);}setAttr_487_2('.text_487_2','data-test','ok');
+</script>
+
+<section id="task_488_1">
+	<h2>488.1</h2>
+	<p class="text_488_1">a</p><p class="text_488_1">b</p>
+</section>
+<script>
+// 488.1
+function appendText_488_1(selector_488_1,text_488_1){for(let elem_488_1 of document.querySelectorAll(selector_488_1))elem_488_1.textContent+=text_488_1;}appendText_488_1('.text_488_1','!');
+</script>
+
+<section id="task_489_1">
+	<h2>489.1</h2>
+	<p class="text_489_1">a</p><p class="text_489_1">b</p>
+</section>
+<script>
+// 489.1
+function forEach_489_1(selector_489_1,callback_489_1){for(let elem_489_1 of document.querySelectorAll(selector_489_1))callback_489_1(elem_489_1);}forEach_489_1('.text_489_1',elem_489_1=>elem_489_1.textContent+='!');
+</script>
+
+<section id="task_490_1">
+	<h2>490.1</h2>
+	<p class="text_490_1">a</p><p class="text_490_1">b</p>
+</section>
+<script>
+// 490.1
+function forEach_490_1(selector_490_1,callback_490_1){let index_490_1=0;for(let elem_490_1 of document.querySelectorAll(selector_490_1))callback_490_1(elem_490_1,index_490_1++);}forEach_490_1('.text_490_1',(elem_490_1,index_490_1)=>elem_490_1.textContent=index_490_1+' '+elem_490_1.textContent);
+</script>
+
+<section id="task_491_1">
+	<h2>491.1</h2>
+	<p id="text_491_1">a</p>
+</section>
+<script>
+// 491.1
+function appendText_491_1(elem_491_1,text_491_1){elem_491_1.textContent+=text_491_1;}appendText_491_1(document.querySelector('#text_491_1'),'!');
+</script>
+
+<section id="task_491_2">
+	<h2>491.2</h2>
+	<p class="text_491_2">a</p><p class="text_491_2">b</p>
+</section>
+<script>
+// 491.2
+function appendText_491_2(elem_491_2,text_491_2){elem_491_2.textContent+=text_491_2;}for(let elem_491_2 of document.querySelectorAll('.text_491_2'))appendText_491_2(elem_491_2,'!');
+</script>
+
+<section id="task_491_3">
+	<h2>491.3</h2>
+	<input id="input_491_3">
+</section>
+<script>
+// 491.3
+function setValue_491_3(input_491_3,text_491_3){input_491_3.value=text_491_3;}setValue_491_3(document.querySelector('#input_491_3'),'text');
+</script>
+
+<section id="task_492_1">
+	<h2>492.1</h2>
+	<p class="text_492_1">a</p><p class="text_492_1">b</p>
+</section>
+<script>
+// 492.1
+function appendText_492_1(elems_492_1,text_492_1){for(let elem_492_1 of elems_492_1)elem_492_1.textContent+=text_492_1;}appendText_492_1(document.querySelectorAll('.text_492_1'),'!');
+</script>
+
+<section id="task_492_2">
+	<h2>492.2</h2>
+	<ul id="list_492_2"></ul>
+</section>
+<script>
+// 492.2
+function appendElem_492_2(parent_492_2,text_492_2){let li_492_2=document.createElement('li');li_492_2.textContent=text_492_2;parent_492_2.append(li_492_2);}appendElem_492_2(document.querySelector('#list_492_2'),'text');
+</script>
+
+<section id="task_492_3">
+	<h2>492.3</h2>
+	<ul id="list_492_3"></ul>
+</section>
+<script>
+// 492.3
+function appendElem_492_3(parent_492_3,text_492_3){let li_492_3=document.createElement('li');li_492_3.textContent=text_492_3;parent_492_3.append(li_492_3);}for(let elem_492_3 of [1,2,3])appendElem_492_3(document.querySelector('#list_492_3'),elem_492_3);
+</script>
+
+<section id="task_493_1">
+	<h2>493.1</h2>
+	<div id="parent_493_1"></div>
+</section>
+<script>
+// 493.1
+function createTable_493_1(rows_493_1,cols_493_1,parent_493_1){let table_493_1=document.createElement('table');for(let i_493_1=0;i_493_1<rows_493_1;i_493_1++){let tr_493_1=document.createElement('tr');for(let j_493_1=0;j_493_1<cols_493_1;j_493_1++){let td_493_1=document.createElement('td');td_493_1.textContent=i_493_1+','+j_493_1;tr_493_1.append(td_493_1);}table_493_1.append(tr_493_1);}parent_493_1.append(table_493_1);}createTable_493_1(2,3,document.querySelector('#parent_493_1'));
+</script>
+
+<section id="task_494_1">
+	<h2>494.1</h2>
+	<div id="parent_494_1"></div>
+</section>
+<script>
+// 494.1
+function createTable_494_1(rows_494_1,cols_494_1){let table_494_1=document.createElement('table');for(let i_494_1=0;i_494_1<rows_494_1;i_494_1++){let tr_494_1=document.createElement('tr');for(let j_494_1=0;j_494_1<cols_494_1;j_494_1++)tr_494_1.append(document.createElement('td'));table_494_1.append(tr_494_1);}return table_494_1;}console.log(createTable_494_1(2,2));
+</script>
+
+<section id="task_494_2">
+	<h2>494.2</h2>
+	<div id="parent_494_2"><p>1</p><p>2</p><p>3</p></div>
+</section>
+<script>
+// 494.2
+function createTable_494_2(rows_494_2,cols_494_2){let table_494_2=document.createElement('table');for(let i_494_2=0;i_494_2<rows_494_2;i_494_2++){let tr_494_2=document.createElement('tr');for(let j_494_2=0;j_494_2<cols_494_2;j_494_2++)tr_494_2.append(document.createElement('td'));table_494_2.append(tr_494_2);}return table_494_2;}document.querySelector('#parent_494_2').append(createTable_494_2(2,2));
+</script>
+
+<section id="task_495_1">
+	<h2>495.1</h2>
+	<div id="parent_495_1"></div>
+</section>
+<script>
+// 495.1
+function createTable_495_1(data_495_1,parent_495_1){let table_495_1=document.createElement('table');for(let row_495_1 of data_495_1){let tr_495_1=document.createElement('tr');for(let value_495_1 of row_495_1){let td_495_1=document.createElement('td');td_495_1.textContent=value_495_1;tr_495_1.append(td_495_1);}table_495_1.append(tr_495_1);}parent_495_1.append(table_495_1);}createTable_495_1([[1,2],[3,4]],document.querySelector('#parent_495_1'));
+</script>
+</body>
+</html>

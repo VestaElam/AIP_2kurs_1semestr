@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>JavaScript 407-415</title></head>
+<body>
+<section id="task_407_1">
+	<h2>407.1</h2>
+	<select id="select_407_1"><option value="1">Понедельник</option><option value="2">Вторник</option><option value="6">Суббота</option><option value="7">Воскресенье</option></select><p id="result_407_1"></p><button id="button_407_1">show</button>
+</section>
+<script>
+// 407.1
+let select_407_1=document.querySelector('#select_407_1'); document.querySelector('#button_407_1').onclick=()=>document.querySelector('#result_407_1').textContent=select_407_1.options[select_407_1.selectedIndex].text;
+</script>
+
+<section id="task_407_2">
+	<h2>407.2</h2>
+	<select id="select_407_2"></select><p id="result_407_2"></p>
+</section>
+<script>
+// 407.2
+let select_407_2=document.querySelector('#select_407_2'); for(let year_407_2=2020;year_407_2<=2030;year_407_2++){let option_407_2=new Option(year_407_2,year_407_2);select_407_2.add(option_407_2);} select_407_2.onchange=()=>{let year_407_2=Number(select_407_2.value);document.querySelector('#result_407_2').textContent=year_407_2%4===0?'високосный':'обычный';};
+</script>
+
+<section id="task_408_1">
+	<h2>408.1</h2>
+	<select id="select_408_1"><option value="1">Понедельник</option><option value="2">Вторник</option><option value="6">Суббота</option><option value="7">Воскресенье</option></select><p id="result_408_1"></p>
+</section>
+<script>
+// 408.1
+let select_408_1=document.querySelector('#select_408_1'); select_408_1.onchange=()=>document.querySelector('#result_408_1').textContent=Number(select_408_1.value)>=6?'выходной':'рабочий';
+</script>
+
+<section id="task_409_1">
+	<h2>409.1</h2>
+	<select id="select_409_1"><option>Январь</option><option>Февраль</option><option>Март</option><option>Апрель</option><option>Май</option><option>Июнь</option><option>Июль</option><option>Август</option><option>Сентябрь</option><option>Октябрь</option><option>Ноябрь</option><option>Декабрь</option></select>
+</section>
+<script>
+// 409.1
+document.querySelector('#select_409_1').selectedIndex=new Date().getMonth();
+</script>
+
+<section id="task_410_1">
+	<h2>410.1</h2>
+	<input id="input_410_1"><select id="select_410_1"><option>0</option><option>1</option><option>2</option><option>3</option></select>
+</section>
+<script>
+// 410.1
+let input_410_1=document.querySelector('#input_410_1'),select_410_1=document.querySelector('#select_410_1'); input_410_1.onblur=()=>select_410_1.selectedIndex=Number(input_410_1.value);
+</script>
+
+<section id="task_410_2">
+	<h2>410.2</h2>
+	<select id="select_410_2"><option value="1">Понедельник</option><option value="2">Вторник</option><option value="6">Суббота</option><option value="7">Воскресенье</option></select>
+</section>
+<script>
+// 410.2
+document.querySelector('#select_410_2').selectedIndex=new Date().getDay();
+</script>
+
+<section id="task_412_1">
+	<h2>412.1</h2>
+	<select id="select_412_1"><option value="1">Понедельник</option><option value="2">Вторник</option><option value="6">Суббота</option><option value="7">Воскресенье</option></select>
+</section>
+<script>
+// 412.1
+let select_412_1=document.querySelector('#select_412_1'); for(let option_412_1 of select_412_1.options) option_412_1.textContent+=' '+option_412_1.value;
+</script>
+
+<section id="task_413_1">
+	<h2>413.1</h2>
+	<select id="select_413_1"><option value="1">Понедельник</option><option value="2">Вторник</option><option value="6">Суббота</option><option value="7">Воскресенье</option></select>
+</section>
+<script>
+// 413.1
+let select_413_1=document.querySelector('#select_413_1'); for(let option_413_1 of select_413_1.options) option_413_1.textContent+=option_413_1.selected?'!':'?';
+</script>
+
+<section id="task_414_1">
+	<h2>414.1</h2>
+	<select id="select_414_1"><option value="1">Понедельник</option><option value="2">Вторник</option><option value="6">Суббота</option><option value="7">Воскресенье</option></select><button id="button_414_1">last</button>
+</section>
+<script>
+// 414.1
+let select_414_1=document.querySelector('#select_414_1'); document.querySelector('#button_414_1').onclick=()=>select_414_1.selectedIndex=select_414_1.options.length-1;
+</script>
+
+<section id="task_415_1">
+	<h2>415.1</h2>
+	<select id="select_415_1"><option value="1">Понедельник</option><option value="2">Вторник</option><option value="6">Суббота</option><option value="7">Воскресенье</option></select><button id="button_415_1">show</button>
+</section>
+<script>
+// 415.1
+let select_415_1=document.querySelector('#select_415_1'); document.querySelector('#button_415_1').onclick=()=>console.log(select_415_1.options[select_415_1.selectedIndex].text);
+</script>
+
+<section id="task_415_2">
+	<h2>415.2</h2>
+	<select id="select_415_2"><option value="1">Понедельник</option><option value="2">Вторник</option><option value="6">Суббота</option><option value="7">Воскресенье</option></select><button id="button_415_2">add</button>
+</section>
+<script>
+// 415.2
+let select_415_2=document.querySelector('#select_415_2'); document.querySelector('#button_415_2').onclick=()=>select_415_2.options[select_415_2.selectedIndex].text+='!';
+</script>
+</body>
+</html>

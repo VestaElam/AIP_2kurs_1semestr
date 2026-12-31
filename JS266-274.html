@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>JavaScript 266-274</title>
+	</head>
+	<body>
+		<script>
+		// '!': функция вызывается сразу.
+		!function() {
+			console.log('!');
+		}();
+		</script>
+		<script>
+		// SyntaxError: анонимная функция без выражения перед ней так не объявляется.
+		/*
+		function() {
+			console.log('!');
+		}();
+		*/
+		</script>
+		<script>
+		// '!': в result записывается результат вызова.
+		let result_267_1 = function() {
+			return '!';
+		}();
+		
+		console.log(result_267_1);
+		</script>
+		<script>
+		// Исходный код функции: вызова нет.
+		let result_267_2 = function() {
+			return '!';
+		};
+		
+		console.log(result_267_2);
+		</script>
+		<script>
+		// '!': функция вызывается при выводе.
+		let result_267_3 = function() {
+			return '!';
+		};
+		
+		console.log(result_267_3());
+		</script>
+		<script>
+		// 3: складываются результаты двух вызовов.
+		let result_268_1 = function() {return 1;}() + function() {return 2;}();
+		console.log(result_268_1);
+		</script>
+		<script>
+		// '!'.
+		let result_269_1 = (function() {
+			return '!';
+		}());
+		
+		console.log(result_269_1);
+		</script>
+		<script>
+		// '!'.
+		let result_269_2 = (function() {
+			return '!';
+		})();
+		
+		console.log(result_269_2);
+		</script>
+		<script>
+		// Исходный код функции: скобки группируют функцию, но не вызывают её.
+		let result_269_3 = (function() {
+			return '!';
+		});
+		
+		console.log(result_269_3);
+		</script>
+		<script>
+		// '!'.
+		let result_269_4 = (function() {
+			return '!';
+		});
+		
+		console.log(result_269_4());
+		</script>
+		<script>
+		// 3.
+		(function(num1_270_1, num2_270_1) {
+			console.log(num1_270_1 + num2_270_1);
+		})(1, 2);
+		</script>
+		<script>
+		(function() {
+		    return function() {
+		        return function() {
+		            console.log('!');
+		        };
+		    };
+		})()()();
+		</script>
+		<script>
+		(function(num1_271_2) {
+		    return function(num2_271_2) {
+		        console.log(num1_271_2 + num2_271_2);
+		    };
+		})(1)(2);
+		</script>
+		<script>
+		(function(num1_271_3) {
+		    return function(num2_271_3) {
+		        return function(num3_271_3) {
+		            console.log(num1_271_3 + num2_271_3 + num3_271_3);
+		        };
+		    };
+		})(1)(2)(3);
+		</script>
+		<script>
+		// 1: точка с запятой отделяет объявление строки от IIFE.
+		let str_273_1 = 'str';
+		
+		(function() {
+			console.log(1);
+		})();
+		</script>
+		<script>
+		// TypeError: строку пытаются вызвать как функцию. Число 1 не выводится.
+		/*
+		let str = 'str'
+		
+		(function() {
+			console.log(1);
+		})();
+		*/
+		</script>
+		<script>
+		let func_274_1 = (function() {
+		    let num_274_1 = 1;
+		    return function() {
+		        console.log(num_274_1);
+		        num_274_1++;
+		    };
+		})();
+		
+		func_274_1();
+		func_274_1();
+		func_274_1();
+		func_274_1();
+		func_274_1();
+		</script>
+		<script>
+		let func_274_2 = (function() {
+		    let num_274_2 = 1;
+		    return function() {
+		        console.log(num_274_2);
+		        num_274_2++;
+		        if (num_274_2 > 5) {
+		            num_274_2 = 1;
+		        }
+		    };
+		})();
+		
+		for (let i_274_2 = 0; i_274_2 < 12; i_274_2++) {
+		    func_274_2();
+		}
+		</script>
+	</body>
+</html>

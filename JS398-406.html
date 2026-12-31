@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>JavaScript 398-406</title></head>
+<body>
+<section id="task_398_1">
+	<h2>398.1</h2>
+	<textarea id="area_398_1"></textarea><p id="result_398_1"></p>
+</section>
+<script>
+// 398.1
+let area_398_1=document.querySelector('#area_398_1'); area_398_1.addEventListener('blur',()=>document.querySelector('#result_398_1').textContent=area_398_1.value);
+</script>
+
+<section id="task_399_1">
+	<h2>399.1</h2>
+	<input id="input_399_1"><button id="button_399_1">lock</button>
+</section>
+<script>
+// 399.1
+let input_399_1=document.querySelector('#input_399_1'); document.querySelector('#button_399_1').onclick=()=>input_399_1.disabled=true;
+</script>
+
+<section id="task_399_2">
+	<h2>399.2</h2>
+	<input id="input_399_2"><button id="lock_399_2">lock</button><button id="unlock_399_2">unlock</button>
+</section>
+<script>
+// 399.2
+let input_399_2=document.querySelector('#input_399_2'); document.querySelector('#lock_399_2').onclick=()=>input_399_2.disabled=true; document.querySelector('#unlock_399_2').onclick=()=>input_399_2.disabled=false;
+</script>
+
+<section id="task_399_3">
+	<h2>399.3</h2>
+	<input id="input_399_3"><button id="button_399_3">check</button>
+</section>
+<script>
+// 399.3
+let input_399_3=document.querySelector('#input_399_3'); document.querySelector('#button_399_3').onclick=()=>console.log(input_399_3.disabled);
+</script>
+
+<section id="task_400_1">
+	<h2>400.1</h2>
+	<input type="checkbox" id="check_400_1"><button id="yes_400_1">yes</button><button id="no_400_1">no</button>
+</section>
+<script>
+// 400.1
+let check_400_1=document.querySelector('#check_400_1'); document.querySelector('#yes_400_1').onclick=()=>check_400_1.checked=true; document.querySelector('#no_400_1').onclick=()=>check_400_1.checked=false;
+</script>
+
+<section id="task_400_2">
+	<h2>400.2</h2>
+	<input type="checkbox" id="check_400_2"><button id="button_400_2">check</button><p id="result_400_2"></p>
+</section>
+<script>
+// 400.2
+let check_400_2=document.querySelector('#check_400_2'); document.querySelector('#button_400_2').onclick=()=>document.querySelector('#result_400_2').textContent=check_400_2.checked?'привет':'пока';
+</script>
+
+<section id="task_401_1">
+	<h2>401.1</h2>
+	<p>checked меняет состояние чекбокса. Атрибут checked задаёт начальное состояние.</p>
+</section>
+<script>
+// 401.1
+console.log('checked');
+</script>
+
+<section id="task_401_2">
+	<h2>401.2</h2>
+	<input type="checkbox" id="check_401_2"><button id="button_401_2">toggle</button>
+</section>
+<script>
+// 401.2
+let check_401_2=document.querySelector('#check_401_2'); document.querySelector('#button_401_2').onclick=()=>check_401_2.checked=!check_401_2.checked;
+</script>
+
+<section id="task_402_1">
+	<h2>402.1</h2>
+	<input type="radio" name="day_402_1" value="1"><input type="radio" name="day_402_1" value="2"><input type="radio" name="day_402_1" value="3"><p id="result_402_1"></p><button id="button_402_1">show</button>
+</section>
+<script>
+// 402.1
+document.querySelector('#button_402_1').onclick=()=>document.querySelector('#result_402_1').textContent=document.querySelector('input[name=day_402_1]:checked')?.value||'';
+</script>
+
+<section id="task_403_1">
+	<h2>403.1</h2>
+	<input id="input_403_1"><p id="result_403_1"></p>
+</section>
+<script>
+// 403.1
+let input_403_1=document.querySelector('#input_403_1'); input_403_1.onchange=()=>document.querySelector('#result_403_1').textContent=input_403_1.value;
+</script>
+
+<section id="task_403_2">
+	<h2>403.2</h2>
+	<input type="checkbox" id="check_403_2"><p id="result_403_2"></p>
+</section>
+<script>
+// 403.2
+let check_403_2=document.querySelector('#check_403_2'); check_403_2.onchange=()=>document.querySelector('#result_403_2').textContent=check_403_2.checked;
+</script>
+
+<section id="task_403_3">
+	<h2>403.3</h2>
+	<p>blur срабатывает при потере фокуса. change срабатывает после изменения значения и завершения ввода.</p>
+</section>
+<script>
+// 403.3
+console.log('blur и change');
+</script>
+
+<section id="task_403_4">
+	<h2>403.4</h2>
+	<input id="input_403_4">
+</section>
+<script>
+// 403.4
+let input_403_4=document.querySelector('#input_403_4'); input_403_4.onchange=()=>input_403_4.style.borderColor=input_403_4.value.length<5?'green':'red';
+</script>
+
+<section id="task_404_1">
+	<h2>404.1</h2>
+	<input id="input_404_1">
+</section>
+<script>
+// 404.1
+let input_404_1=document.querySelector('#input_404_1'); input_404_1.oninput=()=>{if(input_404_1.value.length===5) alert('Пять символов');};
+</script>
+
+<section id="task_404_2">
+	<h2>404.2</h2>
+	<input id="input_404_2"><p id="result_404_2"></p>
+</section>
+<script>
+// 404.2
+let input_404_2=document.querySelector('#input_404_2'); input_404_2.oninput=()=>document.querySelector('#result_404_2').textContent=input_404_2.value.length<=5?5-input_404_2.value.length:'Лишних символов: '+(input_404_2.value.length-5);
+</script>
+
+<section id="task_405_1">
+	<h2>405.1</h2>
+	<input id="first_405_1"><input id="second_405_1">
+</section>
+<script>
+// 405.1
+let first_405_1=document.querySelector('#first_405_1'),second_405_1=document.querySelector('#second_405_1'); first_405_1.oninput=()=>{if(first_405_1.value.length>=2) second_405_1.focus();}; second_405_1.oninput=()=>{if(second_405_1.value.length>=2) second_405_1.blur();};
+</script>
+
+<section id="task_406_1">
+	<h2>406.1</h2>
+	<textarea id="area_406_1"></textarea><div id="result_406_1"></div>
+</section>
+<script>
+// 406.1
+let area_406_1=document.querySelector('#area_406_1'); area_406_1.onblur=()=>document.querySelector('#result_406_1').textContent=area_406_1.value;
+</script>
+
+<section id="task_406_2">
+	<h2>406.2</h2>
+	<input type="checkbox" id="check_406_2"><div id="result_406_2"></div><button id="button_406_2">button</button>
+</section>
+<script>
+// 406.2
+let check_406_2=document.querySelector('#check_406_2'); document.querySelector('#button_406_2').onclick=()=>document.querySelector('#result_406_2').textContent=check_406_2.checked?'111':'222';
+</script>
+
+<section id="task_406_3">
+	<h2>406.3</h2>
+	<input type="checkbox" id="check_406_3"><button id="button_406_3">button</button>
+</section>
+<script>
+// 406.3
+let check_406_3=document.querySelector('#check_406_3'); document.querySelector('#button_406_3').onclick=()=>console.log(check_406_3.checked?'+++':'---');
+</script>
+</body>
+</html>

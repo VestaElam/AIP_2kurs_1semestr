@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<title>JavaScript 275-280</title>
+	</head>
+	<body>
+		<script>
+			// 276.1
+			let arr_276_1 = [1, 2, 3, 4, 5];
+			function printArray_276_1(index_276_1) {
+				if (index_276_1 < arr_276_1.length) {
+					console.log(arr_276_1[index_276_1]);
+					printArray_276_1(index_276_1 + 1);
+				}
+			}
+			printArray_276_1(0);
+		</script>
+
+		<script>
+			// 277.1
+			let arr_277_1 = [1, 2, 3, 4, 5];
+			function getSquareSum_277_1(index_277_1) {
+				if (index_277_1 >= arr_277_1.length) return 0;
+				return arr_277_1[index_277_1] ** 2 + getSquareSum_277_1(index_277_1 + 1);
+			}
+			console.log(getSquareSum_277_1(0));
+		</script>
+
+		<script>
+			// 278.1
+			let obj_278_1 = { a: 1, b: { c: 2, d: 3, e: 4 }, f: { g: 5, j: 6, k: { l: 7, m: { n: 8, o: 9 } } } };
+			function printPrimitives_278_1(value_278_1) {
+				if (value_278_1 !== null && typeof value_278_1 === 'object') {
+					for (let key_278_1 in value_278_1) printPrimitives_278_1(value_278_1[key_278_1]);
+				} else {
+					console.log(value_278_1);
+				}
+			}
+			printPrimitives_278_1(obj_278_1);
+		</script>
+
+		<script>
+			// 278.2
+			let arr_278_2 = [1, [2, 7, 8], [3, 4, [5, [6, 7]]]];
+			function flatten_278_2(value_278_2) {
+				let result_278_2 = [];
+				for (let elem_278_2 of value_278_2) {
+					if (Array.isArray(elem_278_2)) result_278_2 = result_278_2.concat(flatten_278_2(elem_278_2));
+					else result_278_2.push(elem_278_2);
+				}
+				return result_278_2;
+			}
+			console.log(flatten_278_2(arr_278_2));
+		</script>
+
+		<script>
+			// 279.1
+			let obj_279_1 = { a: 1, b: { c: 2, d: 3, e: 4 }, f: { g: 5, j: 6, k: { l: 7, m: { n: 8, o: 9 } } } };
+			function getObjectSum_279_1(value_279_1) {
+				let sum_279_1 = 0;
+				for (let key_279_1 in value_279_1) {
+					let elem_279_1 = value_279_1[key_279_1];
+					sum_279_1 +=
+						elem_279_1 !== null && typeof elem_279_1 === 'object'
+							? getObjectSum_279_1(elem_279_1)
+							: elem_279_1;
+				}
+				return sum_279_1;
+			}
+			console.log(getObjectSum_279_1(obj_279_1));
+		</script>
+
+		<script>
+			// 279.2
+			let arr_279_2 = ['a', ['b', 'c', 'd'], ['e', 'f', ['g', ['j', 'k']]]];
+			function joinNested_279_2(value_279_2) {
+				let result_279_2 = '';
+				for (let elem_279_2 of value_279_2)
+					result_279_2 += Array.isArray(elem_279_2) ? joinNested_279_2(elem_279_2) : elem_279_2;
+				return result_279_2;
+			}
+			console.log(joinNested_279_2(arr_279_2));
+		</script>
+
+		<script>
+			// 280.1
+			let arr_280_1 = [1, [2, 7, 8], [3, 4], [5, [6, 7]]];
+			function squareNested_280_1(value_280_1) {
+				for (let index_280_1 = 0; index_280_1 < value_280_1.length; index_280_1++) {
+					value_280_1[index_280_1] = Array.isArray(value_280_1[index_280_1])
+						? squareNested_280_1(value_280_1[index_280_1])
+						: value_280_1[index_280_1] ** 2;
+				}
+				return value_280_1;
+			}
+			console.log(squareNested_280_1(arr_280_1));
+		</script>
+	</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>JavaScript 259-265</title>
+	</head>
+	<body>
+		<script>
+		// 3: возвращённая функция помнит num1 и num2.
+		function test_261_1() {
+			let num1_261_1 = 1;
+			let num2_261_1 = 2;
+		
+			return function() {
+				return num1_261_1 + num2_261_1;
+			}
+		}
+		
+		let func_261_1 = test_261_1();
+		console.log(func_261_1());
+		</script>
+		<script>
+		// 3: второй вызов запускает возвращённую функцию.
+		function test_261_2() {
+			let num1_261_2 = 1;
+			let num2_261_2 = 2;
+		
+			return function() {
+				return num1_261_2 + num2_261_2;
+			}
+		}
+		
+		console.log(test_261_2()());
+		</script>
+		<script>
+		// 3: num1 берётся из замыкания, num2 — из внешней области.
+		function test_261_3() {
+			let num1_261_3 = 1;
+		
+			return function() {
+				return num1_261_3 + num2_261_3;
+			}
+		}
+		
+		let num2_261_3 = 2;
+		let func_261_3 = test_261_3();
+		console.log(func_261_3());
+		</script>
+		<script>
+		// 1: локальная num имеет приоритет перед глобальной.
+		function test_261_4() {
+			let num_261_4 = 1;
+		
+			return function() {
+				return num_261_4;
+			}
+		}
+		
+		let num_261_4 = 2;
+		let func_261_4 = test_261_4();
+		console.log(func_261_4());
+		</script>
+		<script>
+		function test_263_1() {
+		    let num_263_1 = 1;
+		    return function() {
+		        console.log(num_263_1);
+		        num_263_1++;
+		    };
+		}
+		
+		let func_263_1 = test_263_1();
+		func_263_1();
+		func_263_1();
+		func_263_1();
+		func_263_1();
+		func_263_1();
+		</script>
+		<script>
+		function test_263_2() {
+		    let num_263_2 = 10;
+		    return function() {
+		        num_263_2--;
+		        console.log(num_263_2);
+		    };
+		}
+		
+		let func_263_2 = test_263_2();
+		func_263_2();
+		func_263_2();
+		func_263_2();
+		</script>
+		<script>
+		function test_263_3() {
+		    let num_263_3 = 10;
+		    return function() {
+		        if (num_263_3 > 0) {
+		            num_263_3--;
+		            console.log(num_263_3);
+		        } else {
+		            console.log('Отсчет окончен');
+		        }
+		    };
+		}
+		
+		let func_263_3 = test_263_3();
+		for (let i_263_3 = 0; i_263_3 < 12; i_263_3++) {
+		    func_263_3();
+		}
+		</script>
+		<script>
+		// 0, 0, 0: каждый вызов создаёт новую локальную переменную.
+		function func_264_1() {
+			let num_264_1 = 0;
+		
+			return function() {
+				console.log(num_264_1);
+				num_264_1++;
+			};
+		}
+		
+		func_264_1()();
+		func_264_1()();
+		func_264_1()();
+		</script>
+		<script>
+		// 0, 0, 0: test хранит внешнюю функцию, поэтому замыкание каждый раз создаётся заново.
+		function func_264_2() {
+			let num_264_2 = 0;
+		
+			return function() {
+				console.log(num_264_2);
+				num_264_2++;
+			};
+		}
+		
+		let test_264_2 = func_264_2;
+		
+		test_264_2()();
+		test_264_2()();
+		test_264_2()();
+		</script>
+		<script>
+		// 0, 1, 2, 3: обе функции изменяют общий глобальный counter.
+		let counter_265_1 = 0;
+		
+		function test_265_1() {
+			return function() {
+				console.log(counter_265_1);
+				counter_265_1++;
+			};
+		}
+		
+		let func_265_1 = test_265_1;
+		
+		let func1_265_1 = func_265_1();
+		let func2_265_1 = func_265_1();
+		func1_265_1();
+		func2_265_1();
+		func1_265_1();
+		func2_265_1();
+		</script>
+		<script>
+		// 0, 1, 2, 3: func1 и func2 ссылаются на одну функцию.
+		function test_265_2() {
+			let counter_265_2 = 0;
+		
+			return function() {
+				return function() {
+					console.log(counter_265_2);
+					counter_265_2++;
+				};
+			};
+		}
+		
+		let func_265_2 = test_265_2()();
+		
+		let func1_265_2 = func_265_2;
+		let func2_265_2 = func_265_2;
+		func1_265_2();
+		func2_265_2();
+		func1_265_2();
+		func2_265_2();
+		</script>
+		<script>
+		// 0, 1, 2, 3: обе внутренние функции используют один counter из вызова test.
+		function test_265_3() {
+			let counter_265_3 = 0;
+		
+			return function() {
+				return function() {
+					console.log(counter_265_3);
+					counter_265_3++;
+				};
+			};
+		}
+		
+		let func_265_3 = test_265_3();
+		
+		let func1_265_3 = func_265_3();
+		let func2_265_3 = func_265_3();
+		func1_265_3();
+		func2_265_3();
+		func1_265_3();
+		func2_265_3();
+		</script>
+	</body>
+</html>

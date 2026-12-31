@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>JavaScript 186-201</title>
+	</head>
+	<body>
+		<script>
+		console.log(Math.pow(2, 10));
+		</script>
+		<script>
+		console.log(Math.sqrt(245));
+		</script>
+		<script>
+		let arr_186_3 = [4, 2, 5, 19, 13, 0, 10];
+		let sum_186_3 = 0;
+		
+		for (let i_186_3 = 0; i_186_3 < arr_186_3.length; i_186_3++) {
+		    sum_186_3 += Math.pow(arr_186_3[i_186_3], 3);
+		}
+		
+		console.log(Math.sqrt(sum_186_3));
+		</script>
+		<script>
+		let num_187_1 = Math.sqrt(379);
+		
+		console.log(Math.round(num_187_1));
+		console.log(num_187_1.toFixed(1));
+		console.log(num_187_1.toFixed(2));
+		</script>
+		<script>
+		let num_187_2 = Math.sqrt(587);
+		let obj_187_2 = {floor: Math.floor(num_187_2), ceil: Math.ceil(num_187_2)};
+		
+		console.log(obj_187_2);
+		</script>
+		<script>
+		console.log(Math.min(4, -2, 5, 19, -130, 0, 10));
+		console.log(Math.max(4, -2, 5, 19, -130, 0, 10));
+		</script>
+		<script>
+		let num_189_1 = Math.floor(Math.random() * 100) + 1;
+		document.write(num_189_1 + '<br>');
+		</script>
+		<script>
+		let arr_189_2 = [];
+		
+		for (let i_189_2 = 0; i_189_2 < 10; i_189_2++) {
+		    arr_189_2.push(Math.floor(Math.random() * 100) + 1);
+		}
+		
+		console.log(arr_189_2);
+		</script>
+		<script>
+		let a_190_1 = 5;
+		let b_190_1 = 10;
+		
+		console.log(Math.abs(a_190_1 - b_190_1));
+		</script>
+		<script>
+		let str_191_1 = 'js';
+		console.log(str_191_1.toUpperCase());
+		</script>
+		<script>
+		let str_191_2 = 'JS';
+		console.log(str_191_2.toLowerCase());
+		</script>
+		<script>
+		let str_192_1 = 'i study javascript';
+		
+		console.log(str_192_1.substr(2, 5));
+		console.log(str_192_1.substr(8, 10));
+		console.log(str_192_1.substring(2, 7));
+		console.log(str_192_1.substring(8, 18));
+		console.log(str_192_1.slice(2, 7));
+		console.log(str_192_1.slice(8, 18));
+		</script>
+		<script>
+		let str_193_1 = 'http://code.mu';
+		console.log(str_193_1.startsWith('http://'));
+		</script>
+		<script>
+		let str_193_2 = 'index.html';
+		console.log(str_193_2.endsWith('.html'));
+		</script>
+		<script>
+		let str_194_1 = '1-2-3-4-5';
+		
+		while (str_194_1.includes('-')) {
+		    str_194_1 = str_194_1.replace('-', '.');
+		}
+		
+		console.log(str_194_1);
+		</script>
+		<script>
+		let str_195_1 = '1-2-3-4-5';
+		console.log(str_195_1.split('-'));
+		</script>
+		<script>
+		let str_195_2 = '12345';
+		console.log(str_195_2.split(''));
+		</script>
+		<script>
+		let arr_195_3 = [1, 2, 3, 4, 5];
+		console.log(arr_195_3.join('-'));
+		</script>
+		<script>
+		let arr_196_1 = [1, 2, 3];
+		console.log(arr_196_1.shift());
+		</script>
+		<script>
+		let arr_196_2 = [1, 2, 3];
+		console.log(arr_196_2.pop());
+		</script>
+		<script>
+		let arr_196_3 = [1, 2, 3];
+		arr_196_3.push(4, 5, 6);
+		console.log(arr_196_3);
+		</script>
+		<script>
+		let arr_196_4 = [1, 2, 3];
+		arr_196_4.unshift(4, 5, 6);
+		console.log(arr_196_4);
+		</script>
+		<script>
+		let arr_197_1 = [1, 2, 3, 4, 5];
+		arr_197_1 = arr_197_1.slice(0, 3);
+		console.log(arr_197_1);
+		</script>
+		<script>
+		let arr_197_2 = [1, 2, 3, 4, 5];
+		let res_197_2 = arr_197_2.slice(3);
+		console.log(res_197_2);
+		</script>
+		<script>
+		let arr_198_1 = [1, 2, 3, 4, 5];
+		arr_198_1.splice(1, 2);
+		console.log(arr_198_1);
+		</script>
+		<script>
+		let arr_198_2 = [1, 2, 3, 4, 5];
+		arr_198_2.splice(3, 0, 'a', 'b', 'c');
+		console.log(arr_198_2);
+		</script>
+		<script>
+		let arr_198_3 = [1, 2, 3, 4, 5];
+		arr_198_3.splice(1, 0, 'a', 'b');
+		arr_198_3.splice(6, 0, 'c');
+		arr_198_3.splice(8, 0, 'e');
+		console.log(arr_198_3);
+		</script>
+		<script>
+		let arr_199_1 = [1, 2, 3, 4, 5];
+		console.log(arr_199_1.includes(3));
+		</script>
+		<script>
+		let obj_200_1 = {a: 1, b: 2, c: 3};
+		console.log(Object.keys(obj_200_1));
+		</script>
+		<script>
+		let num_201_1 = 12345;
+		let arr_201_1 = String(num_201_1).split('');
+		
+		let sum_201_1 = 0;
+		for (let digit_201_1 of arr_201_1) {
+			sum_201_1 += Number(digit_201_1);
+		}
+		
+		console.log(sum_201_1);
+		</script>
+		<script>
+		let num_201_2 = 12345;
+		let arr_201_2 = String(num_201_2).split('');
+		
+		let sum_201_2 = 0;
+		for (let digit_201_2 of arr_201_2) {
+			sum_201_2 += Number(digit_201_2);
+		}
+		
+		console.log(sum_201_2);
+		</script>
+		<script>
+		let num_201_3 = 12345;
+		let arr_201_3 = String(num_201_3).split('');
+		
+		let sum_201_3 = 0;
+		for (let digit_201_3 of arr_201_3) {
+			sum_201_3 += Number(digit_201_3);
+		}
+		
+		console.log(sum_201_3);
+		</script>
+		<script>
+		let num_201_4 = 12345;
+		let arr_201_4 = String(num_201_4).split('');
+		
+		let sum_201_4 = 0;
+		for (let digit_201_4 of arr_201_4) {
+			sum_201_4 += Number(digit_201_4);
+		}
+		
+		console.log(sum_201_4);
+		</script>
+		<script>
+		let num_201_5 = 12345;
+		let arr_201_5 = String(num_201_5).split('');
+		
+		let prod_201_5 = 1;
+		for (let digit_201_5 of arr_201_5) {
+			prod_201_5 *= Number(digit_201_5);
+		}
+		
+		console.log(prod_201_5);
+		</script>
+	</body>
+</html>

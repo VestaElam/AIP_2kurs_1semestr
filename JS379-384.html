@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<title>JavaScript 379-384</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<section id="task_379_1">
+			<h2>379.1</h2>
+			<div id="elem_379_1">text</div>
+			<button id="button_379_1">Установить размер и границу</button>
+		</section>
+
+		<script>
+			// 379.1
+			let elem_379_1 = document.querySelector('#elem_379_1');
+			let button_379_1 = document.querySelector('#button_379_1');
+			button_379_1.addEventListener('click', function () {
+				elem_379_1.style.width = '200px';
+				elem_379_1.style.height = '100px';
+				elem_379_1.style.border = '1px solid black';
+			});
+		</script>
+
+		<section id="task_380_1">
+			<h2>380.1</h2>
+			<div id="elem_380_1">text</div>
+			<button id="button_380_1">Изменить стиль</button>
+		</section>
+
+		<script>
+			// 380.1
+			let elem_380_1 = document.querySelector('#elem_380_1');
+			let button_380_1 = document.querySelector('#button_380_1');
+			button_380_1.addEventListener('click', function () {
+				elem_380_1.style.fontSize = '20px';
+				elem_380_1.style.borderTop = '1px solid black';
+				elem_380_1.style.backgroundColor = 'lightgray';
+			});
+		</script>
+
+		<section id="task_381_1">
+			<h2>381.1</h2>
+			<ul id="elem_381_1">
+				<li>1</li>
+				<li>2</li>
+				<li>3</li>
+			</ul>
+			<button id="button_381_1">Расположить пункты слева</button>
+		</section>
+
+		<script>
+			// 381.1
+			let elems_381_1 = document.querySelectorAll('#elem_381_1 li');
+			let button_381_1 = document.querySelector('#button_381_1');
+			button_381_1.addEventListener('click', function () {
+				for (let elem_381_1 of elems_381_1) {
+					elem_381_1.style.cssFloat = 'left';
+				}
+			});
+		</script>
+
+		<script>
+			// 382.1
+			// Имя colored описывает назначение класса. Цвет можно поменять в CSS, сохранив имя класса.
+		</script>
+
+		<section id="task_382_2">
+			<h2>382.2</h2>
+			<p id="elem_382_2">text</p>
+			<button id="strike_382_2">Перечеркнуть</button>
+			<button id="bold_382_2">Сделать жирным</button>
+			<button id="color_382_2">Сделать красным</button>
+		</section>
+
+		<script>
+			// 382.2
+			let elem_382_2 = document.querySelector('#elem_382_2');
+			let strike_382_2 = document.querySelector('#strike_382_2');
+			let bold_382_2 = document.querySelector('#bold_382_2');
+			let color_382_2 = document.querySelector('#color_382_2');
+
+			strike_382_2.addEventListener('click', function () {
+				elem_382_2.classList.add('crossed');
+			});
+			bold_382_2.addEventListener('click', function () {
+				elem_382_2.classList.add('bold');
+			});
+			color_382_2.addEventListener('click', function () {
+				elem_382_2.classList.add('colored');
+			});
+		</script>
+
+		<section id="task_383_1">
+			<h2>383.1</h2>
+			<p id="elem_383_1">text</p>
+			<button id="strike_383_1">Перечеркнуть</button>
+			<button id="bold_383_1">Сделать жирным</button>
+			<button id="color_383_1">Сделать красным</button>
+		</section>
+
+		<script>
+			// 383.1
+			let elem_383_1 = document.querySelector('#elem_383_1');
+			let strike_383_1 = document.querySelector('#strike_383_1');
+			let bold_383_1 = document.querySelector('#bold_383_1');
+			let color_383_1 = document.querySelector('#color_383_1');
+
+			strike_383_1.addEventListener('click', function () {
+				elem_383_1.classList.toggle('crossed');
+			});
+			bold_383_1.addEventListener('click', function () {
+				elem_383_1.classList.toggle('bold');
+			});
+			color_383_1.addEventListener('click', function () {
+				elem_383_1.classList.toggle('colored');
+			});
+		</script>
+	</body>
+</html>

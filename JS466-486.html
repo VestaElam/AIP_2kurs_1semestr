@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>JavaScript 466-486</title></head>
+<body>
+<section id="task_466_1">
+	<h2>466.1</h2>
+	<p id="practice_466_1">0</p>
+</section>
+<script>
+// 466.1
+let practice_466_1=document.querySelector('#practice_466_1'); practice_466_1.onclick=()=>practice_466_1.textContent=Number(practice_466_1.textContent)+1;
+</script>
+
+<section id="task_467_1">
+	<h2>467.1</h2>
+	<ul id="practice_467_1"></ul>
+</section>
+<script>
+// 467.1
+let list_467_1=document.querySelector('#practice_467_1');for(let value_467_1 of ['one','two','three']){let li_467_1=document.createElement('li');li_467_1.textContent=value_467_1;list_467_1.append(li_467_1);}
+</script>
+
+<section id="task_467_2">
+	<h2>467.2</h2>
+	<ul id="practice_467_2"></ul>
+</section>
+<script>
+// 467.2
+let list_467_2=document.querySelector('#practice_467_2');for(let value_467_2 of ['one','two','three']){let li_467_2=document.createElement('li');li_467_2.textContent=value_467_2;li_467_2.onclick=()=>console.log(li_467_2.textContent);list_467_2.append(li_467_2);}
+</script>
+
+<section id="task_467_3">
+	<h2>467.3</h2>
+	<ul id="practice_467_3"></ul>
+</section>
+<script>
+// 467.3
+let list_467_3=document.querySelector('#practice_467_3');for(let value_467_3 of ['one','two','three']){let li_467_3=document.createElement('li');li_467_3.textContent=value_467_3;li_467_3.onclick=()=>{if(!li_467_3.textContent.endsWith('!'))li_467_3.textContent+='!';};list_467_3.append(li_467_3);}
+</script>
+
+<section id="task_467_4">
+	<h2>467.4</h2>
+	<ul id="practice_467_4"></ul>
+</section>
+<script>
+// 467.4
+let list_467_4=document.querySelector('#practice_467_4');for(let value_467_4 of ['one','two','three']){let li_467_4=document.createElement('li');li_467_4.textContent=value_467_4;li_467_4.onclick=()=>{if(!li_467_4.dataset.done){li_467_4.textContent+='!';li_467_4.dataset.done='1';}};list_467_4.append(li_467_4);}
+</script>
+
+<section id="task_468_1">
+	<h2>468.1</h2>
+	<table id="practice_468_1"></table>
+</section>
+<script>
+// 468.1
+let table_468_1=document.querySelector('#practice_468_1');for(let i_468_1=0;i_468_1<5;i_468_1++){let tr_468_1=document.createElement('tr');for(let j_468_1=0;j_468_1<5;j_468_1++){let td_468_1=document.createElement('td');td_468_1.textContent='';tr_468_1.append(td_468_1);}table_468_1.append(tr_468_1);}
+</script>
+
+<section id="task_468_2">
+	<h2>468.2</h2>
+	<table id="practice_468_2"></table>
+</section>
+<script>
+// 468.2
+let table_468_2=document.querySelector('#practice_468_2');for(let i_468_2=0;i_468_2<10;i_468_2++){let tr_468_2=document.createElement('tr');for(let j_468_2=0;j_468_2<5;j_468_2++){let td_468_2=document.createElement('td');td_468_2.textContent='';tr_468_2.append(td_468_2);}table_468_2.append(tr_468_2);}
+</script>
+
+<section id="task_468_3">
+	<h2>468.3</h2>
+	<table id="practice_468_3"></table>
+</section>
+<script>
+// 468.3
+let table_468_3=document.querySelector('#practice_468_3');for(let i_468_3=0;i_468_3<5;i_468_3++){let tr_468_3=document.createElement('tr');for(let j_468_3=0;j_468_3<5;j_468_3++){let td_468_3=document.createElement('td');td_468_3.textContent='x';tr_468_3.append(td_468_3);}table_468_3.append(tr_468_3);}
+</script>
+
+<section id="task_468_4">
+	<h2>468.4</h2>
+	<input id="rows_468_4" value="5"><input id="cols_468_4" value="10"><button id="button_468_4">create</button><table id="practice_468_4"></table>
+</section>
+<script>
+// 468.4
+document.querySelector('#button_468_4').onclick=()=>{let table_468_4=document.querySelector('#practice_468_4');table_468_4.innerHTML='';let rows_468_4=Number(document.querySelector('#rows_468_4').value),cols_468_4=Number(document.querySelector('#cols_468_4').value);for(let i_468_4=0;i_468_4<rows_468_4;i_468_4++){let tr_468_4=document.createElement('tr');for(let j_468_4=0;j_468_4<cols_468_4;j_468_4++)tr_468_4.append(document.createElement('td'));table_468_4.append(tr_468_4);}};
+</script>
+
+<section id="task_469_1">
+	<h2>469.1</h2>
+	<table id="practice_469_1"></table>
+</section>
+<script>
+// 469.1
+let table_469_1=document.querySelector('#practice_469_1');for(let i_469_1=0;i_469_1<5;i_469_1++){let tr_469_1=document.createElement('tr');for(let j_469_1=0;j_469_1<5;j_469_1++){let td_469_1=document.createElement('td');td_469_1.textContent=i_469_1*5+j_469_1+1;tr_469_1.append(td_469_1);}table_469_1.append(tr_469_1);}
+</script>
+
+<section id="task_469_2">
+	<h2>469.2</h2>
+	<table id="practice_469_2"></table>
+</section>
+<script>
+// 469.2
+let table_469_2=document.querySelector('#practice_469_2');for(let i_469_2=0;i_469_2<5;i_469_2++){let tr_469_2=document.createElement('tr');for(let j_469_2=0;j_469_2<5;j_469_2++){let td_469_2=document.createElement('td');td_469_2.textContent=(i_469_2*5+j_469_2+1)*2;tr_469_2.append(td_469_2);}table_469_2.append(tr_469_2);}
+</script>
+
+<section id="task_470_1">
+	<h2>470.1</h2>
+	<table id="practice_470_1"></table>
+</section>
+<script>
+// 470.1
+let data_470_1=[[1,2,3],[4,5,6],[7,8,9],[10,11,12]];let table_470_1=document.querySelector('#practice_470_1');for(let row_470_1 of data_470_1){let tr_470_1=document.createElement('tr');for(let value_470_1 of row_470_1){let td_470_1=document.createElement('td');td_470_1.textContent=value_470_1;tr_470_1.append(td_470_1);}table_470_1.append(tr_470_1);}
+</script>
+
+<section id="task_470_2">
+	<h2>470.2</h2>
+	<table id="practice_470_2"></table>
+</section>
+<script>
+// 470.2
+let data_470_2=[[1,2,3],[4,5,6],[7,8,9],[10,11,12]];let table_470_2=document.querySelector('#practice_470_2');for(let row_470_2 of data_470_2){let tr_470_2=document.createElement('tr');for(let value_470_2 of row_470_2){let td_470_2=document.createElement('td');td_470_2.textContent=value_470_2**2;tr_470_2.append(td_470_2);}table_470_2.append(tr_470_2);}
+</script>
+
+<section id="task_471_1">
+	<h2>471.1</h2>
+	<table id="practice_471_1"></table>
+</section>
+<script>
+// 471.1
+let employees_471_1=[{name:'employee1',age:30,salary:400},{name:'employee2',age:31,salary:500},{name:'employee3',age:32,salary:600}];let table_471_1=document.querySelector('#practice_471_1');for(let employee_471_1 of employees_471_1){let tr_471_1=document.createElement('tr');for(let key_471_1 of ['name','age','salary']){let td_471_1=document.createElement('td');td_471_1.textContent=employee_471_1[key_471_1];tr_471_1.append(td_471_1);}table_471_1.append(tr_471_1);}
+</script>
+
+<section id="task_471_2">
+	<h2>471.2</h2>
+	<table id="practice_471_2"></table>
+</section>
+<script>
+// 471.2
+let employees_471_2=[{name:'employee1',age:30,salary:400},{name:'employee2',age:31,salary:500},{name:'employee3',age:32,salary:600}];let table_471_2=document.querySelector('#practice_471_2');for(let employee_471_2 of employees_471_2){let tr_471_2=document.createElement('tr');for(let key_471_2 of ['name','age','salary']){let td_471_2=document.createElement('td');td_471_2.textContent=employee_471_2[key_471_2];if(key_471_2==='age')td_471_2.onclick=()=>td_471_2.textContent=Number(td_471_2.textContent)+1;tr_471_2.append(td_471_2);}table_471_2.append(tr_471_2);}
+</script>
+
+<section id="task_471_3">
+	<h2>471.3</h2>
+	<table id="practice_471_3"></table>
+</section>
+<script>
+// 471.3
+let employees_471_3=[{name:'employee1',age:30,salary:400},{name:'employee2',age:31,salary:500},{name:'employee3',age:32,salary:600}];let table_471_3=document.querySelector('#practice_471_3');for(let employee_471_3 of employees_471_3){let tr_471_3=document.createElement('tr');for(let key_471_3 of ['name','age','salary']){let td_471_3=document.createElement('td');td_471_3.textContent=employee_471_3[key_471_3];if(key_471_3==='salary')td_471_3.onclick=()=>td_471_3.textContent=Number(td_471_3.textContent)*1.1;tr_471_3.append(td_471_3);}table_471_3.append(tr_471_3);}
+</script>
+
+<section id="task_472_1">
+	<h2>472.1</h2>
+	<table id="practice_472_1"><tr><td>1</td></tr></table><button id="button_472_1">row</button>
+</section>
+<script>
+// 472.1
+document.querySelector('#button_472_1').onclick=()=>document.querySelector('#practice_472_1').insertAdjacentHTML('beforeend','<tr><td>new</td></tr>');
+</script>
+
+<section id="task_472_2">
+	<h2>472.2</h2>
+	<table id="practice_472_2"><tr><td></td><td></td></tr><tr><td></td><td></td></tr></table><button id="button_472_2">grow</button>
+</section>
+<script>
+// 472.2
+document.querySelector('#button_472_2').onclick=()=>{let table_472_2=document.querySelector('#practice_472_2');let tr_472_2=document.createElement('tr');for(let i_472_2=0;i_472_2<table_472_2.rows[0].cells.length+1;i_472_2++)tr_472_2.append(document.createElement('td'));table_472_2.append(tr_472_2);for(let row_472_2 of table_472_2.rows)row_472_2.append(document.createElement('td'));};
+</script>
+
+<section id="task_473_1">
+	<h2>473.1</h2>
+	<table id="practice_473_1"><tr><td>1</td><td>2</td></tr></table><button id="button_473_1">double</button>
+</section>
+<script>
+// 473.1
+document.querySelector('#button_473_1').onclick=()=>document.querySelectorAll('#practice_473_1 td').forEach(td_473_1=>td_473_1.textContent=Number(td_473_1.textContent)*2);
+</script>
+
+<section id="task_474_1">
+	<h2>474.1</h2>
+	<ul id="practice_474_1"><li>1</li><li>2</li></ul><button id="button_474_1">add</button>
+</section>
+<script>
+// 474.1
+let list_474_1=document.querySelector('#practice_474_1');list_474_1.onclick=event_474_1=>{if(event_474_1.target.tagName==='LI')event_474_1.target.remove();};document.querySelector('#button_474_1').onclick=()=>list_474_1.insertAdjacentHTML('beforeend','<li>new</li>');
+</script>
+
+<section id="task_475_1">
+	<h2>475.1</h2>
+	<ul id="practice_475_1"><li>1</li><li>2</li></ul>
+</section>
+<script>
+// 475.1
+for(let li_475_1 of document.querySelectorAll('#practice_475_1 li')){let link_475_1=document.createElement('a');link_475_1.href='#';link_475_1.textContent=' удалить';link_475_1.onclick=event_475_1=>{event_475_1.preventDefault();li_475_1.remove();};li_475_1.append(link_475_1);}
+</script>
+
+<section id="task_476_1">
+	<h2>476.1</h2>
+	<ul id="practice_476_1"><li>1</li><li>2</li></ul>
+</section>
+<script>
+// 476.1
+for(let li_476_1 of document.querySelectorAll('#practice_476_1 li')){let link_476_1=document.createElement('a');link_476_1.href='#';link_476_1.textContent=' удалить';link_476_1.onclick=event_476_1=>{event_476_1.preventDefault();li_476_1.remove();};li_476_1.append(link_476_1);}
+</script>
+
+<section id="task_476_2">
+	<h2>476.2</h2>
+	<table id="practice_476_2"><tr><td>1</td></tr><tr><td>2</td></tr></table>
+</section>
+<script>
+// 476.2
+for(let tr_476_2 of document.querySelectorAll('#practice_476_2 tr')){let td_476_2=document.createElement('td'),link_476_2=document.createElement('a');link_476_2.href='#';link_476_2.textContent='удалить';link_476_2.onclick=event_476_2=>{event_476_2.preventDefault();tr_476_2.remove();};td_476_2.append(link_476_2);tr_476_2.append(td_476_2);}
+</script>
+
+<section id="task_477_1">
+	<h2>477.1</h2>
+	<input id="input_477_1" value="text"><p id="result_477_1"></p>
+</section>
+<script>
+// 477.1
+let input_477_1=document.querySelector('#input_477_1');input_477_1.addEventListener('input',()=>document.querySelector('#result_477_1').textContent=input_477_1.value);
+</script>
+
+<section id="task_477_2">
+	<h2>477.2</h2>
+	<input id="input_477_2" value="text"><p id="result_477_2"></p>
+</section>
+<script>
+// 477.2
+let input_477_2=document.querySelector('#input_477_2');input_477_2.addEventListener('blur',()=>document.querySelector('#result_477_2').textContent=input_477_2.value);
+</script>
+
+<section id="task_478_1">
+	<h2>478.1</h2>
+	<p id="text_478_1">text</p><input id="input_478_1">
+</section>
+<script>
+// 478.1
+let text_478_1=document.querySelector('#text_478_1'),input_478_1=document.querySelector('#input_478_1');text_478_1.onclick=()=>{input_478_1.value=text_478_1.textContent;text_478_1.style.display='none';input_478_1.style.display='block';input_478_1.focus();};input_478_1.onblur=()=>{text_478_1.textContent=input_478_1.value;text_478_1.style.display='block';input_478_1.style.display='none';};
+</script>
+
+<section id="task_479_1">
+	<h2>479.1</h2>
+	<ul id="practice_479_1"><li>one</li><li>two</li></ul>
+</section>
+<script>
+// 479.1
+for(let li_479_1 of document.querySelectorAll('#practice_479_1 li'))li_479_1.onclick=()=>{let input_479_1=document.createElement('input');input_479_1.value=li_479_1.textContent;li_479_1.textContent='';li_479_1.append(input_479_1);input_479_1.focus();input_479_1.onblur=()=>li_479_1.textContent=input_479_1.value;};
+</script>
+
+<section id="task_479_2">
+	<h2>479.2</h2>
+	<table id="practice_479_2"><tr><td>one</td><td>two</td></tr></table>
+</section>
+<script>
+// 479.2
+for(let td_479_2 of document.querySelectorAll('#practice_479_2 td'))td_479_2.onclick=()=>{let input_479_2=document.createElement('input');input_479_2.value=td_479_2.textContent;td_479_2.textContent='';td_479_2.append(input_479_2);input_479_2.focus();input_479_2.onblur=()=>td_479_2.textContent=input_479_2.value;};
+</script>
+
+<section id="task_480_1">
+	<h2>480.1</h2>
+	<div id="practice_480_1"><p><span>one</span></p><p><span>two</span></p></div>
+</section>
+<script>
+// 480.1
+for(let p_480_1 of document.querySelectorAll('#practice_480_1 p')){let link_480_1=document.createElement('a');link_480_1.href='#';link_480_1.textContent=' удалить';link_480_1.onclick=event_480_1=>{event_480_1.preventDefault();p_480_1.remove();};p_480_1.append(link_480_1);for(let span_480_1 of p_480_1.querySelectorAll('span'))span_480_1.onclick=()=>{let input_480_1=document.createElement('input');input_480_1.value=span_480_1.textContent;span_480_1.replaceWith(input_480_1);input_480_1.onblur=()=>{span_480_1.textContent=input_480_1.value;input_480_1.replaceWith(span_480_1);};};}
+</script>
+
+<section id="task_480_2">
+	<h2>480.2</h2>
+	<div id="practice_480_2"><p>one</p><p>two</p></div>
+</section>
+<script>
+// 480.2
+for(let p_480_2 of document.querySelectorAll('#practice_480_2 p')){let span_480_2=document.createElement('span');span_480_2.textContent=p_480_2.textContent;p_480_2.textContent='';p_480_2.append(span_480_2);span_480_2.onclick=()=>{let input_480_2=document.createElement('input');input_480_2.value=span_480_2.textContent;span_480_2.replaceWith(input_480_2);input_480_2.onblur=()=>{span_480_2.textContent=input_480_2.value;input_480_2.replaceWith(span_480_2);};};}
+</script>
+
+<section id="task_481_1">
+	<h2>481.1</h2>
+	<p id="practice_481_1">text</p><a href="#" id="link_481_1">action</a>
+</section>
+<script>
+// 481.1
+document.querySelector('#link_481_1').onclick=event_481_1=>{event_481_1.preventDefault();document.querySelector('#practice_481_1').classList.add('crossed');};
+</script>
+
+<section id="task_481_2">
+	<h2>481.2</h2>
+	<p id="practice_481_2">text</p><a href="#" id="link_481_2">action</a>
+</section>
+<script>
+// 481.2
+document.querySelector('#link_481_2').onclick=event_481_2=>{event_481_2.preventDefault();document.querySelector('#practice_481_2').classList.add('crossed');};
+</script>
+
+<section id="task_481_3">
+	<h2>481.3</h2>
+	<p id="practice_481_3">text</p><a href="#" id="link_481_3">action</a>
+</section>
+<script>
+// 481.3
+document.querySelector('#link_481_3').onclick=event_481_3=>{event_481_3.preventDefault();document.querySelector('#practice_481_3').classList.add('active');};
+</script>
+
+<section id="task_481_4">
+	<h2>481.4</h2>
+	<p id="practice_481_4">text</p><a href="#" id="link_481_4">action</a>
+</section>
+<script>
+// 481.4
+document.querySelector('#link_481_4').onclick=event_481_4=>{event_481_4.preventDefault();document.querySelector('#practice_481_4').classList.toggle('active');};
+</script>
+
+<section id="task_482_1">
+	<h2>482.1</h2>
+	<p id="practice_482_1">text</p><button id="button_482_1">show/hide</button>
+</section>
+<script>
+// 482.1
+let elem_482_1=document.querySelector('#practice_482_1');document.querySelector('#button_482_1').onclick=()=>elem_482_1.hidden=!elem_482_1.hidden;
+</script>
+
+<section id="task_483_1">
+	<h2>483.1</h2>
+	<p id="practice_483_1">text</p><button id="button_483_1">show/hide</button>
+</section>
+<script>
+// 483.1
+document.querySelector('#button_483_1').onclick=()=>document.querySelector('#practice_483_1').hidden=!document.querySelector('#practice_483_1').hidden;
+</script>
+
+<section id="task_483_2">
+	<h2>483.2</h2>
+	<p id="practice_483_2">text</p><button id="button_483_2">show/hide</button>
+</section>
+<script>
+// 483.2
+document.querySelector('#button_483_2').onclick=()=>document.querySelector('#practice_483_2').hidden=!document.querySelector('#practice_483_2').hidden;
+</script>
+
+<section id="task_483_3">
+	<h2>483.3</h2>
+	<p id="practice_483_3">text</p><button id="button_483_3">show/hide</button>
+</section>
+<script>
+// 483.3
+document.querySelector('#button_483_3').onclick=()=>document.querySelector('#practice_483_3').hidden=!document.querySelector('#practice_483_3').hidden;
+</script>
+
+<section id="task_484_1">
+	<h2>484.1</h2>
+	<ul id="practice_484_1"><li>one</li><li>two</li></ul>
+</section>
+<script>
+// 484.1
+for(let li_484_1 of document.querySelectorAll('#practice_484_1 li'))li_484_1.onclick=()=>li_484_1.classList.add('active');
+</script>
+
+<section id="task_484_2">
+	<h2>484.2</h2>
+	<ul id="practice_484_2"><li>one</li><li>two</li></ul>
+</section>
+<script>
+// 484.2
+for(let li_484_2 of document.querySelectorAll('#practice_484_2 li'))li_484_2.onclick=()=>li_484_2.classList.toggle('active');
+</script>
+
+<section id="task_485_1">
+	<h2>485.1</h2>
+	<p id="practice_485_1">text</p>
+</section>
+<script>
+// 485.1
+document.querySelector('#practice_485_1').onclick=event_485_1=>event_485_1.target.classList.toggle('active');
+</script>
+
+<section id="task_485_2">
+	<h2>485.2</h2>
+	<p>classList.toggle adds a class on one click and removes it on the next click.</p>
+</section>
+<script>
+// 485.2
+console.log('toggle');
+</script>
+
+<section id="task_486_1">
+	<h2>486.1</h2>
+	<ul id="practice_486_1"></ul>
+</section>
+<script>
+// 486.1
+let list_486_1=document.querySelector('#practice_486_1');for(let value_486_1 of ['one','two','three']){let li_486_1=document.createElement('li');li_486_1.textContent=value_486_1;list_486_1.append(li_486_1);}
+</script>
+
+<section id="task_486_2">
+	<h2>486.2</h2>
+	<ul id="practice_486_2"><li>one</li><li>two</li></ul>
+</section>
+<script>
+// 486.2
+let list_486_2=document.querySelector('#practice_486_2');list_486_2.onclick=event_486_2=>{if(event_486_2.target.tagName==='LI'){let input_486_2=document.createElement('input');input_486_2.value=event_486_2.textContent;event_486_2.textContent='';event_486_2.append(input_486_2);input_486_2.focus();input_486_2.onblur=()=>event_486_2.textContent=input_486_2.value;}};
+</script>
+
+<section id="task_486_3">
+	<h2>486.3</h2>
+	<ul id="practice_486_3"><li>one</li><li>two</li></ul>
+</section>
+<script>
+// 486.3
+let list_486_3=document.querySelector('#practice_486_3');list_486_3.onclick=event_486_3=>{if(event_486_3.target.tagName==='LI'){let input_486_3=document.createElement('input');input_486_3.value=event_486_3.textContent;event_486_3.textContent='';event_486_3.append(input_486_3);input_486_3.focus();input_486_3.onblur=()=>event_486_3.textContent=input_486_3.value;}};
+</script>
+
+<section id="task_486_4">
+	<h2>486.4</h2>
+	<ul id="practice_486_4"><li>one</li><li>two</li></ul>
+</section>
+<script>
+// 486.4
+let list_486_4=document.querySelector('#practice_486_4');list_486_4.onclick=event_486_4=>{if(event_486_4.target.tagName==='LI'){let input_486_4=document.createElement('input');input_486_4.value=event_486_4.textContent;event_486_4.textContent='';event_486_4.append(input_486_4);input_486_4.focus();input_486_4.onblur=()=>event_486_4.textContent=input_486_4.value;}};
+</script>
+
+<section id="task_486_5">
+	<h2>486.5</h2>
+	<ul id="practice_486_5"><li>one</li><li>two</li></ul>
+</section>
+<script>
+// 486.5
+let list_486_5=document.querySelector('#practice_486_5');list_486_5.onclick=event_486_5=>{if(event_486_5.target.tagName==='LI'){let input_486_5=document.createElement('input');input_486_5.value=event_486_5.textContent;event_486_5.textContent='';event_486_5.append(input_486_5);input_486_5.focus();input_486_5.onblur=()=>event_486_5.textContent=input_486_5.value;}};
+</script>
+
+<section id="task_486_6">
+	<h2>486.6</h2>
+	<table id="practice_486_6"></table><button id="button_486_6">add</button>
+</section>
+<script>
+// 486.6
+let table_486_6=document.querySelector('#practice_486_6');for(let employee_486_6 of [{name:'employee1',age:30,salary:400},{name:'employee2',age:31,salary:500},{name:'employee3',age:32,salary:600}]){let tr_486_6=document.createElement('tr');for(let key_486_6 of ['name','age','salary']){let td_486_6=document.createElement('td');td_486_6.textContent=employee_486_6[key_486_6];tr_486_6.append(td_486_6);}table_486_6.append(tr_486_6);}document.querySelector('#button_486_6').onclick=()=>table_486_6.insertAdjacentHTML('beforeend','<tr><td>new</td><td>0</td><td>0</td></tr>');
+</script>
+
+<section id="task_486_7">
+	<h2>486.7</h2>
+	<table id="practice_486_7"></table><button id="button_486_7">add</button>
+</section>
+<script>
+// 486.7
+let table_486_7=document.querySelector('#practice_486_7');for(let employee_486_7 of [{name:'employee1',age:30,salary:400},{name:'employee2',age:31,salary:500},{name:'employee3',age:32,salary:600}]){let tr_486_7=document.createElement('tr');for(let key_486_7 of ['name','age','salary']){let td_486_7=document.createElement('td');td_486_7.textContent=employee_486_7[key_486_7];tr_486_7.append(td_486_7);}table_486_7.append(tr_486_7);}document.querySelector('#button_486_7').onclick=()=>table_486_7.insertAdjacentHTML('beforeend','<tr><td>new</td><td>0</td><td>0</td></tr>');
+</script>
+
+<section id="task_486_8">
+	<h2>486.8</h2>
+	<table id="practice_486_8"></table><button id="button_486_8">add</button>
+</section>
+<script>
+// 486.8
+let table_486_8=document.querySelector('#practice_486_8');for(let employee_486_8 of [{name:'employee1',age:30,salary:400},{name:'employee2',age:31,salary:500},{name:'employee3',age:32,salary:600}]){let tr_486_8=document.createElement('tr');for(let key_486_8 of ['name','age','salary']){let td_486_8=document.createElement('td');td_486_8.textContent=employee_486_8[key_486_8];tr_486_8.append(td_486_8);}table_486_8.append(tr_486_8);}document.querySelector('#button_486_8').onclick=()=>table_486_8.insertAdjacentHTML('beforeend','<tr><td>new</td><td>0</td><td>0</td></tr>');
+</script>
+
+<section id="task_486_9">
+	<h2>486.9</h2>
+	<table id="practice_486_9"></table><button id="button_486_9">add</button>
+</section>
+<script>
+// 486.9
+let table_486_9=document.querySelector('#practice_486_9');for(let employee_486_9 of [{name:'employee1',age:30,salary:400},{name:'employee2',age:31,salary:500},{name:'employee3',age:32,salary:600}]){let tr_486_9=document.createElement('tr');for(let key_486_9 of ['name','age','salary']){let td_486_9=document.createElement('td');td_486_9.textContent=employee_486_9[key_486_9];tr_486_9.append(td_486_9);}table_486_9.append(tr_486_9);}document.querySelector('#button_486_9').onclick=()=>table_486_9.insertAdjacentHTML('beforeend','<tr><td>new</td><td>0</td><td>0</td></tr>');
+</script>
+
+<section id="task_486_10">
+	<h2>486.10</h2>
+	<ul id="practice_486_10"></ul>
+</section>
+<script>
+// 486.10
+let list_486_10=document.querySelector('#practice_486_10');for(let employee_486_10 of [{name:'employee1',age:30,salary:400},{name:'employee2',age:31,salary:500},{name:'employee3',age:32,salary:600}]){let li_486_10=document.createElement('li');li_486_10.textContent=employee_486_10.name+' '+employee_486_10.age+' '+employee_486_10.salary;list_486_10.append(li_486_10);}
+</script>
+
+<section id="task_486_11">
+	<h2>486.11</h2>
+	<ul id="practice_486_11"></ul>
+</section>
+<script>
+// 486.11
+let list_486_11=document.querySelector('#practice_486_11');for(let employee_486_11 of [{name:'employee1',age:30,salary:400},{name:'employee2',age:31,salary:500},{name:'employee3',age:32,salary:600}]){let li_486_11=document.createElement('li');li_486_11.textContent=employee_486_11.name+' '+employee_486_11.age+' '+employee_486_11.salary;list_486_11.append(li_486_11);}
+</script>
+
+<section id="task_486_12">
+	<h2>486.12</h2>
+	<ul id="practice_486_12"></ul>
+</section>
+<script>
+// 486.12
+let list_486_12=document.querySelector('#practice_486_12');for(let employee_486_12 of [{name:'employee1',age:30,salary:400},{name:'employee2',age:31,salary:500},{name:'employee3',age:32,salary:600}]){let li_486_12=document.createElement('li');li_486_12.textContent=employee_486_12.name+' '+employee_486_12.age+' '+employee_486_12.salary;list_486_12.append(li_486_12);}
+</script>
+
+<section id="task_486_13">
+	<h2>486.13</h2>
+	<ul id="practice_486_13"></ul>
+</section>
+<script>
+// 486.13
+let list_486_13=document.querySelector('#practice_486_13');for(let employee_486_13 of [{name:'employee1',age:30,salary:400},{name:'employee2',age:31,salary:500},{name:'employee3',age:32,salary:600}]){let li_486_13=document.createElement('li');li_486_13.textContent=employee_486_13.name+' '+employee_486_13.age+' '+employee_486_13.salary;list_486_13.append(li_486_13);}
+</script>
+</body>
+</html>

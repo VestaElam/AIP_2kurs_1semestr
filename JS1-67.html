@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>JavaScript 1-67</title>
+	</head>
+	<body>
+		<script>
+		alert('Привет, мир!');
+		</script>
+		<script src="script.js"></script>
+		<script src="script1.js"></script>
+		<script src="script2.js"></script>
+		<script src="script3.js"></script>
+		<script src="script.js?v=1"></script>
+		<script>
+		'use strict';
+		</script>
+		<script>
+		// Однострочный комментарий
+		/* Многострочный
+		комментарий */
+		</script>
+		<script>
+		let num_1 = 123;
+		alert(num_1);
+		</script>
+		<script>
+		let a_2 = 1;
+		let b_3 = 2;
+		let c_4 = 3;
+		
+		let d_5 = 1, e_6 = 2, f_7 = 3;
+		
+		let g_8, h_9, i_10;
+		g_8 = 1;
+		h_9 = 2;
+		i_10 = 3;
+		</script>
+		<script>
+		let a_11 = 10;
+		alert(a_11);
+		a_11 = 20;
+		alert(a_11);
+		</script>
+		<script>
+		let a_12 = 1 + 2 + 3;
+		alert(a_12);
+		</script>
+		<script>
+		let a_13 = 10;
+		let b_14 = 2;
+		alert(a_13 + b_14);
+		alert(a_13 - b_14);
+		alert(a_13 * b_14);
+		alert(a_13 / b_14);
+		</script>
+		<script>
+		let c_15 = 10;
+		let d_16 = 5;
+		let result_17 = c_15 + d_16;
+		alert(result_17);
+		</script>
+		<script>
+		let a_18 = 1;
+		let b_19 = 2;
+		let c_20 = 3;
+		alert(a_18 + b_19 + c_20);
+		</script>
+		<script>
+		let a_21 = 10;
+		let b_22 = 5;
+		let c_23 = a_21 - b_22;
+		let d_24 = 7;
+		let result_25 = c_23 + d_24;
+		alert(result_25);
+		</script>
+		<script>
+		let a_26 = 5 + 5 * 3;
+		alert(a_26);
+		</script>
+		<script>
+		let a_27 = 5 + 5 * 3 + 3;
+		alert(a_27);
+		</script>
+		<script>
+		let a_28 = 8 / 2 + 2;
+		alert(a_28);
+		</script>
+		<script>
+		let a_29 = 8 + 2 / 2;
+		alert(a_29);
+		</script>
+		<script>
+		let a_30 = 8 / 2 * 2;
+		alert(a_30);
+		</script>
+		<script>
+		let a_31 = 8 * 4 / 2 / 2;
+		alert(a_31);
+		</script>
+		<script>
+		let a_32 = (2 + 3) * (2 + 3);
+		alert(a_32);
+		</script>
+		<script>
+		let a_33 = (2 + 3) * 2 + 3;
+		alert(a_33);
+		</script>
+		<script>
+		let a_34 = 2 * (2 + 4 * (3 + 1));
+		alert(a_34);
+		</script>
+		<script>
+		let a_35 = 2 * 8 / 4;
+		alert(a_35);
+		</script>
+		<script>
+		let a_36 = (2 * 8) / 4;
+		alert(a_36);
+		</script>
+		<script>
+		let a_37 = 2 * (8 / 4);
+		alert(a_37);
+		</script>
+		<script>
+		let a_38 = 1.5;
+		let b_39 = 0.75;
+		alert(a_38 + b_39);
+		</script>
+		<script>
+		let a_40 = -100;
+		alert(a_40);
+		</script>
+		<script>
+		let a_41 = 10;
+		alert(-a_41);
+		</script>
+		<script>
+		let a_42 = 13;
+		let b_43 = 5;
+		alert(a_42 % b_43);
+		</script>
+		<script>
+		alert(2 ** 10);
+		</script>
+		<script>
+		let a_44 = 3 * 2 ** 3;
+		alert(a_44);
+		</script>
+		<script>
+		let a_45 = (3 * 2) ** 3;
+		alert(a_45);
+		</script>
+		<script>
+		let a_46 = 3 * 2 ** (3 + 1);
+		alert(a_46);
+		</script>
+		<script>
+		let a_47 = 2 ** 3 * 3;
+		alert(a_47);
+		</script>
+		<script>
+		let a_48 = 3 * 2 ** 3 * 3;
+		alert(a_48);
+		</script>
+		<script>
+		let firstName_49 = 'Иван';
+		let lastName_50 = 'Иванов';
+		alert(firstName_49);
+		alert(lastName_50);
+		</script>
+		<script>
+		let str_51 = '!!!';
+		alert(str_51);
+		</script>
+		<script>
+		let str1_52 = 'java';
+		let str2_53 = 'script';
+		alert(str1_52 + str2_53);
+		</script>
+		<script>
+		let str1_54 = 'hello';
+		let str2_55 = 'world';
+		alert(str1_54 + ' ' + str2_55);
+		</script>
+		<script>
+		let str_56 = 'abcde';
+		alert(str_56.length);
+		</script>
+		<script>
+		let str1_57 = 'xxx';
+		let str2_58 = 'yyy';
+		let txt_59 = `aaa ${str1_57} bbb ${str2_58} ccc`;
+		</script>
+		<script>
+		let str_60 = `a
+		b
+		c`;
+		</script>
+		<script>
+		let a_61;
+		alert(a_61);
+		</script>
+		<script>
+		let a_62 = null;
+		alert(a_62);
+		</script>
+		<script>
+		let a_63 = true;
+		alert(a_63);
+		</script>
+		<script>
+		let a_64 = false;
+		alert(a_64);
+		</script>
+		<script>
+		let str1_65 = 'abc';
+		let str2_66 = 'def';
+		alert(str1_65 * str2_66);
+		</script>
+		<script>
+		alert(10 / 0);
+		</script>
+		<script>
+		alert(-10 / 0);
+		</script>
+		<script>
+		let num_67 = 123;
+		console.log(num_67);
+		</script>
+		<script>
+		let a_68 = 1;
+		let b_69 = 2;
+		let c_70 = 3;
+		console.log(a_68, b_69, c_70);
+		</script>
+		<script>
+		console.log(123);
+		console.log('text');
+		console.log(true);
+		console.log(false);
+		console.log(undefined);
+		console.log(null);
+		console.log(NaN);
+		console.log(Infinity);
+		console.log(-Infinity);
+		</script>
+		<script>
+		
+		console.log(typeof unknownVariable);
+		</script>
+		<script>
+		const PI_71 = 3.14;
+		let r_72 = 5;
+		alert(2 * PI_71 * r_72);
+		</script>
+		<script>
+		let a_73 = '5' + '2';
+		alert(a_73);
+		</script>
+		<script>
+		let a_74 = '5' + 2;
+		alert(a_74);
+		</script>
+		<script>
+		let a_75 = 5 + '2';
+		alert(a_75);
+		</script>
+		<script>
+		let a_76 = 5 + 2;
+		alert(a_76);
+		</script>
+		<script>
+		let a_77 = '5' * '2';
+		alert(a_77);
+		</script>
+		<script>
+		let a_78 = '5' - '2';
+		alert(a_78);
+		</script>
+		<script>
+		let a_79 = '5' / '2';
+		alert(a_79);
+		</script>
+		<script>
+		let a_80 = '5' % '2';
+		alert(a_80);
+		</script>
+		<script>
+		let a_81 = '5s' * '2';
+		alert(a_81);
+		</script>
+		<script>
+		let a_82 = '5s' + '2';
+		alert(a_82);
+		</script>
+		<script>
+		let a_83 = (-'5') + (-'2');
+		alert(a_83);
+		</script>
+		<script>
+		let a_84 = '5' * 1 + '2' * 1;
+		alert(a_84);
+		</script>
+		<script>
+		let a_85 = '5' * '1' + '2' * '1';
+		alert(a_85);
+		</script>
+		<script>
+		let a_86 = '' + 3 + 1;
+		alert(a_86);
+		</script>
+		<script>
+		let a_87 = '10';
+		let b_88 = '20';
+		alert(Number(a_87) + Number(b_88));
+		</script>
+		<script>
+		alert( Number('2') + Number('3') );
+		</script>
+		<script>
+		alert( 2 + Number('3') );
+		</script>
+		<script>
+		alert( '2' + Number('3') );
+		</script>
+		<script>
+		let a_89 = +'2';
+		let b_90 = +'3';
+		alert(a_89 + b_90);
+		</script>
+		<script>
+		let a_91 = '5px';
+		let b_92 = '6px';
+		alert(parseInt(a_91) + parseInt(b_92));
+		</script>
+		<script>
+		let a_93 = '5.5px';
+		let b_94 = '6.25px';
+		alert(parseFloat(a_93) + parseFloat(b_94));
+		</script>
+		<script>
+		let a_95 = '5.5px';
+		let b_96 = '6.25px';
+		alert(parseFloat(a_95) + parseFloat(b_96) + 'px');
+		</script>
+		<script>
+		let a_97 = 123;
+		let b_98 = 456;
+		alert(String(a_97) + String(b_98));
+		</script>
+		<script>
+		let num_99 = 12345;
+		alert(String(num_99).length);
+		</script>
+		<script>
+		let a_100 = 123;
+		let b_101 = 4567;
+		alert(String(a_100).length + String(b_101).length);
+		</script>
+		<script>
+		alert(true + 3);
+		</script>
+		<script>
+		alert(true + true);
+		</script>
+		<script>
+		alert(true - true);
+		</script>
+		<script>
+		alert(true + false);
+		</script>
+		<script>
+		alert('1' + true);
+		</script>
+		<script>
+		alert( String(true) + 1 );
+		</script>
+		<script>
+		alert( String(true) + Number(true) );
+		</script>
+		<script>
+		let test_102 = Boolean(3);
+		alert(test_102);
+		</script>
+		<script>
+		let test_103 = Boolean(0);
+		alert(test_103);
+		</script>
+		<script>
+		let test_104 = Boolean(-1);
+		alert(test_104);
+		</script>
+		<script>
+		let test_105 = Boolean(-0);
+		alert(test_105);
+		</script>
+		<script>
+		let test_106 = Boolean(+0);
+		alert(test_106);
+		</script>
+		<script>
+		let test_107 = Boolean('abc');
+		alert(test_107);
+		</script>
+		<script>
+		let test_108 = Boolean('');
+		alert(test_108);
+		</script>
+		<script>
+		let test_109 = Boolean('0');
+		alert(test_109);
+		</script>
+		<script>
+		let test_110 = Boolean(true);
+		alert(test_110);
+		</script>
+		<script>
+		let test_111 = Boolean(false);
+		alert(test_111);
+		</script>
+		<script>
+		let test_112 = Boolean('true');
+		alert(test_112);
+		</script>
+		<script>
+		let test_113 = Boolean('false');
+		alert(test_113);
+		</script>
+		<script>
+		let test_114 = Boolean(null);
+		alert(test_114);
+		</script>
+		<script>
+		let test_115 = Boolean('null');
+		alert(test_115);
+		</script>
+		<script>
+		let test_116 = Boolean(undefined);
+		alert(test_116);
+		</script>
+		<script>
+		let test_117 = Boolean('undefined');
+		alert(test_117);
+		</script>
+		<script>
+		let test_118 = Boolean(NaN);
+		alert(test_118);
+		</script>
+		<script>
+		let test_119 = Boolean('NaN');
+		alert(test_119);
+		</script>
+		<script>
+		let test_120 = Boolean(3 * 'abc');
+		alert(test_120);
+		</script>
+		<script>
+		let test_121 = Boolean(Infinity);
+		alert(test_121);
+		</script>
+		<script>
+		let test_122 = Boolean(1 / 0);
+		alert(test_122);
+		</script>
+		<script>
+		let str_123 = 'abcde';
+		alert(str_123[0]);
+		alert(str_123[2]);
+		alert(str_123[4]);
+		</script>
+		<script>
+		let str_124 = 'abcde';
+		let result_125 = str_124[4] + str_124[3] + str_124[2] + str_124[1] + str_124[0];
+		</script>
+		<script>
+		let str_126 = 'abcde';
+		let num_127 = 2;
+		alert(str_126[num_127]);
+		</script>
+		<script>
+		let str_128 = 'abcde';
+		alert(str_128[str_128.length - 1]);
+		</script>
+		<script>
+		let str_129 = 'abcde';
+		alert(str_129[str_129.length - 2]);
+		</script>
+		<script>
+		let str_130 = 'abcde';
+		alert(str_130[str_130.length - 3]);
+		</script>
+		<script>
+		let str_131 = '12345';
+		alert(Number(str_131[0]) + Number(str_131[1]) + Number(str_131[2]) + Number(str_131[3]) + Number(str_131[4]));
+		</script>
+		<script>
+		let num_132 = 12345;
+		let str_133 = String(num_132);
+		alert(Number(str_133[0]) + Number(str_133[1]) + Number(str_133[2]) + Number(str_133[3]) + Number(str_133[4]));
+		</script>
+		<script>
+		let num_134 = 12345;
+		let str_135 = String(num_134);
+		alert(str_135[0] * str_135[1] * str_135[2] * str_135[3] * str_135[4]);
+		</script>
+		<script>
+		let num_136 = 12345;
+		let str_137 = String(num_136);
+		alert(Number(str_137[4] + str_137[3] + str_137[2] + str_137[1] + str_137[0]));
+		</script>
+		<script>
+		let num_138 = 1;
+		num_138 = num_138 + 1;
+		num_138 = num_138 + 1;
+		
+		alert(num_138);
+		</script>
+		<script>
+		let num_139 = 1;
+		num_139 = num_139 + 2;
+		num_139 = num_139 + 3;
+		
+		alert(num_139);
+		</script>
+		<script>
+		let num_140 = 47;
+		num_140 += 7;
+		num_140 -= 18;
+		num_140 *= 10;
+		num_140 /= 15;
+		alert(num_140);
+		</script>
+		<script>
+		let num_141 = 10;
+		num_141++;
+		num_141++;
+		num_141--;
+		alert(num_141);
+		</script>
+		<script>
+		let num_142 = 3;
+		alert(++num_142);
+		</script>
+		<script>
+		let num_143 = 3;
+		alert(num_143++);
+		</script>
+		<script>
+		let num_144 = 3;
+		alert(--num_144);
+		</script>
+		<script>
+		let num_145 = 3;
+		alert(num_145--);
+		</script>
+		<script>
+		let num1_146 = 3;
+		let num2_147 = ++num1_146;
+		alert(num1_146);
+		alert(num2_147);
+		</script>
+		<script>
+		let num1_148 = 3;
+		let num2_149 = num1_148++;
+		alert(num1_148);
+		alert(num2_149);
+		</script>
+		<script>
+		let num1_150 = 3;
+		let num2_151 = --num1_150;
+		alert(num1_150);
+		alert(num2_151);
+		</script>
+		<script>
+		let num1_152 = 3;
+		let num2_153 = num1_152--;
+		alert(num1_152);
+		alert(num2_153);
+		</script>
+		<script>
+		let num1_154 = 3;
+		num1_154++;
+		let num2_155 = num1_154--;
+		alert(num1_154++);
+		alert(--num2_155);
+		</script>
+		<script>
+		alert(0.1 * 0.2);
+		</script>
+		<script>
+		alert(0.3 - 0.1);
+		</script>
+		<script>
+		let age_156 = prompt('Сколько вам лет?');
+		alert(age_156);
+		</script>
+		<script>
+		let num1_157 = Number(prompt('Введите первое число'));
+		let num2_158 = Number(prompt('Введите второе число'));
+		alert(num1_157 + num2_158);
+		</script>
+		<script>
+		let a_159 = Number(prompt('Введите сторону квадрата'));
+		alert(a_159 * a_159);
+		</script>
+		<script>
+		let a_160 = Number(prompt('Введите первую сторону прямоугольника'));
+		let b_161 = Number(prompt('Введите вторую сторону прямоугольника'));
+		alert(2 * (a_160 + b_161));
+		</script>
+		<script>
+		document.write('text');
+		</script>
+		<script>
+		document.write('<i>text</i>');
+		</script>
+		<script>
+		let str_162 = 'text';
+		document.write('<i>' + str_162 + '</i>');
+		</script>
+		<script>
+		document.write('1<br>2<br>3<br>4<br>5');
+		</script>
+		<script>
+		let num1_163 = 1;
+		let num2_164 = 2;
+		console.log('сумма: ' + (num1_163 + num2_164));
+		</script>
+		<script>
+		let a_165 = 1;
+		let b_166 = 2;
+		console.log(a_165 + b_166);
+		</script>
+		<script>
+		let num_167 = '123';
+		let sum_168 = Number(num_167[0]) + Number(num_167[1]) + Number(num_167[2]);
+		console.log(sum_168);
+		</script>
+		<script>
+		let num_169 = 123;
+		let str_170 = String(num_169);
+		console.log(str_170[0]);
+		</script>
+		<script>
+		let a_171 = 0;
+		console.log(++a_171);
+		</script>
+		<script>
+		let num_172 = 123;
+		console.log(String(num_172).length);
+		</script>
+		<script>
+		let a_173 = 24 * 60 * 60;
+		console.log(a_173);
+		</script>
+		<script>
+		let num_174 = 123;
+		let str_175 = String(num_174);
+		console.log(str_175.length);
+		</script>
+		<script>
+		let num_176 = 123;
+		let str_177 = String(num_176);
+		console.log(str_177[str_177.length - 1]);
+		</script>
+		<script>
+		let num_178 = 123;
+		let str_179 = String(num_178);
+		console.log(str_179.length);
+		</script>
+		<script>
+		let num_180 = 123;
+		let str_181 = String(num_180);
+		console.log(str_181[str_181.length - 1]);
+		</script>
+		<script>
+		let a_182 = '123';
+		let b_183 = '456';
+		let s_184 = Number(a_182) + Number(b_183);
+		console.log(s_184);
+		</script>
+		<script>
+		alert(24 * 60 * 60);
+		</script>
+		<script>
+		alert(30 * 24 * 60 * 60);
+		</script>
+		<script>
+		alert(365 * 24 * 60 * 60);
+		</script>
+		<script>
+		alert(24 * 60);
+		</script>
+		<script>
+		alert(365 * 24 * 60);
+		</script>
+		<script>
+		alert(1024 ** 2);
+		</script>
+		<script>
+		alert(1024 ** 3);
+		</script>
+		<script>
+		alert(10 * 1024 ** 3);
+		</script>
+		<script>
+		alert(1024 ** 4);
+		</script>
+		<script>
+		alert(1024 ** 3);
+		</script>
+		<script>
+		let r_185 = 5;
+		let s_186 = 3.14 * r_185 * r_185;
+		alert(s_186);
+		</script>
+		<script>
+		let a_187 = 5;
+		let s_188 = a_187 * a_187;
+		alert(s_188);
+		</script>
+		<script>
+		let a_189 = 5;
+		let b_190 = 10;
+		let s_191 = a_189 * b_190;
+		alert(s_191);
+		</script>
+		<script>
+		let a_192 = 5;
+		let b_193 = 10;
+		let p_194 = 2 * (a_192 + b_193);
+		alert(p_194);
+		</script>
+		<script>
+		let tc_195 = 20;
+		let tf_196 = tc_195 * 9 / 5 + 32;
+		alert(tf_196);
+		</script>
+		<script>
+		let tf_197 = 68;
+		let tc_198 = (tf_197 - 32) * 5 / 9;
+		alert(tc_198);
+		</script>
+	</body>
+</html>
+

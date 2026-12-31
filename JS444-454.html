@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>JavaScript 444-454</title></head>
+<body>
+<section id="task_444_1">
+	<h2>444.1</h2>
+	<p>setInterval</p>
+</section>
+<script>
+// 444.1
+let timer_444_1=setInterval(()=>console.log('timer'),3000); setTimeout(()=>clearInterval(timer_444_1),3100);
+</script>
+
+<section id="task_445_1">
+	<h2>445.1</h2>
+	<p>100</p>
+</section>
+<script>
+// 445.1
+let counter_445_1=100; let timer_445_1=setInterval(()=>{counter_445_1--;console.log(counter_445_1);if(counter_445_1<=0)clearInterval(timer_445_1);},1000);
+</script>
+
+<section id="task_446_1">
+	<h2>446.1</h2>
+	<p>10</p>
+</section>
+<script>
+// 446.1
+let counter_446_1=10; let timer_446_1=setInterval(()=>{console.log(--counter_446_1);if(counter_446_1<=0)clearInterval(timer_446_1);},1000);
+</script>
+
+<section id="task_447_1">
+	<h2>447.1</h2>
+	<button id="button_447_1">start</button>
+</section>
+<script>
+// 447.1
+let timer_447_1; document.querySelector('#button_447_1').onclick=()=>{let counter_447_1=100;clearInterval(timer_447_1);timer_447_1=setInterval(()=>{console.log(counter_447_1--);if(counter_447_1<0)clearInterval(timer_447_1);},1000);};
+</script>
+
+<section id="task_448_1">
+	<h2>448.1</h2>
+	<button id="button_448_1">start</button>
+</section>
+<script>
+// 448.1
+let timer_448_1=null; document.querySelector('#button_448_1').onclick=()=>{if(timer_448_1)return;let counter_448_1=100;timer_448_1=setInterval(()=>{console.log(counter_448_1--);if(counter_448_1<0){clearInterval(timer_448_1);timer_448_1=null;}},1000);};
+</script>
+
+<section id="task_449_1">
+	<h2>449.1</h2>
+	<button id="start_449_1">start</button><button id="stop_449_1">stop</button>
+</section>
+<script>
+// 449.1
+let timer_449_1=null; document.querySelector('#start_449_1').onclick=()=>{if(timer_449_1)return;timer_449_1=setInterval(()=>console.log(new Date().toLocaleTimeString()),1000);}; document.querySelector('#stop_449_1').onclick=()=>{clearInterval(timer_449_1);timer_449_1=null;};
+</script>
+
+<section id="task_449_2">
+	<h2>449.2</h2>
+	<button id="start_449_2">start</button><button id="stop_449_2">stop</button>
+</section>
+<script>
+// 449.2
+let timer_449_2=null; document.querySelector('#start_449_2').onclick=()=>{if(timer_449_2)return;timer_449_2=setInterval(()=>console.log(new Date().toLocaleTimeString()),1000);}; document.querySelector('#stop_449_2').onclick=()=>{clearInterval(timer_449_2);timer_449_2=null;};
+</script>
+
+<section id="task_449_3">
+	<h2>449.3</h2>
+	<button id="start_449_3">start</button><button id="stop_449_3">stop</button>
+</section>
+<script>
+// 449.3
+let timer_449_3=null; document.querySelector('#start_449_3').onclick=()=>{if(timer_449_3)return;timer_449_3=setInterval(()=>console.log(new Date().toLocaleTimeString()),1000);}; document.querySelector('#stop_449_3').onclick=()=>{clearInterval(timer_449_3);timer_449_3=null;};
+</script>
+
+<section id="task_449_4">
+	<h2>449.4</h2>
+	<button id="start_449_4">start</button><button id="stop_449_4">stop</button>
+</section>
+<script>
+// 449.4
+let timer_449_4=null; document.querySelector('#start_449_4').onclick=()=>{if(timer_449_4)return;timer_449_4=setInterval(()=>console.log(new Date().toLocaleTimeString()),1000);}; document.querySelector('#stop_449_4').onclick=()=>{clearInterval(timer_449_4);timer_449_4=null;};
+</script>
+
+<section id="task_449_5">
+	<h2>449.5</h2>
+	<button id="start_449_5">start</button><button id="stop_449_5">stop</button>
+</section>
+<script>
+// 449.5
+let timer_449_5=null; document.querySelector('#start_449_5').onclick=()=>{if(timer_449_5)return;timer_449_5=setInterval(()=>console.log(new Date().toLocaleTimeString()),1000);}; document.querySelector('#stop_449_5').onclick=()=>{clearInterval(timer_449_5);timer_449_5=null;};
+</script>
+
+<section id="task_449_6">
+	<h2>449.6</h2>
+	<button id="start_449_6">start</button><button id="stop_449_6">stop</button>
+</section>
+<script>
+// 449.6
+let timer_449_6=null; document.querySelector('#start_449_6').onclick=()=>{if(timer_449_6)return;timer_449_6=setInterval(()=>console.log(new Date().toLocaleTimeString()),1000);}; document.querySelector('#stop_449_6').onclick=()=>{clearInterval(timer_449_6);timer_449_6=null;};
+</script>
+
+<section id="task_450_1">
+	<h2>450.1</h2>
+	<p>Number превращает value-строку в число. Без него + будет соединять строки.</p>
+</section>
+<script>
+// 450.1
+console.log(Number('10')+1);
+</script>
+
+<section id="task_450_2">
+	<h2>450.2</h2>
+	<input id="input_450_2" value="10">
+</section>
+<script>
+// 450.2
+let input_450_2=document.querySelector('#input_450_2');setInterval(()=>input_450_2.value=Number(input_450_2.value)-1,1000);
+</script>
+
+<section id="task_450_3">
+	<h2>450.3</h2>
+	<input id="input_450_3" value="10">
+</section>
+<script>
+// 450.3
+let input_450_3=document.querySelector('#input_450_3');let timer_450_3=setInterval(()=>{input_450_3.value=Number(input_450_3.value)-1;if(Number(input_450_3.value)<=0)clearInterval(timer_450_3);},1000);
+</script>
+
+<section id="task_451_1">
+	<h2>451.1</h2>
+	<input id="input_451_1" value="1">
+</section>
+<script>
+// 451.1
+let input_451_1=document.querySelector('#input_451_1');input_451_1.onclick=()=>setInterval(()=>input_451_1.value=Number(input_451_1.value)+1,1000);
+</script>
+
+<section id="task_452_1">
+	<h2>452.1</h2>
+	<p id="result_452_1">0</p><button id="button_452_1">start</button>
+</section>
+<script>
+// 452.1
+document.querySelector('#button_452_1').onclick=()=>setInterval(()=>document.querySelector('#result_452_1').textContent=Number(document.querySelector('#result_452_1').textContent)+1,1000);
+</script>
+
+<section id="task_452_2">
+	<h2>452.2</h2>
+	<p id="result_452_2">10</p><button id="button_452_2">start</button>
+</section>
+<script>
+// 452.2
+document.querySelector('#button_452_2').onclick=()=>{let timer_452_2=setInterval(()=>{let elem_452_2=document.querySelector('#result_452_2');elem_452_2.textContent=Number(elem_452_2.textContent)-1;if(Number(elem_452_2.textContent)<=0)clearInterval(timer_452_2);},1000);};
+</script>
+
+<section id="task_452_3">
+	<h2>452.3</h2>
+	<input id="input_452_3" value="2">
+</section>
+<script>
+// 452.3
+setInterval(()=>{let elem_452_3=document.querySelector('#input_452_3');elem_452_3.value=Number(elem_452_3.value)**2;},1000);
+</script>
+
+<section id="task_452_4">
+	<h2>452.4</h2>
+	<input id="input_452_4" value="5"><p id="result_452_4"></p>
+</section>
+<script>
+// 452.4
+document.querySelector('#input_452_4').onblur=()=>{let timer_452_4=setInterval(()=>{let elem_452_4=document.querySelector('#result_452_4');elem_452_4.textContent=Number(elem_452_4.textContent||document.querySelector('#input_452_4').value)-1;if(Number(elem_452_4.textContent)<=0)clearInterval(timer_452_4);},1000);};
+</script>
+
+<section id="task_452_5">
+	<h2>452.5</h2>
+	<input id="input_452_5" value="5"><button id="button_452_5">start</button><p id="result_452_5"></p>
+</section>
+<script>
+// 452.5
+document.querySelector('#button_452_5').onclick=()=>{let elem_452_5=document.querySelector('#result_452_5');elem_452_5.textContent=document.querySelector('#input_452_5').value;let timer_452_5=setInterval(()=>{elem_452_5.textContent=Number(elem_452_5.textContent)-1;if(Number(elem_452_5.textContent)<=0)clearInterval(timer_452_5);},1000);};
+</script>
+
+<section id="task_452_6">
+	<h2>452.6</h2>
+	<p id="result_452_6">0</p><button id="start_452_6">start</button><button id="stop_452_6">stop</button>
+</section>
+<script>
+// 452.6
+let timer_452_6=null;document.querySelector('#start_452_6').onclick=()=>{if(timer_452_6)return;timer_452_6=setInterval(()=>document.querySelector('#result_452_6').textContent=Number(document.querySelector('#result_452_6').textContent)+1,1000);};document.querySelector('#stop_452_6').onclick=()=>{clearInterval(timer_452_6);timer_452_6=null;};
+</script>
+
+<section id="task_452_7">
+	<h2>452.7</h2>
+	<p id="result_452_7">color</p>
+</section>
+<script>
+// 452.7
+let toggle_452_7=false;setInterval(()=>{toggle_452_7=!toggle_452_7;document.querySelector('#result_452_7').style.color=toggle_452_7?'red':'green';},1000);
+</script>
+
+<section id="task_452_8">
+	<h2>452.8</h2>
+	<p id="clock_452_8"></p>
+</section>
+<script>
+// 452.8
+setInterval(()=>document.querySelector('#clock_452_8').textContent=new Date().toLocaleTimeString(),1000);
+</script>
+
+<section id="task_453_1">
+	<h2>453.1</h2>
+	<p id="result_453_1"></p>
+</section>
+<script>
+// 453.1
+setTimeout(()=>document.querySelector('#result_453_1').textContent='Сообщение',10000);
+</script>
+
+<section id="task_454_1">
+	<h2>454.1</h2>
+	<p>Таймер в консоли</p>
+</section>
+<script>
+// 454.1
+let number_454_1=0;setInterval(()=>console.log(number_454_1++),1000);
+</script>
+</body>
+</html>

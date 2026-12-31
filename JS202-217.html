@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>JavaScript 202-217</title>
+	</head>
+	<body>
+		<script>
+		function printName_202_1() {
+		    console.log('Иван');
+		}
+		printName_202_1();
+		</script>
+		<script>
+		function getSum_202_2() {
+		    let total_202_2 = 0;
+		    for (let index_202_2 = 1; index_202_2 <= 100; index_202_2++) {
+		        total_202_2 += index_202_2;
+		    }
+		    console.log(total_202_2);
+		}
+		getSum_202_2();
+		</script>
+		<script>
+		function printCube_203_1(number_203_1) {
+		    console.log(number_203_1 ** 3);
+		}
+		printCube_203_1(3);
+		</script>
+		<script>
+		function checkNumber_203_2(number_203_2) {
+		    if (number_203_2 > 0) {
+		        console.log('+++');
+		    } else {
+		        console.log('---');
+		    }
+		}
+		checkNumber_203_2(5);
+		checkNumber_203_2(-5);
+		</script>
+		<script>
+		function printSum_204_1(number1_204_1, number2_204_1, number3_204_1) {
+		    console.log(number1_204_1 + number2_204_1 + number3_204_1);
+		}
+		printSum_204_1(1, 2, 3);
+		</script>
+		<script>
+		function func_205_1(first_205_1, second_205_1, third_205_1) {
+		    console.log(first_205_1 + second_205_1 + third_205_1);
+		}
+		let param1_205_1 = 1;
+		let param2_205_1 = 2;
+		let param3_205_1 = 3;
+		func_205_1(param1_205_1, param2_205_1, param3_205_1);
+		</script>
+		<script>
+		function square_206_1(number_206_1 = 5) {
+		    console.log(number_206_1 * number_206_1);
+		}
+		square_206_1(2);
+		square_206_1(3);
+		square_206_1();
+		// Результаты: 4, 9, 25. В последнем вызове используется параметр по умолчанию 5.
+		</script>
+		<script>
+		function sum_206_2(number1_206_2 = 0, number2_206_2 = 0) {
+		    console.log(number1_206_2 + number2_206_2);
+		}
+		sum_206_2(2, 3);
+		sum_206_2(3);
+		sum_206_2();
+		// Результаты: 5, 3, 0. Пропущенные параметры получают значение 0.
+		</script>
+		<script>
+		function cube_207_1(number_207_1) {
+		    return number_207_1 ** 3;
+		}
+		let result_207_1 = cube_207_1(3);
+		console.log(result_207_1);
+		</script>
+		<script>
+		function squareRoot_207_2(number_207_2) {
+		    return Math.sqrt(number_207_2);
+		}
+		let result_207_2 = squareRoot_207_2(3) + squareRoot_207_2(4);
+		console.log(result_207_2);
+		</script>
+		<script>
+		function squareRoot_208_1(number_208_1) {
+		    return Math.sqrt(number_208_1);
+		}
+		function round_208_1(value_208_1) {
+		    return value_208_1.toFixed(3);
+		}
+		let result_208_1 = round_208_1(squareRoot_208_1(2));
+		console.log(result_208_1);
+		</script>
+		<script>
+		function squareRoot_208_2(number_208_2) {
+		    return Math.sqrt(number_208_2);
+		}
+		function sum_208_2(number1_208_2, number2_208_2, number3_208_2) {
+		    return number1_208_2 + number2_208_2 + number3_208_2;
+		}
+		let result_208_2 = sum_208_2(squareRoot_208_2(2), squareRoot_208_2(3), squareRoot_208_2(4));
+		console.log(result_208_2);
+		</script>
+		<script>
+		function squareRoot_208_3(number_208_3) {
+		    return Math.sqrt(number_208_3);
+		}
+		function sum_208_3(number1_208_3, number2_208_3, number3_208_3) {
+		    return number1_208_3 + number2_208_3 + number3_208_3;
+		}
+		function round_208_3(value_208_3) {
+		    return value_208_3.toFixed(3);
+		}
+		let result_208_3 = round_208_3(sum_208_3(squareRoot_208_3(2), squareRoot_208_3(3), squareRoot_208_3(4)));
+		console.log(result_208_3);
+		</script>
+		<script>
+		function func_209_1(number_209_1) {
+		    return number_209_1;
+		    // let result_209_1 = number_209_1 ** 2;
+		    // return result_209_1;
+		}
+		console.log(func_209_1(3));
+		</script>
+		<script>
+		function func_209_2(number_209_2) {
+		    if (number_209_2 <= 0) {
+		        return Math.abs(number_209_2);
+		    } else {
+		        return number_209_2 ** 2;
+		    }
+		}
+		console.log(func_209_2(10));
+		console.log(func_209_2(-5));
+		// 100 и 5: для положительного числа возвращается квадрат, для остальных — модуль.
+		</script>
+		<script>
+		function func_209_3(number_209_3) {
+		    if (number_209_3 <= 0) {
+		        return Math.abs(number_209_3);
+		    }
+		    return number_209_3 ** 2;
+		}
+		console.log(func_209_3(10));
+		console.log(func_209_3(-5));
+		// 100 и 5: первый return завершает функцию, поэтому else не требуется.
+		</script>
+		<script>
+		// В исходнике выводилось 1: return завершал цикл на первом шаге.
+		function getSum_210_1(number_210_1) {
+		    let total_210_1 = 0;
+		    for (let index_210_1 = 1; index_210_1 <= number_210_1; index_210_1++) {
+		        total_210_1 += index_210_1;
+		    }
+		    return total_210_1;
+		}
+		console.log(getSum_210_1(5));
+		</script>
+		<script>
+		function countDivisions_211_1(number_211_1) {
+		    let count_211_1 = 0;
+		    while (number_211_1 >= 10) {
+		        number_211_1 /= 2;
+		        count_211_1++;
+		    }
+		    return count_211_1;
+		}
+		console.log(countDivisions_211_1(100));
+		</script>
+		<script>
+		function func_212_1(number1_212_1, number2_212_1) {
+		    if (number1_212_1 > 0 && number2_212_1 > 0) {
+		        return number1_212_1 * number2_212_1;
+		    } else {
+		        return number1_212_1 - number2_212_1;
+		    }
+		}
+		
+		console.log(func_212_1(3, 4));
+		</script>
+		<script>
+		function areAllEven_213_1(numbers_213_1) {
+		    let flag_213_1 = true;
+		    for (let element_213_1 of numbers_213_1) {
+		        if (element_213_1 % 2 !== 0) {
+		            flag_213_1 = false;
+		        }
+		    }
+		    return flag_213_1;
+		}
+		console.log(areAllEven_213_1([2, 4, 6, 8]));
+		</script>
+		<script>
+		function areAllDigitsOdd_213_2(number_213_2) {
+		    let flag_213_2 = true;
+		    for (let digit_213_2 of String(Math.abs(number_213_2))) {
+		        if (Number(digit_213_2) % 2 === 0) {
+		            flag_213_2 = false;
+		        }
+		    }
+		    return flag_213_2;
+		}
+		console.log(areAllDigitsOdd_213_2(13579));
+		</script>
+		<script>
+		function hasEqualNeighbors_213_3(numbers_213_3) {
+		    let flag_213_3 = false;
+		    for (let index_213_3 = 0; index_213_3 < numbers_213_3.length - 1; index_213_3++) {
+		        if (numbers_213_3[index_213_3] === numbers_213_3[index_213_3 + 1]) {
+		            flag_213_3 = true;
+		        }
+		    }
+		    return flag_213_3;
+		}
+		console.log(hasEqualNeighbors_213_3([1, 2, 2, 3]));
+		</script>
+		<script>
+		function areEqual_214_1(first_214_1, second_214_1) {
+		    return first_214_1 == second_214_1;
+		}
+		console.log(areEqual_214_1(2, 2));
+		</script>
+		<script>
+		function areDifferent_214_2(first_214_2, second_214_2) {
+		    return first_214_2 != second_214_2;
+		}
+		console.log(areDifferent_214_2(2, 3));
+		</script>
+		<script>
+		function isAtLeastTen_214_3(first_214_3, second_214_3) {
+		    return first_214_3 + second_214_3 >= 10;
+		}
+		console.log(isAtLeastTen_214_3(6, 4));
+		</script>
+		<script>
+		function isNonNegative_214_4(number_214_4) {
+		    return number_214_4 >= 0;
+		}
+		console.log(isNonNegative_214_4(0));
+		</script>
+		<script>
+		// Функция считает среднее, поэтому имя getAverage точнее, чем sum.
+		function getAverage_215_1(numbers_215_1) {
+		    let total_215_1 = 0;
+		    for (let element_215_1 of numbers_215_1) {
+		        total_215_1 += element_215_1;
+		    }
+		    return total_215_1 / numbers_215_1.length;
+		}
+		
+		console.log(getAverage_215_1([1, 2, 3, 4, 5]));
+		</script>
+		<script>
+		// Суммирование вынесено в отдельную функцию. Вместо неизвестного arr используются параметры.
+		function getSum_215_2(values_215_2) {
+		    let total_215_2 = 0;
+		    for (let element_215_2 of values_215_2) {
+		        total_215_2 += element_215_2;
+		    }
+		    return total_215_2;
+		}
+		
+		function getRatio_215_2(numbers1_215_2, numbers2_215_2) {
+		    return getSum_215_2(numbers1_215_2) / getSum_215_2(numbers2_215_2);
+		}
+		
+		console.log(getRatio_215_2([1, 2, 3], [1, 2]));
+		</script>
+		<script>
+		// Функция считает произведение. Начальное значение произведения равно 1.
+		function getProduct_215_3(numbers_215_3) {
+		    let product_215_3 = 1;
+		    for (let element_215_3 of numbers_215_3) {
+		        product_215_3 *= element_215_3;
+		    }
+		    return product_215_3;
+		}
+		
+		console.log(getProduct_215_3([1, 2, 3, 4]));
+		</script>
+		<script>
+		function getFirst_216_1() {
+		    return 3;
+		}
+		function getSecond_216_1() {
+		    return 5;
+		}
+		console.log(getFirst_216_1() + getSecond_216_1());
+		</script>
+		<script>
+		function getSum_216_2(numbers_216_2) {
+		    let total_216_2 = 0;
+		    for (let element_216_2 of numbers_216_2) {
+		        total_216_2 += element_216_2;
+		    }
+		    return total_216_2;
+		}
+		console.log(getSum_216_2([1, 2, 3, 4, 5]));
+		</script>
+		<script>
+		let numbers_216_3 = [1, 2, 3, 4, 5];
+		function printSum_216_3(values_216_3) {
+		    let total_216_3 = 0;
+		    for (let element_216_3 of values_216_3) {
+		        total_216_3 += element_216_3;
+		    }
+		    console.log(total_216_3);
+		}
+		printSum_216_3(numbers_216_3);
+		</script>
+		<script>
+		function getFirst_216_4() {
+		    return 3;
+		}
+		function getSecond_216_4() {
+		    return 5;
+		}
+		console.log(getFirst_216_4() + getSecond_216_4());
+		</script>
+		<script>
+		function getSum_216_5(numbers_216_5) {
+		    let total_216_5 = 0;
+		    for (let element_216_5 of numbers_216_5) {
+		        total_216_5 += element_216_5;
+		    }
+		    return total_216_5;
+		}
+		let result_216_5 = getSum_216_5([1, 2, 3, 4, 5]);
+		console.log(result_216_5);
+		</script>
+		<script>
+		function getSum_216_6(numbers_216_6) {
+		    let total_216_6 = 0;
+		    for (let element_216_6 of numbers_216_6) {
+		        total_216_6 += element_216_6;
+		    }
+		    return total_216_6;
+		}
+		let result_216_6 = getSum_216_6([1, 2, 3, 4, 5]);
+		console.log(result_216_6);
+		</script>
+		<script>
+		function addZero_216_7(number_216_7) {
+		    if (number_216_7 >= 1 && number_216_7 <= 9) {
+		        return '0' + number_216_7;
+		    }
+		    return number_216_7;
+		}
+		
+		console.log(addZero_216_7(7));
+		console.log(addZero_216_7(15));
+		</script>
+		<script>
+		function getSum_216_8(numbers_216_8) {
+		    let total_216_8 = 0;
+		    for (let element_216_8 of numbers_216_8) {
+		        total_216_8 += element_216_8;
+		    }
+		    return total_216_8;
+		}
+		let result_216_8 = getSum_216_8([1, 2, 3, 4, 5]);
+		console.log(result_216_8);
+		</script>
+		<script>
+		function getDigitsSum_216_9(number_216_9) {
+		    let digits_216_9 = String(number_216_9).split('');
+		    let total_216_9 = 0;
+		    for (let digit_216_9 of digits_216_9) {
+		        total_216_9 += Number(digit_216_9);
+		    }
+		    return total_216_9;
+		}
+		console.log(getDigitsSum_216_9(12345));
+		</script>
+		<script>
+		function isPrime_216_10(number_216_10) {
+		    if (number_216_10 < 2) {
+		        return false;
+		    }
+		    for (let divisor_216_10 = 2; divisor_216_10 < number_216_10; divisor_216_10++) {
+		        if (number_216_10 % divisor_216_10 === 0) {
+		            return false;
+		        }
+		    }
+		    return true;
+		}
+		console.log(isPrime_216_10(13));
+		</script>
+		<script>
+		function getDivisors_217_1(number_217_1) {
+		    let divisors_217_1 = [];
+		    for (let divisor_217_1 = 1; divisor_217_1 <= number_217_1; divisor_217_1++) {
+		        if (number_217_1 % divisor_217_1 === 0) {
+		            divisors_217_1.push(divisor_217_1);
+		        }
+		    }
+		    return divisors_217_1;
+		}
+		console.log(getDivisors_217_1(12));
+		</script>
+		<script>
+		function getCommonDivisors_217_2(first_217_2, second_217_2) {
+		    let divisors_217_2 = [];
+		    for (let divisor_217_2 = 1; divisor_217_2 <= Math.min(first_217_2, second_217_2); divisor_217_2++) {
+		        if (first_217_2 % divisor_217_2 === 0 && second_217_2 % divisor_217_2 === 0) {
+		            divisors_217_2.push(divisor_217_2);
+		        }
+		    }
+		    return divisors_217_2;
+		}
+		console.log(getCommonDivisors_217_2(12, 18));
+		</script>
+		<script>
+		function getDigitsSum_217_3(number_217_3) {
+		    let total_217_3 = 0;
+		    for (let digit_217_3 of String(Math.abs(number_217_3))) {
+		        total_217_3 += Number(digit_217_3);
+		    }
+		    return total_217_3;
+		}
+		console.log(getDigitsSum_217_3(12345));
+		</script>
+		<script>
+		function getWeekday_217_4() {
+		    let names_217_4 = ['воскресенье', 'понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота'];
+		    return names_217_4[new Date().getDay()];
+		}
+		console.log(getWeekday_217_4());
+		</script>
+		<script>
+		function getWeekday_217_5(date_217_5) {
+		    let names_217_5 = ['воскресенье', 'понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота'];
+		    return names_217_5[date_217_5.getDay()];
+		}
+		console.log(getWeekday_217_5(new Date(2024, 0, 1)));
+		</script>
+		<script>
+		function getDays_217_6(seconds_217_6) {
+		    return seconds_217_6 / 86400;
+		}
+		console.log(getDays_217_6(172800));
+		</script>
+		<script>
+		function isLeapYear_217_7(year_217_7) {
+		    return year_217_7 % 400 === 0 || year_217_7 % 4 === 0 && year_217_7 % 100 !== 0;
+		}
+		console.log(isLeapYear_217_7(2024));
+		</script>
+		<script>
+		function isPrime_217_8(number_217_8) {
+		    if (number_217_8 < 2) {
+		        return false;
+		    }
+		    for (let divisor_217_8 = 2; divisor_217_8 < number_217_8; divisor_217_8++) {
+		        if (number_217_8 % divisor_217_8 === 0) {
+		            return false;
+		        }
+		    }
+		    return true;
+		}
+		console.log(isPrime_217_8(13));
+		</script>
+	</body>
+</html>

@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>JavaScript 80-103</title>
+	</head>
+	<body>
+		<script>
+		let obj80 = {1: 'понедельник', 2: 'вторник', 3: 'среда', 4: 'четверг', 5: 'пятница', 6: 'суббота', 7: 'воскресенье'};
+		console.log(obj80[1]);
+		console.log(obj80[2]);
+		console.log(obj80[3]);
+		console.log(obj80[4]);
+		console.log(obj80[5]);
+		console.log(obj80[6]);
+		console.log(obj80[7]);
+		</script>
+		<script>
+		let obj81 = {1: 'январь', 2: 'февраль', 3: 'март', 4: 'апрель', 5: 'май', 6: 'июнь', 7: 'июль', 8: 'август', 9: 'сентябрь', 10: 'октябрь', 11: 'ноябрь', 12: 'декабрь'};
+		console.log(obj81);
+		</script>
+		<script>
+		let user82 = {name: 'Иван', surname: 'Иванов', patronymic: 'Иванович'};
+		console.log(user82.surname + ' ' + user82.name + ' ' + user82.patronymic);
+		</script>
+		<script>
+		let date83 = new Date();
+		let year83 = date83.getFullYear();
+		let month83 = date83.getMonth() + 1;
+		let day83 = date83.getDate();
+		console.log(year83 + '-' + month83 + '-' + day83);
+		</script>
+		<script>
+		let obj84 = {'1a': 1, 'b2': 2, 'c-c': 3, 'd 4': 4, 'e5': 5};
+		console.log(obj84['1a']);
+		console.log(obj84.b2);
+		console.log(obj84['c-c']);
+		console.log(obj84['d 4']);
+		console.log(obj84.e5);
+		</script>
+		<script>
+		let obj85 = {x: 1, y: 2, z: 3};
+		obj85.x **= 2;
+		obj85.y **= 2;
+		obj85.z **= 2;
+		console.log(obj85);
+		</script>
+		<script>
+		let obj86 = {};
+		obj86.a = 1;
+		obj86.b = 2;
+		obj86.c = 3;
+		console.log(obj86);
+		</script>
+		<script>
+		let obj87 = {7: 'a', 50: 'b', 23: 'c'};
+		console.log(obj87[7]);
+		console.log(obj87[50]);
+		console.log(obj87[23]);
+		console.log(obj87);
+		</script>
+		<script>
+		let obj88 = {x: 1, y: 2, z: 3};
+		let keys88 = Object.keys(obj88);
+		console.log(keys88);
+		</script>
+		<script>
+		let obj89 = {x: 1, y: 2, z: 3};
+		let length89 = Object.keys(obj89).length;
+		console.log(length89);
+		</script>
+		<script>
+		let obj90 = {x: 1, y: 2, z: 3};
+		let key90 = 'x';
+		console.log(obj90[key90]);
+		</script>
+		<script>
+		let obj91_1 = {x: 1, y: 2, z: 3};
+		console.log(obj91_1['x']);
+		</script>
+		<script>
+		let obj91_2 = {x: 1, y: 2, z: 3};
+		let key91_2 = 'x';
+		console.log(obj91_2[key91_2]);
+		</script>
+		<script>
+		let key93_1 = 'x';
+		let obj93_1 = {[key93_1]: 1, y: 2, z: 3};
+		console.log(obj93_1);
+		</script>
+		<script>
+		let obj93_2 = {x: 1, y: 2, z: 3};
+		let key1_93_2 = 'x';
+		let key2_93_2 = 'y';
+		let key3_93_2 = 'z';
+		console.log(obj93_2[key1_93_2]);
+		console.log(obj93_2[key2_93_2]);
+		console.log(obj93_2[key3_93_2]);
+		</script>
+		<script>
+		let obj94 = {x: 1, y: 2, z: 3};
+		console.log('x' in obj94);
+		console.log('w' in obj94);
+		</script>
+		<script>
+		let obj95 = {x: 1, y: 2, z: 3};
+		delete obj95.x;
+		console.log('x' in obj95);
+		</script>
+		<script>
+		console.log(typeof {x: 1, y: 2, z: 3});
+		</script>
+		<script>
+		console.log(typeof {});
+		</script>
+		<script>
+		let obj96_3 = {x: 1, y: 2, z: 3};
+		console.log(typeof obj96_3);
+		</script>
+		<script>
+		let obj96_4 = {x: 1, y: 2, z: 3};
+		console.log(typeof obj96_4['x']);
+		</script>
+		<script>
+		console.log(typeof {x: 1, y: 2, z: 3});
+		</script>
+		<script>
+		console.log(typeof [1, 2, 3]);
+		</script>
+		<script>
+		let arr97_3 = [1, 2, 3];
+		console.log(typeof arr97_3);
+		</script>
+		<script>
+		let arr97_4 = [1, 2, 3];
+		console.log(typeof arr97_4[0]);
+		</script>
+		<script>
+		let arr97_5 = ['1', '2', '3'];
+		console.log(typeof arr97_5[0]);
+		</script>
+		<script>
+		console.log(Array.isArray([1, 2, 3]));
+		</script>
+		<script>
+		console.log(Array.isArray({x: 1, y: 2, z: 3}));
+		</script>
+		<script>
+		let test99_1 = {x: 1, y: 2, z: 3};
+		console.log(test99_1);
+		</script>
+		<script>
+		let test99_2 = {x: 1, y: 2, z: 3};
+		console.log(test99_2.x);
+		</script>
+		<script>
+		let test99_3 = [1, 2, 3];
+		console.log(test99_3);
+		</script>
+		<script>
+		let test99_4 = [1, 2, 3];
+		console.log(test99_4[1]);
+		</script>
+		<script>
+		let test1_99_5 = [1, 2, 3];
+		let test2_99_5 = 1;
+		console.log(test1_99_5);
+		</script>
+		<script>
+		let test1_99_6 = [1, 2, 3];
+		let test2_99_6 = 1;
+		console.log(test1_99_6[test2_99_6]);
+		</script>
+		<script>
+		let arr1_100_1 = [1, 2, 3];
+		let arr2_100_1 = arr1_100_1;
+		arr1_100_1[0] = 'a';
+		console.log(arr2_100_1);
+		</script>
+		<script>
+		let arr1_100_2 = [1, 2, 3];
+		let arr2_100_2 = arr1_100_2;
+		arr1_100_2[0] = 'a';
+		arr2_100_2[1] = 'b';
+		console.log(arr1_100_2);
+		</script>
+		<script>
+		let arr1_100_3 = [1, 2, 3];
+		let arr2_100_3 = arr1_100_3;
+		arr1_100_3[0] = 'a';
+		arr2_100_3[0] = 'b';
+		console.log(arr2_100_3);
+		</script>
+		<script>
+		const arr101_1 = ['a', 'b', 'c'];
+		arr101_1[1] = '!';
+		console.log(arr101_1);
+		</script>
+		<script>
+		const arr101_2 = ['a', 'b', 'c'];
+		try {
+			arr101_2 = [1, 2, 3];
+		} catch (error101_2) {
+			console.log('Ошибка');
+		}
+		</script>
+		<script>
+		const arr101_3 = ['a', 'b', 'c'];
+		try {
+			arr101_3 = ['a', 'b', 'c'];
+		} catch (error101_3) {
+			console.log('Ошибка');
+		}
+		</script>
+		<script>
+		let arr102 = [1, 2, 3, 4, 5];
+		let res102 = arr102[1] + arr102[2];
+		console.log(res102);
+		</script>
+		<script>
+		let obj103_1 = {x: 1, y: 2, z: 3};
+		console.log(obj103_1['x']);
+		</script>
+		<script>
+		let obj103_2 = {x: 1, y: 2, z: 3};
+		let key103_2 = 'x';
+		console.log(obj103_2[key103_2]);
+		</script>
+		<script>
+		let obj103_3 = {x: 1, y: 2, z: 3};
+		let keyX103_3 = 'x';
+		let keyY103_3 = 'y';
+		let keyZ103_3 = 'z';
+		let sum103_3 = obj103_3[keyX103_3] + obj103_3[keyY103_3] + obj103_3[keyZ103_3];
+		console.log(sum103_3);
+		</script>
+		<script>
+		let obj103_4 = {x: 1, y: 2, z: 3};
+		console.log(Object.keys(obj103_4).length);
+		</script>
+	</body>
+</html>

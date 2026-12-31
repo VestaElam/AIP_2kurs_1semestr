@@ -1,0 +1,1799 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<title>JavaScript 339-366</title>
+		<link rel="stylesheet" href="styles.css" />
+	</head>
+	<body>
+		<section id="task_339_1">
+			<h2>339.1</h2>
+			<p>Пример HTML с JavaScript</p>
+		</section>
+
+		<script>
+			// 339.1
+			// JavaScript идёт после HTML.
+			console.log('Задание 339.1');
+		</script>
+
+		<section id="task_341_1">
+			<h2>341.1</h2>
+			<p id="elem1_341_1">1</p>
+			<p id="elem2_341_1">2</p>
+			<p id="elem3_341_1">3</p>
+		</section>
+
+		<script>
+			// 341.1
+			let elem1_341_1 = document.querySelector('#elem1_341_1');
+			let elem2_341_1 = document.querySelector('#elem2_341_1');
+			let elem3_341_1 = document.querySelector('#elem3_341_1');
+			console.log(elem1_341_1, elem2_341_1, elem3_341_1);
+		</script>
+
+		<section id="task_342_1">
+			<h2>342.1</h2>
+			<div id="block_342_1">
+				<p>1</p>
+				<p>2</p>
+			</div>
+		</section>
+
+		<script>
+			// 342.1
+			let elem_342_1 = document.querySelector('#block_342_1 p');
+			console.log(elem_342_1);
+		</script>
+
+		<section id="task_342_2">
+			<h2>342.2</h2>
+			<div class="block">
+				<p>1</p>
+				<p>2</p>
+			</div>
+		</section>
+
+		<script>
+			// 342.2
+			let elem_342_2 = document.querySelector('#task_342_2 .block p');
+			console.log(elem_342_2);
+		</script>
+
+		<section id="task_342_3">
+			<h2>342.3</h2>
+			<p class="www">text</p>
+			<p class="www">text</p>
+		</section>
+
+		<script>
+			// 342.3
+			let elem_342_3 = document.querySelector('#task_342_3 p.www');
+			console.log(elem_342_3);
+		</script>
+
+		<section id="task_343_1">
+			<h2>343.1</h2>
+			<input id="button1_343_1" type="submit" value="1" />
+			<input id="button2_343_1" type="submit" value="2" />
+			<input id="button3_343_1" type="submit" value="3" />
+		</section>
+
+		<script>
+			// 343.1
+			let button1_343_1 = document.querySelector('#button1_343_1');
+			let button2_343_1 = document.querySelector('#button2_343_1');
+			let button3_343_1 = document.querySelector('#button3_343_1');
+
+			button1_343_1.addEventListener('click', function () {
+				alert(1);
+			});
+			button2_343_1.addEventListener('click', function () {
+				alert(2);
+			});
+			button3_343_1.addEventListener('click', function () {
+				alert(3);
+			});
+		</script>
+
+		<section id="task_344_1">
+			<h2>344.1</h2>
+			<input id="button1_344_1" type="submit" value="button1" />
+			<input id="button2_344_1" type="submit" value="button2" />
+		</section>
+
+		<script>
+			// 344.1
+			let button1_344_1 = document.querySelector('#button1_344_1');
+			let button2_344_1 = document.querySelector('#button2_344_1');
+
+			function func1_344_1() {
+				console.log(1);
+			}
+
+			function func2_344_1() {
+				console.log(2);
+			}
+
+			button1_344_1.addEventListener('click', func1_344_1);
+			button2_344_1.addEventListener('click', func2_344_1);
+		</script>
+
+		<section id="task_345_1">
+			<h2>345.1</h2>
+			<p id="elem1_345_1">text</p>
+			<p id="elem2_345_1">text</p>
+			<p id="elem3_345_1">text</p>
+			<p id="elem4_345_1">text</p>
+			<p id="elem5_345_1">text</p>
+		</section>
+
+		<script>
+			// 345.1
+			let elem1_345_1 = document.querySelector('#elem1_345_1');
+			let elem2_345_1 = document.querySelector('#elem2_345_1');
+			let elem3_345_1 = document.querySelector('#elem3_345_1');
+			let elem4_345_1 = document.querySelector('#elem4_345_1');
+			let elem5_345_1 = document.querySelector('#elem5_345_1');
+
+			function func_345_1() {
+				console.log('message');
+			}
+
+			elem1_345_1.addEventListener('click', func_345_1);
+			elem2_345_1.addEventListener('click', func_345_1);
+			elem3_345_1.addEventListener('click', func_345_1);
+			elem4_345_1.addEventListener('click', func_345_1);
+			elem5_345_1.addEventListener('click', func_345_1);
+		</script>
+
+		<section id="task_346_1">
+			<h2>346.1</h2>
+			<p id="elem_346_1">text</p>
+		</section>
+
+		<script>
+			// 346.1
+			let elem_346_1 = document.querySelector('#elem_346_1');
+
+			function func1_346_1() {
+				console.log('1');
+			}
+
+			function func2_346_1() {
+				console.log('2');
+			}
+
+			function func3_346_1() {
+				console.log('3');
+			}
+
+			elem_346_1.addEventListener('click', func1_346_1);
+			elem_346_1.addEventListener('click', func2_346_1);
+			elem_346_1.addEventListener('click', func3_346_1);
+		</script>
+
+		<section id="task_347_1">
+			<h2>347.1</h2>
+			<button id="button_347_1" type="button">Двойной клик</button>
+		</section>
+
+		<script>
+			// 347.1
+			let button_347_1 = document.querySelector('#button_347_1');
+			button_347_1.addEventListener('dblclick', function () {
+				console.log('Двойной клик');
+			});
+		</script>
+
+		<section id="task_347_2">
+			<h2>347.2</h2>
+			<button id="button_347_2" type="button">Наведи курсор</button>
+		</section>
+
+		<script>
+			// 347.2
+			let button_347_2 = document.querySelector('#button_347_2');
+			button_347_2.addEventListener('mouseover', function () {
+				console.log('Курсор на кнопке');
+			});
+		</script>
+
+		<section id="task_347_3">
+			<h2>347.3</h2>
+			<button id="button_347_3" type="button">Уведи курсор</button>
+		</section>
+
+		<script>
+			// 347.3
+			let button_347_3 = document.querySelector('#button_347_3');
+			button_347_3.addEventListener('mouseout', function () {
+				console.log('Курсор ушёл с кнопки');
+			});
+		</script>
+
+		<section id="task_347_4">
+			<h2>347.4</h2>
+			<button id="button_347_4" type="button">Наведи и уведи курсор</button>
+		</section>
+
+		<script>
+			// 347.4
+			let button_347_4 = document.querySelector('#button_347_4');
+			button_347_4.addEventListener('mouseover', function () {
+				console.log('Курсор на кнопке');
+			});
+			button_347_4.addEventListener('mouseout', function () {
+				console.log('Курсор ушёл с кнопки');
+			});
+		</script>
+
+		<section id="task_348_1">
+			<h2>348.1</h2>
+			<p id="elem_348_1">Текст абзаца</p>
+			<button id="button_348_1" type="button">Прочитать текст</button>
+		</section>
+
+		<script>
+			// 348.1
+			let button_348_1 = document.querySelector('#button_348_1');
+			let elem_348_1 = document.querySelector('#elem_348_1');
+			button_348_1.addEventListener('click', function () {
+				console.log(elem_348_1.textContent);
+			});
+		</script>
+
+		<section id="task_348_2">
+			<h2>348.2</h2>
+			<p id="elem_348_2">Старый текст</p>
+			<button id="button_348_2" type="button">Заменить текст</button>
+		</section>
+
+		<script>
+			// 348.2
+			let button_348_2 = document.querySelector('#button_348_2');
+			let elem_348_2 = document.querySelector('#elem_348_2');
+			button_348_2.addEventListener('click', function () {
+				elem_348_2.textContent = 'Новый текст';
+			});
+		</script>
+
+		<section id="task_348_3">
+			<h2>348.3</h2>
+			<p id="elem1_348_3">2</p>
+			<p id="elem2_348_3">3</p>
+			<button id="button_348_3" type="button">Сложить</button>
+		</section>
+
+		<script>
+			// 348.3
+			let button_348_3 = document.querySelector('#button_348_3');
+			let elem1_348_3 = document.querySelector('#elem1_348_3');
+			let elem2_348_3 = document.querySelector('#elem2_348_3');
+			button_348_3.addEventListener('click', function () {
+				alert(Number(elem1_348_3.textContent) + Number(elem2_348_3.textContent));
+			});
+		</script>
+
+		<section id="task_348_4">
+			<h2>348.4</h2>
+			<p id="elem1_348_4">1</p>
+			<p id="elem2_348_4">2</p>
+			<p id="elem3_348_4">3</p>
+			<div id="result_348_4"></div>
+			<button id="button_348_4" type="button">Сложить</button>
+		</section>
+
+		<script>
+			// 348.4
+			let button_348_4 = document.querySelector('#button_348_4');
+			let elem1_348_4 = document.querySelector('#elem1_348_4');
+			let elem2_348_4 = document.querySelector('#elem2_348_4');
+			let elem3_348_4 = document.querySelector('#elem3_348_4');
+			let result_348_4 = document.querySelector('#result_348_4');
+			button_348_4.addEventListener('click', function () {
+				result_348_4.textContent =
+					Number(elem1_348_4.textContent) + Number(elem2_348_4.textContent) + Number(elem3_348_4.textContent);
+			});
+		</script>
+
+		<section id="task_348_5">
+			<h2>348.5</h2>
+			<p id="elem_348_5">1</p>
+			<button id="button_348_5" type="button">Прибавить 1</button>
+		</section>
+
+		<script>
+			// 348.5
+			let button_348_5 = document.querySelector('#button_348_5');
+			let elem_348_5 = document.querySelector('#elem_348_5');
+			button_348_5.addEventListener('click', function () {
+				elem_348_5.textContent = Number(elem_348_5.textContent) + 1;
+			});
+		</script>
+
+		<section id="task_348_6">
+			<h2>348.6</h2>
+			<p id="elem_348_6">Текст</p>
+			<button id="button_348_6" type="button">Добавить !</button>
+		</section>
+
+		<script>
+			// 348.6
+			let button_348_6 = document.querySelector('#button_348_6');
+			let elem_348_6 = document.querySelector('#elem_348_6');
+			button_348_6.addEventListener('click', function () {
+				elem_348_6.textContent += '!';
+			});
+		</script>
+
+		<section id="task_349_1">
+			<h2>349.1</h2>
+			<p id="elem_349_1"><b>Текст</b></p>
+			<button id="button_349_1" type="button">Прочитать HTML</button>
+		</section>
+
+		<script>
+			// 349.1
+			let button_349_1 = document.querySelector('#button_349_1');
+			let elem_349_1 = document.querySelector('#elem_349_1');
+			button_349_1.addEventListener('click', function () {
+				console.log(elem_349_1.innerHTML);
+			});
+		</script>
+
+		<section id="task_349_2">
+			<h2>349.2</h2>
+			<p id="elem_349_2">Текст</p>
+			<button id="button_349_2" type="button">Записать жирный текст</button>
+		</section>
+
+		<script>
+			// 349.2
+			let button_349_2 = document.querySelector('#button_349_2');
+			let elem_349_2 = document.querySelector('#elem_349_2');
+			button_349_2.addEventListener('click', function () {
+				elem_349_2.innerHTML = '<b>Новый текст</b>';
+			});
+		</script>
+
+		<section id="task_350_1">
+			<h2>350.1</h2>
+			<input id="elem_350_1" type="email" />
+			<button id="button_350_1" type="button">Узнать тип</button>
+		</section>
+
+		<script>
+			// 350.1
+			let button_350_1 = document.querySelector('#button_350_1');
+			let elem_350_1 = document.querySelector('#elem_350_1');
+			button_350_1.addEventListener('click', function () {
+				alert(elem_350_1.type);
+			});
+		</script>
+
+		<section id="task_350_2">
+			<h2>350.2</h2>
+			<input id="elem_350_2" type="email" />
+			<button id="button_350_2" type="button">Сменить тип</button>
+		</section>
+
+		<script>
+			// 350.2
+			let button_350_2 = document.querySelector('#button_350_2');
+			let elem_350_2 = document.querySelector('#elem_350_2');
+			button_350_2.addEventListener('click', function () {
+				elem_350_2.type = 'submit';
+			});
+		</script>
+
+		<section id="task_350_3">
+			<h2>350.3</h2>
+			<a id="link_350_3" href="https://code.mu/">code.mu</a>
+			<p id="result_350_3"></p>
+			<button id="button_350_3" type="button">Показать адрес</button>
+		</section>
+
+		<script>
+			// 350.3
+			let button_350_3 = document.querySelector('#button_350_3');
+			let link_350_3 = document.querySelector('#link_350_3');
+			let result_350_3 = document.querySelector('#result_350_3');
+			button_350_3.addEventListener('click', function () {
+				result_350_3.textContent = link_350_3.href;
+			});
+		</script>
+
+		<section id="task_350_4">
+			<h2>350.4</h2>
+			<a id="link_350_4" href="https://code.mu/">code.mu</a>
+			<button id="button_350_4" type="button">Дополнить ссылку</button>
+		</section>
+
+		<script>
+			// 350.4
+			let button_350_4 = document.querySelector('#button_350_4');
+			let link_350_4 = document.querySelector('#link_350_4');
+			button_350_4.addEventListener('click', function () {
+				link_350_4.textContent += ' (' + link_350_4.href + ')';
+			});
+		</script>
+
+		<section id="task_350_5">
+			<h2>350.5</h2>
+			<img id="image_350_5" src="Littleprince.jpg" alt="Обложка книги" width="100" />
+			<p id="result_350_5"></p>
+			<button id="button_350_5" type="button">Показать путь</button>
+		</section>
+
+		<script>
+			// 350.5
+			let button_350_5 = document.querySelector('#button_350_5');
+			let image_350_5 = document.querySelector('#image_350_5');
+			let result_350_5 = document.querySelector('#result_350_5');
+			button_350_5.addEventListener('click', function () {
+				result_350_5.textContent = image_350_5.src;
+			});
+		</script>
+
+		<section id="task_350_6">
+			<h2>350.6</h2>
+			<img id="image_350_6" src="Littleprince.jpg" alt="Обложка книги" width="100" />
+			<button id="button_350_6" type="button">Ширина 300</button>
+		</section>
+
+		<script>
+			// 350.6
+			let button_350_6 = document.querySelector('#button_350_6');
+			let image_350_6 = document.querySelector('#image_350_6');
+			button_350_6.addEventListener('click', function () {
+				image_350_6.width = 300;
+			});
+		</script>
+
+		<section id="task_350_7">
+			<h2>350.7</h2>
+			<img id="image_350_7" src="Littleprince.jpg" alt="Обложка книги" width="100" />
+			<button id="button_350_7" type="button">Удвоить ширину</button>
+		</section>
+
+		<script>
+			// 350.7
+			let button_350_7 = document.querySelector('#button_350_7');
+			let image_350_7 = document.querySelector('#image_350_7');
+			button_350_7.addEventListener('click', function () {
+				image_350_7.width *= 2;
+			});
+		</script>
+
+		<section id="task_350_8">
+			<h2>350.8</h2>
+			<img id="image_350_8" src="Littleprince.jpg" alt="Обложка книги" width="100" />
+			<button id="button1_350_8" type="button">Первая картинка</button>
+			<button id="button2_350_8" type="button">Вторая картинка</button>
+		</section>
+
+		<script>
+			// 350.8
+			let image_350_8 = document.querySelector('#image_350_8');
+			let button1_350_8 = document.querySelector('#button1_350_8');
+			let button2_350_8 = document.querySelector('#button2_350_8');
+			button1_350_8.addEventListener('click', function () {
+				image_350_8.src = 'Littleprince.jpg';
+			});
+			button2_350_8.addEventListener('click', function () {
+				image_350_8.src = 'shh....jpg';
+			});
+		</script>
+
+		<section id="task_351_1">
+			<h2>351.1</h2>
+			<input id="elem_351_1" />
+			<button id="button_351_1" type="button">Записать текст</button>
+		</section>
+
+		<script>
+			// 351.1
+			let button_351_1 = document.querySelector('#button_351_1');
+			let elem_351_1 = document.querySelector('#elem_351_1');
+			button_351_1.addEventListener('click', function () {
+				elem_351_1.value = 'Текст';
+			});
+		</script>
+
+		<section id="task_351_2">
+			<h2>351.2</h2>
+			<input id="elem_351_2" value="Текст" />
+			<p id="result_351_2"></p>
+			<button id="button_351_2" type="button">Перенести текст</button>
+		</section>
+
+		<script>
+			// 351.2
+			let button_351_2 = document.querySelector('#button_351_2');
+			let elem_351_2 = document.querySelector('#elem_351_2');
+			let result_351_2 = document.querySelector('#result_351_2');
+			button_351_2.addEventListener('click', function () {
+				result_351_2.textContent = elem_351_2.value;
+			});
+		</script>
+
+		<section id="task_351_3">
+			<h2>351.3</h2>
+			<input id="inp1_351_3" value="2" />
+			<input id="inp2_351_3" value="3" />
+			<button id="button_351_3" type="button">Возвести в квадрат</button>
+		</section>
+
+		<script>
+			// 351.3
+			let button_351_3 = document.querySelector('#button_351_3');
+			let inp1_351_3 = document.querySelector('#inp1_351_3');
+			let inp2_351_3 = document.querySelector('#inp2_351_3');
+			button_351_3.addEventListener('click', function () {
+				inp2_351_3.value = Number(inp1_351_3.value) ** 2;
+			});
+		</script>
+
+		<section id="task_351_4">
+			<h2>351.4</h2>
+			<input id="inp1_351_4" value="2" />
+			<input id="inp2_351_4" value="3" />
+			<button id="button_351_4" type="button">Поменять значения</button>
+		</section>
+
+		<script>
+			// 351.4
+			let button_351_4 = document.querySelector('#button_351_4');
+			let inp1_351_4 = document.querySelector('#inp1_351_4');
+			let inp2_351_4 = document.querySelector('#inp2_351_4');
+			button_351_4.addEventListener('click', function () {
+				let temp_351_4 = inp1_351_4.value;
+				inp1_351_4.value = inp2_351_4.value;
+				inp2_351_4.value = temp_351_4;
+			});
+		</script>
+
+		<section id="task_351_5">
+			<h2>351.5</h2>
+			<input value="1" />
+			<input value="2" />
+			<input value="3" />
+			<input value="4" />
+			<input value="5" />
+			<p id="result_351_5"></p>
+			<button id="button_351_5" type="button">Найти среднее</button>
+		</section>
+
+		<script>
+			// 351.5
+			let button_351_5 = document.querySelector('#button_351_5');
+			let elems_351_5 = document.querySelectorAll('#task_351_5 input');
+			let result_351_5 = document.querySelector('#result_351_5');
+			button_351_5.addEventListener('click', function () {
+				let sum_351_5 = 0;
+				for (let elem_351_5 of elems_351_5) {
+					sum_351_5 += Number(elem_351_5.value);
+				}
+				result_351_5.textContent = sum_351_5 / elems_351_5.length;
+			});
+		</script>
+
+		<section id="task_352_1">
+			<h2>352.1</h2>
+			<input id="elem_352_1" />
+		</section>
+
+		<script>
+			// 352.1
+			let elem_352_1 = document.querySelector('#elem_352_1');
+			elem_352_1.addEventListener('focus', function () {
+				elem_352_1.value = 1;
+			});
+			elem_352_1.addEventListener('blur', function () {
+				elem_352_1.value = 2;
+			});
+		</script>
+
+		<section id="task_352_2">
+			<h2>352.2</h2>
+			<input id="elem_352_2" value="3" />
+		</section>
+
+		<script>
+			// 352.2
+			let elem_352_2 = document.querySelector('#elem_352_2');
+			elem_352_2.addEventListener('blur', function () {
+				alert(Number(elem_352_2.value) ** 2);
+			});
+		</script>
+
+		<section id="task_352_3">
+			<h2>352.3</h2>
+			<input id="elem_352_3" value="Текст" />
+		</section>
+
+		<script>
+			// 352.3
+			let elem_352_3 = document.querySelector('#elem_352_3');
+			elem_352_3.addEventListener('focus', function () {
+				elem_352_3.value = '';
+			});
+		</script>
+
+		<section id="task_353_1">
+			<h2>353.1</h2>
+			<div id="elem_353_1" class="content no-gap">Текст</div>
+			<button id="button_353_1" type="button">Показать классы</button>
+		</section>
+
+		<script>
+			// 353.1
+			let button_353_1 = document.querySelector('#button_353_1');
+			let elem_353_1 = document.querySelector('#elem_353_1');
+			button_353_1.addEventListener('click', function () {
+				alert(elem_353_1.className);
+			});
+		</script>
+
+		<section id="task_353_2">
+			<h2>353.2</h2>
+			<div id="elem_353_2">Текст</div>
+			<button id="button_353_2" type="button">Установить класс</button>
+		</section>
+
+		<script>
+			// 353.2
+			let button_353_2 = document.querySelector('#button_353_2');
+			let elem_353_2 = document.querySelector('#elem_353_2');
+			button_353_2.addEventListener('click', function () {
+				elem_353_2.className = 'content';
+			});
+		</script>
+
+		<section id="task_353_3">
+			<h2>353.3</h2>
+			<div id="elem_353_3" class="aaa bbb ccc">Текст</div>
+			<button id="button_353_3" type="button">Получить массив</button>
+		</section>
+
+		<script>
+			// 353.3
+			let button_353_3 = document.querySelector('#button_353_3');
+			let elem_353_3 = document.querySelector('#elem_353_3');
+			button_353_3.addEventListener('click', function () {
+				let classes_353_3 = elem_353_3.className.split(' ');
+				console.log(classes_353_3);
+			});
+		</script>
+
+		<section id="task_354_1">
+			<h2>354.1</h2>
+			<img id="image_354_1" src="Littleprince.jpg" alt="Обложка книги" width="100" />
+		</section>
+
+		<script>
+			// 354.1
+			console.log(document.querySelector('#image_354_1').src);
+		</script>
+
+		<section id="task_355_1">
+			<h2>355.1</h2>
+			<img id="image_355_1" src="Littleprince.jpg" alt="Обложка книги" width="300" height="500" />
+		</section>
+
+		<script>
+			// 355.1
+			// Сохраняем элемент, чтобы не искать его три раза.
+			let image_355_1 = document.querySelector('#image_355_1');
+			console.log(image_355_1.src);
+			console.log(image_355_1.width);
+			console.log(image_355_1.height);
+		</script>
+
+		<section id="task_356_1">
+			<h2>356.1</h2>
+			<input id="elem_356_1" />
+		</section>
+
+		<script>
+			// 356.1
+			let elem_356_1 = document.querySelector('#elem_356_1');
+			elem_356_1.addEventListener('focus', function () {
+				this.value = 1;
+			});
+			elem_356_1.addEventListener('blur', function () {
+				this.value = 2;
+			});
+		</script>
+
+		<section id="task_356_2">
+			<h2>356.2</h2>
+			<input id="button_356_2" type="button" value="1" />
+		</section>
+
+		<script>
+			// 356.2
+			let button_356_2 = document.querySelector('#button_356_2');
+			button_356_2.addEventListener('click', function () {
+				this.value = Number(this.value) + 1;
+			});
+		</script>
+
+		<section id="task_357_1">
+			<h2>357.1</h2>
+			<p>text1</p>
+			<p>text2</p>
+			<p>text3</p>
+			<p>text4</p>
+			<p>text5</p>
+		</section>
+
+		<script>
+			// 357.1
+			let elems_357_1 = document.querySelectorAll('#task_357_1 p');
+			function handle_357_1() {
+				this.textContent += '!';
+			}
+
+			for (let elem_357_1 of elems_357_1) {
+				elem_357_1.addEventListener('click', handle_357_1);
+			}
+		</script>
+
+		<section id="task_357_2">
+			<h2>357.2</h2>
+			<input value="2" />
+			<input value="3" />
+			<input value="4" />
+		</section>
+
+		<script>
+			// 357.2
+			let elems_357_2 = document.querySelectorAll('#task_357_2 input');
+			function handle_357_2() {
+				this.value = Number(this.value) ** 2;
+			}
+
+			for (let elem_357_2 of elems_357_2) {
+				elem_357_2.addEventListener('blur', handle_357_2);
+			}
+		</script>
+
+		<section id="task_358_1">
+			<h2>358.1</h2>
+			<p>1</p>
+			<p>2</p>
+			<p>3</p>
+			<button id="button_358_1" type="button">Заменить текст абзацев</button>
+		</section>
+
+		<script>
+			// 358.1
+			let button_358_1 = document.querySelector('#button_358_1');
+			let elems_358_1 = document.querySelectorAll('#task_358_1 p');
+			button_358_1.addEventListener('click', function () {
+				for (let elem_358_1 of elems_358_1) {
+					elem_358_1.textContent = 'text';
+				}
+			});
+		</script>
+
+		<section id="task_358_2">
+			<h2>358.2</h2>
+			<p>text</p>
+			<p>text</p>
+			<p>text</p>
+			<button id="button_358_2" type="button">Пронумеровать абзацы</button>
+		</section>
+
+		<script>
+			// 358.2
+			let button_358_2 = document.querySelector('#button_358_2');
+			let elems_358_2 = document.querySelectorAll('#task_358_2 p');
+			button_358_2.addEventListener('click', function () {
+				for (let index_358_2 = 0; index_358_2 < elems_358_2.length; index_358_2++) {
+					elems_358_2[index_358_2].textContent += ' ' + (index_358_2 + 1);
+				}
+			});
+		</script>
+
+		<section id="task_358_3">
+			<h2>358.3</h2>
+			<input value="1" />
+			<input value="2" />
+			<input value="3" />
+			<p id="result_358_3"></p>
+			<button id="button_358_3" type="button">Сложить числа</button>
+		</section>
+
+		<script>
+			// 358.3
+			let button_358_3 = document.querySelector('#button_358_3');
+			let elems_358_3 = document.querySelectorAll('#task_358_3 input');
+			let result_358_3 = document.querySelector('#result_358_3');
+			button_358_3.addEventListener('click', function () {
+				let sum_358_3 = 0;
+				for (let elem_358_3 of elems_358_3) {
+					sum_358_3 += Number(elem_358_3.value);
+				}
+				result_358_3.textContent = sum_358_3;
+			});
+		</script>
+
+		<section id="task_359_1">
+			<h2>359.1</h2>
+			<input value="1" />
+			<input value="2" />
+			<input value="3" />
+		</section>
+
+		<script>
+			// 359.1
+			let elems_359_1 = document.querySelectorAll('#task_359_1 input');
+			function handle_359_1() {
+				this.value = Number(this.value) + 1;
+			}
+
+			for (let elem_359_1 of elems_359_1) {
+				elem_359_1.addEventListener('blur', handle_359_1);
+			}
+		</script>
+
+		<section id="task_359_2">
+			<h2>359.2</h2>
+			<p>2</p>
+			<p>3</p>
+			<p>4</p>
+		</section>
+
+		<script>
+			// 359.2
+			let elems_359_2 = document.querySelectorAll('#task_359_2 p');
+			function handle_359_2() {
+				this.textContent = Number(this.textContent) ** 2;
+			}
+
+			for (let elem_359_2 of elems_359_2) {
+				elem_359_2.addEventListener('click', handle_359_2);
+			}
+		</script>
+
+		<section id="task_360_1">
+			<h2>360.1</h2>
+			<div>1</div>
+			<div>2</div>
+			<div>3</div>
+			<div>4</div>
+			<div>5</div>
+		</section>
+
+		<script>
+			// 360.1
+			let elems_360_1 = document.querySelectorAll('#task_360_1 div');
+			for (let elem_360_1 of elems_360_1) {
+				elem_360_1.addEventListener('click', function () {
+					this.textContent++;
+				});
+			}
+		</script>
+
+		<section id="task_361_1">
+			<h2>361.1</h2>
+			<button id="button_361_1" type="button">Добавить адрес один раз</button>
+			<a id="link_361_1" href="https://code.mu/">code.mu</a>
+		</section>
+
+		<script>
+			// 361.1
+			let button_361_1 = document.querySelector('#button_361_1');
+			let link_361_1 = document.querySelector('#link_361_1');
+
+			function handle_361_1() {
+				link_361_1.textContent += ' (' + link_361_1.href + ')';
+				button_361_1.removeEventListener('click', handle_361_1);
+			}
+
+			button_361_1.addEventListener('click', handle_361_1);
+		</script>
+
+		<section id="task_361_2">
+			<h2>361.2</h2>
+			<input id="button_361_2" type="button" value="1" />
+		</section>
+
+		<script>
+			// 361.2
+			let button_361_2 = document.querySelector('#button_361_2');
+
+			function handle_361_2() {
+				this.value = Number(this.value) + 1;
+				if (Number(this.value) === 10) {
+					this.removeEventListener('click', handle_361_2);
+				}
+			}
+
+			button_361_2.addEventListener('click', handle_361_2);
+		</script>
+
+		<section id="task_362_1">
+			<h2>362.1</h2>
+			<p>text1</p>
+			<p>text2</p>
+			<p>text3</p>
+		</section>
+
+		<script>
+			// 362.1
+			let elems_362_1 = document.querySelectorAll('#task_362_1 p');
+			function handle_362_1() {
+				this.textContent += '!';
+				this.removeEventListener('click', handle_362_1);
+			}
+
+			for (let elem_362_1 of elems_362_1) {
+				elem_362_1.addEventListener('click', handle_362_1);
+			}
+		</script>
+
+		<section id="task_363_1">
+			<h2>363.1</h2>
+			<ul>
+				<li>1</li>
+				<li>5</li>
+				<li>9</li>
+			</ul>
+		</section>
+
+		<script>
+			// 363.1
+			let elems_363_1 = document.querySelectorAll('#task_363_1 li');
+			for (let elem_363_1 of elems_363_1) {
+				elem_363_1.addEventListener('click', function () {
+					this.textContent++;
+				});
+			}
+		</script>
+
+		<section id="task_363_2">
+			<h2>363.2</h2>
+			<ul>
+				<li>1</li>
+				<li>5</li>
+				<li>9</li>
+			</ul>
+		</section>
+
+		<script>
+			// 363.2
+			let elems_363_2 = document.querySelectorAll('#task_363_2 li');
+
+			for (let elem_363_2 of elems_363_2) {
+				elem_363_2.addEventListener('click', function func_363_2() {
+					this.textContent++;
+					this.removeEventListener('click', func_363_2);
+				});
+			}
+		</script>
+
+		<section id="task_363_3">
+			<h2>363.3</h2>
+			<ul>
+				<li>1</li>
+				<li>5</li>
+				<li>9</li>
+			</ul>
+		</section>
+
+		<script>
+			// 363.3
+			let elems_363_3 = document.querySelectorAll('#task_363_3 li');
+
+			for (let elem_363_3 of elems_363_3) {
+				elem_363_3.addEventListener('click', function func_363_3() {
+					if (Number(this.textContent) < 10) {
+						this.textContent++;
+					}
+					if (Number(this.textContent) === 10) {
+						this.removeEventListener('click', func_363_3);
+					}
+				});
+			}
+		</script>
+
+		<section id="task_364_1">
+			<h2>364.1</h2>
+			<ul>
+				<li>2000</li>
+				<li>2004</li>
+				<li>2021</li>
+				<li>2022</li>
+				<li>2025</li>
+				<li>2031</li>
+			</ul>
+		</section>
+
+		<script>
+			// 364.1
+			let years_364_1 = document.querySelectorAll('#task_364_1 li');
+
+			function sumDigits_364_1(number_364_1) {
+				let sum_364_1 = 0;
+				for (let digit_364_1 of String(number_364_1)) {
+					sum_364_1 += Number(digit_364_1);
+				}
+				return sum_364_1;
+			}
+
+			let result_364_1 = 0;
+			for (let year_364_1 of years_364_1) {
+				let numberYear_364_1 = Number(year_364_1.textContent);
+				if (sumDigits_364_1(numberYear_364_1) === 6) {
+					result_364_1 += numberYear_364_1;
+				}
+			}
+			console.log(result_364_1);
+		</script>
+
+		<section id="task_365_1">
+			<h2>365.1</h2>
+			<p>1</p>
+			<p>2</p>
+			<p>3</p>
+		</section>
+
+		<script>
+			// 365.1
+			let elems_365_1 = document.querySelectorAll('#task_365_1 p');
+
+			for (let elem_365_1 of elems_365_1) {
+				elem_365_1.textContent += '!';
+			}
+		</script>
+
+		<section id="task_365_2">
+			<h2>365.2</h2>
+			<p>1</p>
+			<p>2</p>
+			<p>3</p>
+		</section>
+
+		<script>
+			// 365.2
+			let elems_365_2 = document.querySelectorAll('#task_365_2 p');
+			for (let elem_365_2 of elems_365_2) {
+				elem_365_2.addEventListener('click', function () {
+					this.textContent = Number(this.textContent) + 1;
+				});
+			}
+		</script>
+
+		<section id="task_365_3">
+			<h2>365.3</h2>
+			<p id="elem_365_3">text</p>
+			<button id="button_365_3" type="button">Жирный текст</button>
+		</section>
+
+		<script>
+			// 365.3
+			let button_365_3 = document.querySelector('#button_365_3');
+			let elem_365_3 = document.querySelector('#elem_365_3');
+			button_365_3.addEventListener('click', function () {
+				elem_365_3.innerHTML = '<b>' + elem_365_3.textContent + '</b>';
+			});
+		</script>
+
+		<section id="task_365_4">
+			<h2>365.4</h2>
+			<p>1</p>
+			<p>2</p>
+			<p>3</p>
+			<button id="button_365_4" type="button">Найти сумму</button>
+		</section>
+
+		<script>
+			// 365.4
+			let button_365_4 = document.querySelector('#button_365_4');
+			let elems_365_4 = document.querySelectorAll('#task_365_4 p');
+			button_365_4.addEventListener('click', function () {
+				let sum_365_4 = 0;
+				for (let elem_365_4 of elems_365_4) {
+					sum_365_4 += Number(elem_365_4.textContent);
+				}
+				console.log(sum_365_4);
+			});
+		</script>
+
+		<section id="task_365_5">
+			<h2>365.5</h2>
+			<p>1</p>
+			<p>2</p>
+			<p>3</p>
+		</section>
+
+		<script>
+			// 365.5
+			let elems_365_5 = document.querySelectorAll('#task_365_5 p');
+			for (let elem_365_5 of elems_365_5) {
+				elem_365_5.addEventListener('click', function () {
+					this.textContent += '!';
+				});
+			}
+		</script>
+
+		<section id="task_365_6">
+			<h2>365.6</h2>
+			<p>text1</p>
+			<p>text2</p>
+			<p>text3</p>
+			<button id="button_365_6" type="button">Жирный текст</button>
+		</section>
+
+		<script>
+			// 365.6
+			let button_365_6 = document.querySelector('#button_365_6');
+			let elems_365_6 = document.querySelectorAll('#task_365_6 p');
+			button_365_6.addEventListener('click', function () {
+				for (let elem_365_6 of elems_365_6) {
+					elem_365_6.innerHTML = '<b>' + elem_365_6.textContent + '</b>';
+				}
+			});
+		</script>
+
+		<section id="task_365_7">
+			<h2>365.7</h2>
+			<p>1</p>
+			<p>2</p>
+			<p>3</p>
+			<button id="button_365_7" type="button">Найти сумму</button>
+		</section>
+
+		<script>
+			// 365.7
+			let button_365_7 = document.querySelector('#button_365_7');
+			let elems_365_7 = document.querySelectorAll('#task_365_7 p');
+			button_365_7.addEventListener('click', function () {
+				let sum_365_7 = 0;
+				for (let elem_365_7 of elems_365_7) {
+					sum_365_7 += Number(elem_365_7.textContent);
+				}
+				console.log(sum_365_7);
+			});
+		</script>
+
+		<section id="task_365_8">
+			<h2>365.8</h2>
+			<input value="1" />
+			<input value="2" />
+			<input value="3" />
+			<button id="button_365_8" type="button">Найти сумму</button>
+		</section>
+
+		<script>
+			// 365.8
+			let button_365_8 = document.querySelector('#button_365_8');
+			let elems_365_8 = document.querySelectorAll('#task_365_8 input');
+			button_365_8.addEventListener('click', function () {
+				let sum_365_8 = 0;
+				for (let elem_365_8 of elems_365_8) {
+					sum_365_8 += Number(elem_365_8.value);
+				}
+				console.log(sum_365_8);
+			});
+		</script>
+
+		<section id="task_365_9">
+			<h2>365.9</h2>
+			<input id="inp1_365_9" value="2" />
+			<input id="inp2_365_9" value="3" />
+			<input id="inp3_365_9" />
+			<button id="button_365_9" type="button">Сложить</button>
+		</section>
+
+		<script>
+			// 365.9
+			let button_365_9 = document.querySelector('#button_365_9');
+			let inp1_365_9 = document.querySelector('#inp1_365_9');
+			let inp2_365_9 = document.querySelector('#inp2_365_9');
+			let inp3_365_9 = document.querySelector('#inp3_365_9');
+			button_365_9.addEventListener('click', function () {
+				inp3_365_9.value = Number(inp1_365_9.value) + Number(inp2_365_9.value);
+			});
+		</script>
+
+		<section id="task_365_10">
+			<h2>365.10</h2>
+			<input id="inp1_365_10" value="2" />
+			<input id="inp2_365_10" value="3" />
+			<p id="result_365_10"></p>
+			<button id="button_365_10" type="button">Сложить</button>
+		</section>
+
+		<script>
+			// 365.10
+			let button_365_10 = document.querySelector('#button_365_10');
+			let inp1_365_10 = document.querySelector('#inp1_365_10');
+			let inp2_365_10 = document.querySelector('#inp2_365_10');
+			let result_365_10 = document.querySelector('#result_365_10');
+			button_365_10.addEventListener('click', function () {
+				result_365_10.textContent = Number(inp1_365_10.value) + Number(inp2_365_10.value);
+			});
+		</script>
+
+		<section id="task_365_11">
+			<h2>365.11</h2>
+			<input data-text="text1" />
+			<input data-text="text2" />
+			<input data-text="text3" />
+			<button id="button_365_11" type="button">Проверить текст</button>
+		</section>
+
+		<script>
+			// 365.11
+			let button_365_11 = document.querySelector('#button_365_11');
+			let inputs_365_11 = document.querySelectorAll('#task_365_11 input');
+			button_365_11.addEventListener('click', function () {
+				for (let input_365_11 of inputs_365_11) {
+					if (input_365_11.value === input_365_11.dataset.text) {
+						input_365_11.classList.remove('wrong');
+						input_365_11.classList.add('right');
+					} else {
+						input_365_11.classList.remove('right');
+						input_365_11.classList.add('wrong');
+					}
+				}
+			});
+		</script>
+
+		<section id="task_365_12">
+			<h2>365.12</h2>
+			<input value="" />
+			<input value="" />
+			<input value="" />
+			<button id="button_365_12" type="button">Проверить текст</button>
+		</section>
+
+		<script>
+			// 365.12
+			let button_365_12 = document.querySelector('#button_365_12');
+			let inputs_365_12 = document.querySelectorAll('#task_365_12 input');
+			button_365_12.addEventListener('click', function () {
+				let texts_365_12 = ['text1', 'text2', 'text3'];
+				for (let index_365_12 = 0; index_365_12 < inputs_365_12.length; index_365_12++) {
+					let input_365_12 = inputs_365_12[index_365_12];
+					if (input_365_12.value === texts_365_12[index_365_12]) {
+						input_365_12.classList.remove('wrong');
+						input_365_12.classList.add('right');
+					} else {
+						input_365_12.classList.remove('right');
+						input_365_12.classList.add('wrong');
+					}
+				}
+			});
+		</script>
+
+		<section id="task_365_13">
+			<h2>365.13</h2>
+			<input value="1" />
+			<input value="2" />
+			<input value="3" />
+			<button id="button_365_13" type="button">Найти сумму</button>
+		</section>
+
+		<script>
+			// 365.13
+			let button_365_13 = document.querySelector('#button_365_13');
+			let inputs_365_13 = document.querySelectorAll('#task_365_13 input');
+			button_365_13.addEventListener('click', function () {
+				let sum_365_13 = 0;
+				for (let input_365_13 of inputs_365_13) {
+					sum_365_13 += Number(input_365_13.value);
+				}
+				console.log(sum_365_13);
+			});
+		</script>
+
+		<section id="task_365_14">
+			<h2>365.14</h2>
+			<input id="inp1_365_14" value="2" />
+			<input id="inp2_365_14" value="3" />
+			<input id="inp3_365_14" />
+			<button id="button_365_14" type="button">Сложить</button>
+		</section>
+
+		<script>
+			// 365.14
+			let button_365_14 = document.querySelector('#button_365_14');
+			let inp1_365_14 = document.querySelector('#inp1_365_14');
+			let inp2_365_14 = document.querySelector('#inp2_365_14');
+			let inp3_365_14 = document.querySelector('#inp3_365_14');
+			button_365_14.addEventListener('click', function () {
+				inp3_365_14.value = Number(inp1_365_14.value) + Number(inp2_365_14.value);
+			});
+		</script>
+
+		<section id="task_365_15">
+			<h2>365.15</h2>
+			<input id="elem_365_15" value="123" />
+		</section>
+
+		<script>
+			// 365.15
+			let elem_365_15 = document.querySelector('#elem_365_15');
+			elem_365_15.addEventListener('blur', function () {
+				let digits_365_15 = this.value.split('');
+				let sum_365_15 = 0;
+				for (let digit_365_15 of digits_365_15) {
+					if (digit_365_15 >= '0' && digit_365_15 <= '9') {
+						sum_365_15 += Number(digit_365_15);
+					}
+				}
+				console.log(sum_365_15);
+			});
+		</script>
+
+		<section id="task_366_1">
+			<h2>366.1</h2>
+			<input id="elem_366_1" />
+			<p id="result_366_1">Текст:</p>
+		</section>
+
+		<script>
+			// 366.1
+			let elem_366_1 = document.querySelector('#elem_366_1');
+			let result_366_1 = document.querySelector('#result_366_1');
+			elem_366_1.addEventListener('blur', function () {
+				result_366_1.textContent += ' ' + this.value;
+			});
+		</script>
+
+		<section id="task_366_2">
+			<h2>366.2</h2>
+			<input value="1" />
+			<input value="2" />
+			<input value="3" />
+			<p id="result_366_2"></p>
+			<button id="button_366_2" type="button">Сложить</button>
+		</section>
+
+		<script>
+			// 366.2
+			let button_366_2 = document.querySelector('#button_366_2');
+			let inputs_366_2 = document.querySelectorAll('#task_366_2 input');
+			let result_366_2 = document.querySelector('#result_366_2');
+			button_366_2.addEventListener('click', function () {
+				let sum_366_2 = 0;
+				for (let input_366_2 of inputs_366_2) {
+					sum_366_2 += Number(input_366_2.value);
+				}
+				result_366_2.textContent = sum_366_2;
+			});
+		</script>
+
+		<section id="task_366_3">
+			<h2>366.3</h2>
+			<input id="elem_366_3" value="123" />
+			<p id="result_366_3"></p>
+		</section>
+
+		<script>
+			// 366.3
+			let elem_366_3 = document.querySelector('#elem_366_3');
+			let result_366_3 = document.querySelector('#result_366_3');
+			elem_366_3.addEventListener('blur', function () {
+				let digits_366_3 = this.value.split('');
+				let sum_366_3 = 0;
+				for (let digit_366_3 of digits_366_3) {
+					if (digit_366_3 >= '0' && digit_366_3 <= '9') {
+						sum_366_3 += Number(digit_366_3);
+					}
+				}
+				result_366_3.textContent = sum_366_3;
+			});
+		</script>
+
+		<section id="task_366_4">
+			<h2>366.4</h2>
+			<input id="elem_366_4" value="1,2,3" />
+			<p id="result_366_4"></p>
+		</section>
+
+		<script>
+			// 366.4
+			let elem_366_4 = document.querySelector('#elem_366_4');
+			let result_366_4 = document.querySelector('#result_366_4');
+			elem_366_4.addEventListener('blur', function () {
+				let numbers_366_4 = this.value.split(',');
+				let sum_366_4 = 0;
+				for (let number_366_4 of numbers_366_4) {
+					sum_366_4 += Number(number_366_4);
+				}
+				result_366_4.textContent = sum_366_4 / numbers_366_4.length;
+			});
+		</script>
+
+		<section id="task_366_5">
+			<h2>366.5</h2>
+			<input id="elem_366_5" value="Иванов Иван Иванович" />
+			<input id="part1_366_5" />
+			<input id="part2_366_5" />
+			<input id="part3_366_5" />
+		</section>
+
+		<script>
+			// 366.5
+			let elem_366_5 = document.querySelector('#elem_366_5');
+			let part1_366_5 = document.querySelector('#part1_366_5');
+			let part2_366_5 = document.querySelector('#part2_366_5');
+			let part3_366_5 = document.querySelector('#part3_366_5');
+			elem_366_5.addEventListener('blur', function () {
+				let parts_366_5 = this.value.trim().split(/\s+/);
+				part1_366_5.value = parts_366_5[0] || '';
+				part2_366_5.value = parts_366_5[1] || '';
+				part3_366_5.value = parts_366_5[2] || '';
+			});
+		</script>
+
+		<section id="task_366_6">
+			<h2>366.6</h2>
+			<input id="elem_366_6" value="иванов иван иванович" />
+		</section>
+
+		<script>
+			// 366.6
+			let elem_366_6 = document.querySelector('#elem_366_6');
+			elem_366_6.addEventListener('blur', function () {
+				let parts_366_6 = this.value.trim().split(/\s+/);
+				for (let index_366_6 = 0; index_366_6 < parts_366_6.length; index_366_6++) {
+					let word_366_6 = parts_366_6[index_366_6];
+					parts_366_6[index_366_6] = word_366_6.slice(0, 1).toUpperCase() + word_366_6.slice(1);
+				}
+				this.value = parts_366_6.join(' ');
+			});
+		</script>
+
+		<section id="task_366_7">
+			<h2>366.7</h2>
+			<input id="elem_366_7" value="Сколько здесь слов" />
+			<p id="result_366_7"></p>
+		</section>
+
+		<script>
+			// 366.7
+			let elem_366_7 = document.querySelector('#elem_366_7');
+			let result_366_7 = document.querySelector('#result_366_7');
+			elem_366_7.addEventListener('blur', function () {
+				let text_366_7 = this.value.trim();
+				if (text_366_7 === '') {
+					result_366_7.textContent = 0;
+				} else {
+					result_366_7.textContent = text_366_7.split(/\s+/).length;
+				}
+			});
+		</script>
+
+		<section id="task_366_8">
+			<h2>366.8</h2>
+			<input id="elem_366_8" value="31.12.2016" />
+		</section>
+
+		<script>
+			// 366.8
+			let elem_366_8 = document.querySelector('#elem_366_8');
+			elem_366_8.addEventListener('blur', function () {
+				if (/^\d{2}\.\d{2}\.\d{4}$/.test(this.value)) {
+					this.value = this.value.split('.').reverse().join('-');
+				}
+			});
+		</script>
+
+		<section id="task_366_9">
+			<h2>366.9</h2>
+			<input id="elem_366_9" value="мадам" />
+			<p id="result_366_9"></p>
+			<button id="button_366_9" type="button">Проверить слово</button>
+		</section>
+
+		<script>
+			// 366.9
+			let button_366_9 = document.querySelector('#button_366_9');
+			let elem_366_9 = document.querySelector('#elem_366_9');
+			let result_366_9 = document.querySelector('#result_366_9');
+			button_366_9.addEventListener('click', function () {
+				let word_366_9 = elem_366_9.value.trim().toLowerCase();
+				let reversed_366_9 = word_366_9.split('').reverse().join('');
+				result_366_9.textContent = word_366_9 === reversed_366_9 ? 'Палиндром' : 'Не палиндром';
+			});
+		</script>
+
+		<section id="task_366_10">
+			<h2>366.10</h2>
+			<input id="elem_366_10" value="123" />
+			<p id="result_366_10"></p>
+		</section>
+
+		<script>
+			// 366.10
+			let elem_366_10 = document.querySelector('#elem_366_10');
+			let result_366_10 = document.querySelector('#result_366_10');
+			elem_366_10.addEventListener('blur', function () {
+				result_366_10.textContent = this.value.includes('3') ? 'Есть цифра 3' : 'Цифры 3 нет';
+			});
+		</script>
+
+		<section id="task_366_11">
+			<h2>366.11</h2>
+			<p>text</p>
+			<p>text</p>
+			<p>text</p>
+			<button id="button_366_11" type="button">Пронумеровать абзацы</button>
+		</section>
+
+		<script>
+			// 366.11
+			let button_366_11 = document.querySelector('#button_366_11');
+			let elems_366_11 = document.querySelectorAll('#task_366_11 p');
+			button_366_11.addEventListener('click', function () {
+				for (let index_366_11 = 0; index_366_11 < elems_366_11.length; index_366_11++) {
+					elems_366_11[index_366_11].textContent += ' ' + (index_366_11 + 1);
+				}
+			});
+		</script>
+
+		<section id="task_366_12">
+			<h2>366.12</h2>
+			<a href="http://example.com/">example.com</a>
+			<a href="https://code.mu/">code.mu</a>
+		</section>
+
+		<script>
+			// 366.12
+			let links_366_12 = document.querySelectorAll('#task_366_12 a');
+
+			for (let link_366_12 of links_366_12) {
+				link_366_12.textContent += ' (' + link_366_12.href + ')';
+			}
+		</script>
+
+		<section id="task_366_13">
+			<h2>366.13</h2>
+			<a href="http://example.com/">example.com</a>
+			<a href="https://code.mu/">code.mu</a>
+		</section>
+
+		<script>
+			// 366.13
+			let links_366_13 = document.querySelectorAll('#task_366_13 a');
+
+			for (let link_366_13 of links_366_13) {
+				if (link_366_13.href.startsWith('http://')) {
+					link_366_13.textContent += ' →';
+				}
+			}
+		</script>
+
+		<section id="task_366_14">
+			<h2>366.14</h2>
+			<p>2</p>
+			<p>3</p>
+			<p>4</p>
+		</section>
+
+		<script>
+			// 366.14
+			let elems_366_14 = document.querySelectorAll('#task_366_14 p');
+			for (let elem_366_14 of elems_366_14) {
+				elem_366_14.addEventListener('click', function () {
+					this.textContent = Number(this.textContent) ** 2;
+				});
+			}
+		</script>
+
+		<section id="task_366_15">
+			<h2>366.15</h2>
+			<input id="elem_366_15" value="31.12.2016" />
+			<p id="result_366_15"></p>
+		</section>
+
+		<script>
+			// 366.15
+			let elem_366_15 = document.querySelector('#elem_366_15');
+			let result_366_15 = document.querySelector('#result_366_15');
+			elem_366_15.addEventListener('blur', function () {
+				let parts_366_15 = this.value.split('.');
+				let date_366_15 = new Date(
+					Number(parts_366_15[2]),
+					Number(parts_366_15[1]) - 1,
+					Number(parts_366_15[0])
+				);
+				let days_366_15 = ['воскресенье', 'понедельник', 'вторник', 'среда', 'четверг', 'пятница', 'суббота'];
+				result_366_15.textContent = days_366_15[date_366_15.getDay()] || 'Введите дату в формате ДД.ММ.ГГГГ';
+			});
+		</script>
+
+		<section id="task_366_16">
+			<h2>366.16</h2>
+			<input id="elem_366_16" value="0" />
+			<button id="plus_366_16" type="button">+1</button>
+			<button id="minus_366_16" type="button">−1</button>
+		</section>
+
+		<script>
+			// 366.16
+			let elem_366_16 = document.querySelector('#elem_366_16');
+			let plus_366_16 = document.querySelector('#plus_366_16');
+			let minus_366_16 = document.querySelector('#minus_366_16');
+			plus_366_16.addEventListener('click', function () {
+				elem_366_16.value = Math.max(0, Number(elem_366_16.value) + 1);
+			});
+			minus_366_16.addEventListener('click', function () {
+				elem_366_16.value = Math.max(0, Number(elem_366_16.value) - 1);
+			});
+		</script>
+
+		<section id="task_366_17">
+			<h2>366.17</h2>
+			<input id="elem_366_17" value="0" readonly />
+			<p>text1</p>
+			<p>text2</p>
+			<p>text3</p>
+		</section>
+
+		<script>
+			// 366.17
+			let elem_366_17 = document.querySelector('#elem_366_17');
+			let items_366_17 = document.querySelectorAll('#task_366_17 p');
+			for (let item_366_17 of items_366_17) {
+				item_366_17.addEventListener('click', function () {
+					elem_366_17.value = Number(elem_366_17.value) + 1;
+				});
+			}
+		</script>
+
+		<section id="task_366_18">
+			<h2>366.18</h2>
+			<div>Первый длинный текст</div>
+			<div>Второй длинный текст</div>
+		</section>
+
+		<script>
+			// 366.18
+			let elems_366_18 = document.querySelectorAll('#task_366_18 div');
+
+			for (let elem_366_18 of elems_366_18) {
+				if (elem_366_18.textContent.length > 10) {
+					elem_366_18.textContent = elem_366_18.textContent.slice(0, 10) + '...';
+				}
+			}
+		</script>
+
+		<section id="task_366_19">
+			<h2>366.19</h2>
+			<input id="elem_366_19" />
+			<button id="button_366_19" type="button">Сгенерировать строку</button>
+		</section>
+
+		<script>
+			// 366.19
+			let button_366_19 = document.querySelector('#button_366_19');
+			let elem_366_19 = document.querySelector('#elem_366_19');
+			button_366_19.addEventListener('click', function () {
+				let letters_366_19 = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789';
+				let result_366_19 = '';
+				for (let index_366_19 = 0; index_366_19 < 8; index_366_19++) {
+					let random_366_19 = Math.floor(Math.random() * letters_366_19.length);
+					result_366_19 += letters_366_19[random_366_19];
+				}
+				elem_366_19.value = result_366_19;
+			});
+		</script>
+
+		<section id="task_366_20">
+			<h2>366.20</h2>
+			<input id="elem_366_20" value="abcdef" />
+			<button id="button_366_20" type="button">Перемешать строку</button>
+		</section>
+
+		<script>
+			// 366.20
+			let button_366_20 = document.querySelector('#button_366_20');
+			let elem_366_20 = document.querySelector('#elem_366_20');
+			button_366_20.addEventListener('click', function () {
+				let chars_366_20 = elem_366_20.value.split('');
+				for (let index_366_20 = chars_366_20.length - 1; index_366_20 > 0; index_366_20--) {
+					let random_366_20 = Math.floor(Math.random() * (index_366_20 + 1));
+					let temp_366_20 = chars_366_20[index_366_20];
+					chars_366_20[index_366_20] = chars_366_20[random_366_20];
+					chars_366_20[random_366_20] = temp_366_20;
+				}
+				elem_366_20.value = chars_366_20.join('');
+			});
+		</script>
+
+		<section id="task_366_21">
+			<h2>366.21</h2>
+			<input id="elem_366_21" value="68" />
+			<p id="result_366_21"></p>
+			<button id="button_366_21" type="button">Перевести в градусы Цельсия</button>
+		</section>
+
+		<script>
+			// 366.21
+			let button_366_21 = document.querySelector('#button_366_21');
+			let elem_366_21 = document.querySelector('#elem_366_21');
+			let result_366_21 = document.querySelector('#result_366_21');
+			button_366_21.addEventListener('click', function () {
+				result_366_21.textContent = ((Number(elem_366_21.value) - 32) * 5) / 9;
+			});
+		</script>
+
+		<section id="task_366_22">
+			<h2>366.22</h2>
+			<input id="elem_366_22" value="5" />
+			<p id="result_366_22"></p>
+			<button id="button_366_22" type="button">Найти факториал</button>
+		</section>
+
+		<script>
+			// 366.22
+			let button_366_22 = document.querySelector('#button_366_22');
+			let elem_366_22 = document.querySelector('#elem_366_22');
+			let result_366_22 = document.querySelector('#result_366_22');
+			button_366_22.addEventListener('click', function () {
+				let number_366_22 = Number(elem_366_22.value);
+				if (number_366_22 < 0 || !Number.isInteger(number_366_22)) {
+					result_366_22.textContent = 'Введите целое неотрицательное число';
+					return;
+				}
+				if (number_366_22 > 170) {
+					result_366_22.textContent = 'Число слишком большое';
+					return;
+				}
+				let factorial_366_22 = 1;
+				for (let index_366_22 = 2; index_366_22 <= number_366_22; index_366_22++) {
+					factorial_366_22 *= index_366_22;
+				}
+				result_366_22.textContent = factorial_366_22;
+			});
+		</script>
+
+		<section id="task_366_23">
+			<h2>366.23</h2>
+			<input id="coef1_366_23" value="1" />
+			<input id="coef2_366_23" value="-3" />
+			<input id="coef3_366_23" value="2" />
+			<p id="result_366_23"></p>
+			<button id="button_366_23" type="button">Найти корни</button>
+		</section>
+
+		<script>
+			// 366.23
+			let button_366_23 = document.querySelector('#button_366_23');
+			let coef1_366_23 = document.querySelector('#coef1_366_23');
+			let coef2_366_23 = document.querySelector('#coef2_366_23');
+			let coef3_366_23 = document.querySelector('#coef3_366_23');
+			let result_366_23 = document.querySelector('#result_366_23');
+			button_366_23.addEventListener('click', function () {
+				let a_366_23 = Number(coef1_366_23.value);
+				let b_366_23 = Number(coef2_366_23.value);
+				let c_366_23 = Number(coef3_366_23.value);
+
+				if (a_366_23 === 0) {
+					result_366_23.textContent = 'Коэффициент a должен быть отличен от нуля';
+					return;
+				}
+
+				let discriminant_366_23 = b_366_23 ** 2 - 4 * a_366_23 * c_366_23;
+				if (discriminant_366_23 < 0) {
+					result_366_23.textContent = 'Нет действительных корней';
+				} else if (discriminant_366_23 === 0) {
+					result_366_23.textContent = -b_366_23 / (2 * a_366_23);
+				} else {
+					let root1_366_23 = (-b_366_23 + Math.sqrt(discriminant_366_23)) / (2 * a_366_23);
+					let root2_366_23 = (-b_366_23 - Math.sqrt(discriminant_366_23)) / (2 * a_366_23);
+					result_366_23.textContent = root1_366_23 + ', ' + root2_366_23;
+				}
+			});
+		</script>
+	</body>
+</html>

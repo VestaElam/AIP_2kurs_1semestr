@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<title>JavaScript 367-378</title>
+	</head>
+	<body>
+		<section id="task_367_1">
+			<h2>367.1</h2>
+			<input id="elem_367_1" value="text" />
+		</section>
+
+		<script>
+			// 367.1
+			let elem_367_1 = document.querySelector('#elem_367_1');
+			console.log(elem_367_1.getAttribute('value'));
+		</script>
+
+		<section id="task_367_2">
+			<h2>367.2</h2>
+			<input id="elem_367_2" class="www zzz" />
+		</section>
+
+		<script>
+			// 367.2
+			let elem_367_2 = document.querySelector('#elem_367_2');
+			console.log(elem_367_2.getAttribute('class'));
+		</script>
+
+		<section id="task_368_1">
+			<h2>368.1</h2>
+			<input id="elem_368_1" />
+		</section>
+
+		<script>
+			// 368.1
+			let elem_368_1 = document.querySelector('#elem_368_1');
+			elem_368_1.setAttribute('value', 'text');
+		</script>
+
+		<section id="task_368_2">
+			<h2>368.2</h2>
+			<input id="elem_368_2" />
+		</section>
+
+		<script>
+			// 368.2
+			let elem_368_2 = document.querySelector('#elem_368_2');
+			elem_368_2.setAttribute('class', 'valid');
+		</script>
+
+		<section id="task_369_1">
+			<h2>369.1</h2>
+			<input id="elem_369_1" value="text" />
+		</section>
+
+		<script>
+			// 369.1
+			let elem_369_1 = document.querySelector('#elem_369_1');
+			elem_369_1.removeAttribute('value');
+		</script>
+
+		<section id="task_370_1">
+			<h2>370.1</h2>
+			<input id="elem_370_1" value="text" />
+		</section>
+
+		<script>
+			// 370.1
+			let elem_370_1 = document.querySelector('#elem_370_1');
+			console.log(elem_370_1.hasAttribute('value'));
+		</script>
+
+		<section id="task_371_1">
+			<h2>371.1</h2>
+			<div id="elem_371_1" data-text="str">text</div>
+		</section>
+
+		<script>
+			// 371.1
+			let elem_371_1 = document.querySelector('#elem_371_1');
+			elem_371_1.addEventListener('click', function () {
+				this.textContent += ' ' + this.dataset.text;
+			});
+		</script>
+
+		<section id="task_371_2">
+			<h2>371.2</h2>
+			<div data-num="1">text</div>
+			<div data-num="2">text</div>
+			<div data-num="3">text</div>
+			<div data-num="4">text</div>
+			<div data-num="5">text</div>
+		</section>
+
+		<script>
+			// 371.2
+			let elems_371_2 = document.querySelectorAll('#task_371_2 [data-num]');
+			for (let elem_371_2 of elems_371_2) {
+				elem_371_2.addEventListener('click', function () {
+					this.textContent += ' ' + this.dataset.num;
+				});
+			}
+		</script>
+
+		<section id="task_371_3">
+			<h2>371.3</h2>
+			<button id="button_371_3" data-clicks="0">Нажми</button>
+			<button id="result_371_3">Показать число нажатий</button>
+		</section>
+
+		<script>
+			// 371.3
+			let button_371_3 = document.querySelector('#button_371_3');
+			let result_371_3 = document.querySelector('#result_371_3');
+
+			button_371_3.addEventListener('click', function () {
+				this.dataset.clicks = Number(this.dataset.clicks) + 1;
+			});
+
+			result_371_3.addEventListener('click', function () {
+				alert(button_371_3.dataset.clicks);
+			});
+		</script>
+
+		<section id="task_371_4">
+			<h2>371.4</h2>
+			<input id="elem_371_4" data-length="5" />
+		</section>
+
+		<script>
+			// 371.4
+			let elem_371_4 = document.querySelector('#elem_371_4');
+			elem_371_4.addEventListener('blur', function () {
+				if (this.value.length !== Number(this.dataset.length)) {
+					alert('Введи ровно ' + this.dataset.length + ' символов');
+				}
+			});
+		</script>
+
+		<section id="task_371_5">
+			<h2>371.5</h2>
+			<input id="elem_371_5" data-min="5" data-max="10" />
+		</section>
+
+		<script>
+			// 371.5
+			let elem_371_5 = document.querySelector('#elem_371_5');
+			elem_371_5.addEventListener('blur', function () {
+				let length_371_5 = this.value.length;
+				if (length_371_5 < Number(this.dataset.min) || length_371_5 > Number(this.dataset.max)) {
+					alert('Введи от ' + this.dataset.min + ' до ' + this.dataset.max + ' символов');
+				}
+			});
+		</script>
+
+		<section id="task_372_1">
+			<h2>372.1</h2>
+			<div id="elem_372_1" data-product-price="1000" data-product-amount="5">товар яблоки</div>
+		</section>
+
+		<script>
+			// 372.1
+			let elem_372_1 = document.querySelector('#elem_372_1');
+			elem_372_1.addEventListener('click', function () {
+				let total_372_1 = this.dataset.productPrice * this.dataset.productAmount;
+				this.textContent += ' ' + total_372_1;
+			});
+		</script>
+
+		<section id="task_373_1">
+			<h2>373.1</h2>
+			<p>text1</p>
+			<p>text2</p>
+			<p>text3</p>
+		</section>
+
+		<script>
+			// 373.1
+			let elems_373_1 = document.querySelectorAll('#task_373_1 p');
+			for (let index_373_1 = 0; index_373_1 < elems_373_1.length; index_373_1++) {
+				elems_373_1[index_373_1].setAttribute('data-num', index_373_1 + 1);
+			}
+		</script>
+
+		<section id="task_374_1">
+			<h2>374.1</h2>
+			<p id="elem_374_1" class="www ggg zzz"></p>
+		</section>
+
+		<script>
+			// 374.1
+			let elem_374_1 = document.querySelector('#elem_374_1');
+			console.log(elem_374_1.classList.length);
+		</script>
+
+		<section id="task_374_2">
+			<h2>374.2</h2>
+			<p id="elem_374_2" class="www ggg zzz"></p>
+		</section>
+
+		<script>
+			// 374.2
+			let elem_374_2 = document.querySelector('#elem_374_2');
+			for (let className_374_2 of elem_374_2.classList) {
+				console.log(className_374_2);
+			}
+		</script>
+
+		<section id="task_375_1">
+			<h2>375.1</h2>
+			<p id="elem_375_1" class="www ggg zzz"></p>
+		</section>
+
+		<script>
+			// 375.1
+			let elem_375_1 = document.querySelector('#elem_375_1');
+			elem_375_1.classList.add('xxx');
+		</script>
+
+		<section id="task_376_1">
+			<h2>376.1</h2>
+			<p id="elem_376_1" class="www ggg zzz"></p>
+		</section>
+
+		<script>
+			// 376.1
+			let elem_376_1 = document.querySelector('#elem_376_1');
+			elem_376_1.classList.remove('www', 'zzz');
+		</script>
+
+		<section id="task_377_1">
+			<h2>377.1</h2>
+			<p id="elem_377_1" class="www ggg zzz"></p>
+		</section>
+
+		<script>
+			// 377.1
+			let elem_377_1 = document.querySelector('#elem_377_1');
+			console.log(elem_377_1.classList.contains('ggg'));
+		</script>
+
+		<section id="task_378_1">
+			<h2>378.1</h2>
+			<p id="elem_378_1" class="www ggg">text</p>
+		</section>
+
+		<script>
+			// 378.1
+			let elem_378_1 = document.querySelector('#elem_378_1');
+			elem_378_1.classList.toggle('www');
+			console.log(elem_378_1.className);
+		</script>
+	</body>
+</html>

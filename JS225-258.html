@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>JavaScript 225-258</title>
+	</head>
+	<body>
+		<script>
+		function func_225_1() {
+		    return '!';
+		}
+		
+		console.log(func_225_1);
+		</script>
+		<script>
+		function func_226_1() {
+			return 'Привет!';
+		}
+		</script>
+		<script>
+		function func_226_2() {
+			return 'Привет!';
+		}
+		
+		console.log(func_226_2());
+		</script>
+		<script>
+		function func_226_3() {
+			return 'Привет!';
+		}
+		
+		console.log(func_226_3);
+		</script>
+		<script>
+		function func_226_4() {
+			return 'Привет!';
+		}
+		
+		func_226_4 = 123;
+		console.log(func_226_4);
+		</script>
+		<script>
+		function func1_227_1() {
+		    return 3;
+		}
+		</script>
+		<script>
+		function func1_227_2() {
+		    return 3;
+		}
+		
+		let func2_227_2 = func1_227_2;
+		</script>
+		<script>
+		function func1_227_3() {
+		    return 3;
+		}
+		
+		let func2_227_3 = func1_227_3;
+		console.log(func1_227_3() + func2_227_3());
+		</script>
+		<script>
+		let func1_228_1 = function() {
+		    return 1;
+		};
+		</script>
+		<script>
+		let func2_228_2 = function() {
+		    return 2;
+		};
+		</script>
+		<script>
+		let func1_228_3 = function() {
+		    return 1;
+		};
+		let func2_228_3 = function() {
+		    return 2;
+		};
+		
+		console.log(func1_228_3() + func2_228_3());
+		</script>
+		<script>
+		// Function Declaration.
+		function func_230_1() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Expression.
+		let func_230_2 = function() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		func_231_1();
+		
+		function func_231_1() {
+		    console.log('!');
+		}
+		</script>
+		<script>
+		// До объявления переменной вызов даст ReferenceError.
+		// func();
+		
+		let func_231_2 = function() {
+		    console.log('!');
+		};
+		
+		func_231_2();
+		</script>
+		<script>
+		let func1_232_1 = function() {
+		    console.log('!');
+		};
+		
+		let func2_232_1 = function() {
+		    console.log('!');
+		};
+		
+		function func3_232_1() {
+		    console.log('!');
+		}
+		</script>
+		<script>
+		// Function Declaration.
+		function func_233_1() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Expression.
+		let func_233_2 = function() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Expression.
+		+function() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Expression.
+		!function func_233_4() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Expression.
+		-function func_233_5() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Expression.
+		1 + function func_233_6() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Expression.
+		(function func_233_7() {
+			console.log('!');
+		})
+		</script>
+		<script>
+		// Function Expression.
+		console.log(
+			function() {
+				console.log('!');
+			}
+		);
+		</script>
+		<script>
+		// Function Expression.
+		let test_236_1 = function func_236_1() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Expression.
+		console.log(
+			function func_236_2() {
+				console.log('!');
+			}
+		);
+		</script>
+		<script>
+		// Function Expression.
+		+function func_236_3() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Declaration.
+		function func_236_4() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Expression.
+		-
+		function func_237_1() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Declaration.
+		-1;
+		function func_237_2() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Declaration: перенос строки завершает выражение -1.
+		-1
+		function func_237_3() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Declaration: перенос строки завершает выражение 1.
+		1
+		function func_237_4() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Expression: перед функцией стоит оператор вычитания.
+		-1-
+		function func_237_5() {
+			console.log('!');
+		}
+		</script>
+		<script>
+		// Function Declaration.
+		function func_238_1() {
+			console.log('!');
+		}
+		+1;
+		</script>
+		<script>
+		// Function Declaration.
+		function func_238_2() {
+			console.log('!');
+		} + 1;
+		</script>
+		<script>
+		// Function Expression.
+		+function func_238_3() {
+			console.log('!');
+		} + 1;
+		</script>
+		<script>
+		// Function Expression.
+		+
+		function func_238_4() {
+			console.log('!');
+		} + 1;
+		</script>
+		<script>
+		// Function Declaration.
+		+ 1
+		function func_238_5() {
+			console.log('!');
+		} + 1;
+		</script>
+		<script>
+		// Function Declaration.
+		function func_238_6() {
+			console.log('!');
+		} + console.log('!');
+		</script>
+		<script>
+		let arr_239_1 = [
+		    function() {
+		        return 1;
+		    },
+		    function() {
+		        return 2;
+		    },
+		    function() {
+		        return 3;
+		    }
+		];
+		</script>
+		<script>
+		let arr_239_2 = [
+		    function() {
+		        return 1;
+		    },
+		    function() {
+		        return 2;
+		    },
+		    function() {
+		        return 3;
+		    }
+		];
+		
+		console.log(arr_239_2[2]());
+		</script>
+		<script>
+		let arr_239_3 = [
+		    function() {
+		        return 1;
+		    },
+		    function() {
+		        return 2;
+		    },
+		    function() {
+		        return 3;
+		    }
+		];
+		
+		console.log(arr_239_3[0]() + arr_239_3[1]() + arr_239_3[2]());
+		</script>
+		<script>
+		let arr_239_4 = [
+		    function() {
+		        return 1;
+		    },
+		    function() {
+		        return 2;
+		    },
+		    function() {
+		        return 3;
+		    }
+		];
+		
+		for (let func_239_4 of arr_239_4) {
+			console.log(func_239_4());
+		}
+		</script>
+		<script>
+		let obj_240_1 = {
+		    func1: function() {
+		        return 1;
+		    },
+		    func2: function() {
+		        return 2;
+		    },
+		    func3: function() {
+		        return 3;
+		    }
+		};
+		
+		console.log(obj_240_1.func1() + obj_240_1.func2() + obj_240_1.func3());
+		</script>
+		<script>
+		let obj_240_2 = {
+		    func1: function() {
+		        return 1;
+		    },
+		    func2: function() {
+		        return 2;
+		    },
+		    func3: function() {
+		        return 3;
+		    }
+		};
+		
+		for (let key_240_2 in obj_240_2) {
+			console.log(obj_240_2[key_240_2]());
+		}
+		</script>
+		<script>
+		let obj_241_1 = {
+		    sum: function(arr1_241_1) {
+		        let sum1_241_1 = 0;
+		        for (let elem1_241_1 of arr1_241_1) {
+		            sum1_241_1 += elem1_241_1;
+		        }
+		        return sum1_241_1;
+		    },
+		    squareSum: function(arr2_241_1) {
+		        let sum2_241_1 = 0;
+		        for (let elem2_241_1 of arr2_241_1) {
+		            sum2_241_1 += elem2_241_1 ** 2;
+		        }
+		        return sum2_241_1;
+		    },
+		    cubeSum: function(arr3_241_1) {
+		        let sum3_241_1 = 0;
+		        for (let elem3_241_1 of arr3_241_1) {
+		            sum3_241_1 += elem3_241_1 ** 3;
+		        }
+		        return sum3_241_1;
+		    }
+		};
+		
+		console.log(obj_241_1.sum([1, 2, 3]));
+		console.log(obj_241_1.squareSum([1, 2, 3]));
+		console.log(obj_241_1.cubeSum([1, 2, 3]));
+		</script>
+		<script>
+		function test_242_1(func1_242_1, func2_242_1, func3_242_1) {
+		    console.log(func1_242_1() + func2_242_1() + func3_242_1());
+		}
+		
+		test_242_1(
+		    function() { return 1; },
+		    function() { return 2; },
+		    function() { return 3; }
+		);
+		</script>
+		<script>
+		function test_243_1(first_243_1, second_243_1, third_243_1) {
+		    return first_243_1() + second_243_1() + third_243_1();
+		}
+		</script>
+		<script>
+		function test_243_2(first_243_2, second_243_2, third_243_2) {
+		    return first_243_2() + second_243_2() + third_243_2();
+		}
+		
+		function func1_243_2() {
+		    return 1;
+		}
+		function func2_243_2() {
+		    return 2;
+		}
+		function func3_243_2() {
+		    return 3;
+		}
+		
+		console.log(test_243_2(func1_243_2, func2_243_2, func3_243_2));
+		</script>
+		<script>
+		function test_243_3(first_243_3, second_243_3, third_243_3) {
+		    return first_243_3() + second_243_3() + third_243_3();
+		}
+		
+		let func1_243_3 = function() {
+		    return 1;
+		};
+		let func2_243_3 = function() {
+		    return 2;
+		};
+		let func3_243_3 = function() {
+		    return 3;
+		};
+		
+		console.log(test_243_3(func1_243_3, func2_243_3, func3_243_3));
+		</script>
+		<script>
+		function test_244_1(callback_244_1) {
+			console.log(callback_244_1(3));
+		}
+		
+		test_244_1(function(num_244_1) {
+		    return num_244_1 ** 3;
+		});
+		</script>
+		<script>
+		function test_244_2(callback_244_2) {
+			console.log(callback_244_2(3));
+		}
+		
+		function func_244_2(num_244_2) {
+		    return num_244_2 ** 3;
+		}
+		
+		test_244_2(func_244_2);
+		</script>
+		<script>
+		function test_244_3(callback_244_3) {
+			console.log(callback_244_3(3));
+		}
+		
+		let func_244_3 = function(num_244_3) {
+		    return num_244_3 ** 3;
+		};
+		
+		test_244_3(func_244_3);
+		</script>
+		<script>
+		function test_244_4(callback_244_4) {
+		    console.log(callback_244_4(2, 3));
+		}
+		
+		let func_244_4 = function(num1_244_4, num2_244_4) {
+		    return num1_244_4 + num2_244_4;
+		};
+		
+		test_244_4(func_244_4);
+		</script>
+		<script>
+		function test_245_1(num_245_1, func1_245_1, func2_245_1) {
+		    return func1_245_1(num_245_1) + func2_245_1(num_245_1);
+		}
+		
+		console.log(test_245_1(3, function(first_245_1) {
+		    return first_245_1 ** 2;
+		}, function(second_245_1) {
+		    return second_245_1 ** 3;
+		}));
+		</script>
+		<script>
+		function test_246_1(arr_246_1, callback_246_1) {
+		    for (let i_246_1 = 0; i_246_1 < arr_246_1.length; i_246_1++) {
+		        arr_246_1[i_246_1] = callback_246_1(arr_246_1[i_246_1]);
+		    }
+		    return arr_246_1;
+		}
+		</script>
+		<script>
+		function test_246_2(arr_246_2, callback_246_2) {
+		    for (let i_246_2 = 0; i_246_2 < arr_246_2.length; i_246_2++) {
+		        arr_246_2[i_246_2] = callback_246_2(arr_246_2[i_246_2]);
+		    }
+		    return arr_246_2;
+		}
+		
+		let result_246_2 = test_246_2([1, 2, 3], function(num_246_2) {
+		    return num_246_2 ** 3;
+		});
+		
+		console.log(result_246_2);
+		</script>
+		<script>
+		function func_247_1(num1_247_1, num2_247_1) {
+		    function square_247_1(first_247_1) {
+		        return first_247_1 ** 2;
+		    }
+		
+		    function cube_247_1(second_247_1) {
+		        return second_247_1 ** 3;
+		    }
+		
+		    return square_247_1(num1_247_1) + cube_247_1(num2_247_1);
+		}
+		
+		console.log(func_247_1(2, 3));
+		</script>
+		<script>
+		// 1: вложенная функция видит переменную внешней.
+		function test_248_1() {
+			let num_248_1 = 1;
+		
+			function func_248_1() {
+				console.log(num_248_1);
+			}
+		
+			func_248_1();
+		}
+		
+		test_248_1();
+		</script>
+		<script>
+		// Ничего: внутренняя функция не вызвана.
+		function test_248_2() {
+			let num_248_2 = 1;
+		
+			function func_248_2() {
+				console.log(num_248_2);
+			}
+		}
+		
+		test_248_2();
+		</script>
+		<script>
+		// Ничего: внешняя функция не вызвана.
+		function test_248_3() {
+			let num_248_3 = 1;
+		
+			function func_248_3() {
+				console.log(num_248_3);
+			}
+		
+			func_248_3();
+		}
+		</script>
+		<script>
+		// 1, затем 2: читается текущее значение внешней переменной.
+		function test_248_4() {
+			let num_248_4;
+		
+			function func_248_4() {
+				console.log(num_248_4);
+			}
+		
+			num_248_4 = 1;
+			func_248_4();
+		
+			num_248_4 = 2;
+			func_248_4();
+		}
+		
+		test_248_4();
+		</script>
+		<script>
+		// 3.
+		function test_249_1(num1_249_1, num2_249_1) {
+			function func_249_1() {
+				console.log(num1_249_1 + num2_249_1);
+			}
+		
+			func_249_1();
+		}
+		
+		test_249_1(1, 2);
+		</script>
+		<script>
+		// 4: до вызова внутренней функции num1 изменена на 2.
+		function test_249_2(num1_249_2, num2_249_2) {
+			function func_249_2() {
+				console.log(num1_249_2 + num2_249_2);
+			}
+		
+			num1_249_2 = 2;
+			func_249_2();
+		}
+		
+		test_249_2(1, 2);
+		</script>
+		<script>
+		// 1.
+		function test_250_1(num_250_1) {
+			function func_250_1(localNum_250_1) {
+				console.log(localNum_250_1);
+			}
+		
+			func_250_1(num_250_1);
+		}
+		
+		test_250_1(1);
+		</script>
+		<script>
+		// 2.
+		function test_250_2(num_250_2) {
+			function func_250_2(localNum_250_2) {
+				console.log(localNum_250_2);
+			}
+		
+			func_250_2(num_250_2 + 1);
+		}
+		
+		test_250_2(1);
+		</script>
+		<script>
+		// 1: выводится параметр внешней функции.
+		function test_250_3(num_250_3) {
+			function func_250_3(localNum_250_3) {
+				console.log(num_250_3);
+			}
+		
+			func_250_3(num_250_3 + 1);
+		}
+		
+		test_250_3(1);
+		</script>
+		<script>
+		// 1: изменение localNum не меняет num.
+		function test_250_4(num_250_4) {
+			function func_250_4(localNum_250_4) {
+				localNum_250_4 = 2;
+			}
+		
+			func_250_4(num_250_4);
+			console.log(num_250_4);
+		}
+		
+		test_250_4(1);
+		</script>
+		<script>
+		// ReferenceError: localNum доступна только внутри func.
+		function test_250_5(num_250_5) {
+			function func_250_5(localNum_250_5) {
+				localNum_250_5 = 2;
+			}
+		
+			func_250_5(num_250_5);
+			// console.log(localNum);
+		}
+		
+		test_250_5(1);
+		</script>
+		<script>
+		// 2: внутренняя функция меняет параметр внешней.
+		function test_250_6(num_250_6) {
+			function func_250_6(localNum_250_6) {
+				num_250_6 = 2;
+			}
+		
+			func_250_6(num_250_6);
+			console.log(num_250_6);
+		}
+		
+		test_250_6(1);
+		</script>
+		<script>
+		// 1.
+		function test_251_1(num_251_1) {
+			function func_251_1(num_251_1) {
+				console.log(num_251_1);
+			}
+		
+			func_251_1(num_251_1);
+		}
+		
+		test_251_1(1);
+		</script>
+		<script>
+		// 1: изменяется только параметр внутренней функции.
+		function test_251_2(num_251_2) {
+			function func_251_2(num_251_2) {
+				num_251_2 = 2;
+			}
+		
+			func_251_2(num_251_2);
+			console.log(num_251_2);
+		}
+		
+		test_251_2(1);
+		</script>
+		<script>
+		// 2.
+		function test_251_3(num_251_3) {
+			function func_251_3(num_251_3) {
+				console.log(num_251_3);
+			}
+		
+			num_251_3 = 2;
+			func_251_3(num_251_3);
+		}
+		
+		test_251_3(1);
+		</script>
+		<script>
+		// 1: внешняя переменная изменяется после вывода.
+		function test_251_4(num_251_4) {
+			function func_251_4(num_251_4) {
+				console.log(num_251_4);
+			}
+		
+			func_251_4(num_251_4);
+			num_251_4 = 2;
+		}
+		
+		test_251_4(1);
+		</script>
+		<script>
+		function func1_252_1() {
+		    return function() {
+		        return 1;
+		    };
+		}
+		
+		function func2_252_1() {
+		    return function() {
+		        return 2;
+		    };
+		}
+		
+		console.log(func1_252_1()() + func2_252_1()());
+		</script>
+		<script>
+		function func_253_1() {
+		    return function() {
+		        return function() {
+		            return function() {
+		                return function() {
+		                    return '!';
+		                };
+		            };
+		        };
+		    };
+		}
+		
+		console.log(func_253_1()()()()());
+		</script>
+		<script>
+		function func_254_1(num1_254_1) {
+		    return function(num2_254_1) {
+		        return function(num3_254_1) {
+		            return num1_254_1 + num2_254_1 + num3_254_1;
+		        };
+		    };
+		}
+		
+		console.log(func_254_1(2)(3)(4));
+		</script>
+		<script>
+		function func_254_2(num1_254_2) {
+		    return function(num2_254_2) {
+		        return function(num3_254_2) {
+		            return function(num4_254_2) {
+		                return function() {
+		                    return [num1_254_2, num2_254_2, num3_254_2, num4_254_2];
+		                };
+		            };
+		        };
+		    };
+		}
+		
+		console.log(func_254_2(2)(3)(4)(5)());
+		</script>
+		<script>
+		function each_255_1(arr_255_1, callback_255_1) {
+		    let result_255_1 = [];
+		    for (let elem_255_1 of arr_255_1) {
+		        result_255_1.push(callback_255_1(elem_255_1));
+		    }
+		    return result_255_1;
+		}
+		
+		let numbers_255_1 = each_255_1([1, 2, 3, 4, 5], function(num_255_1) {
+		    return num_255_1 * 2;
+		});
+		
+		console.log(numbers_255_1);
+		</script>
+		<script>
+		function each_255_2(arr_255_2, callback_255_2) {
+		    let result_255_2 = [];
+		    for (let elem_255_2 of arr_255_2) {
+		        result_255_2.push(callback_255_2(elem_255_2));
+		    }
+		    return result_255_2;
+		}
+		
+		let strings_255_2 = each_255_2(['abc', 'def', 'ghi'], function(str_255_2) {
+		    return str_255_2.split('').reverse().join('');
+		});
+		
+		console.log(strings_255_2);
+		</script>
+		<script>
+		function each_255_3(arr_255_3, callback_255_3) {
+		    let result_255_3 = [];
+		    for (let elem_255_3 of arr_255_3) {
+		        result_255_3.push(callback_255_3(elem_255_3));
+		    }
+		    return result_255_3;
+		}
+		
+		let strings_255_3 = each_255_3(['hello', 'world', 'javascript'], function(str_255_3) {
+		    return str_255_3.slice(0, 1).toUpperCase() + str_255_3.slice(1);
+		});
+		
+		console.log(strings_255_3);
+		</script>
+		<script>
+		function each_256_1(arr_256_1, callback_256_1) {
+		    let result_256_1 = [];
+		    for (let elem_256_1 of arr_256_1) {
+		        result_256_1.push(callback_256_1(elem_256_1));
+		    }
+		    return result_256_1;
+		}
+		
+		function cube_256_1(num_256_1) {
+		    return num_256_1 ** 3;
+		}
+		
+		console.log(each_256_1([1, 2, 3, 4, 5], cube_256_1));
+		</script>
+		<script>
+		function filter_258_1(arr_258_1, callback_258_1) {
+		    let res_258_1 = [];
+		    for (let elem_258_1 of arr_258_1) {
+		        if (callback_258_1(elem_258_1) === true) {
+		            res_258_1.push(elem_258_1);
+		        }
+		    }
+		    return res_258_1;
+		}
+		
+		let result_258_1 = filter_258_1([1, 2, 3, 4, 5], num_258_1 => num_258_1 > 0);
+		console.log(result_258_1);
+		</script>
+	</body>
+</html>

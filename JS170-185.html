@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>JavaScript 170-185</title>
+	</head>
+	<body>
+		<script>
+		let arr_170_1 = [
+			['a', 'b', 'c'],
+			['d', 'e', 'f'],
+			['g', 'h', 'i'],
+			['j', 'k', 'l'],
+		];
+		
+		console.log(arr_170_1[3][2]);
+		console.log(arr_170_1[1][1]);
+		console.log(arr_170_1[2][0]);
+		console.log(arr_170_1[0][0]);
+		</script>
+		<script>
+		let arr_170_2 = [[1, 2], [3, 4], [5, 6]];
+		
+		let sum_170_2 = arr_170_2[0][0] + arr_170_2[0][1] + arr_170_2[1][0] + arr_170_2[1][1] + arr_170_2[2][0] + arr_170_2[2][1];
+		console.log(sum_170_2);
+		</script>
+		<script>
+		let arr_171_1 = [
+			[
+				[1, 2],
+				[3, 4],
+			],
+			[
+				[5, 6],
+				[7, 8],
+			],
+		];
+		
+		let sum_171_1 = arr_171_1[0][0][0] + arr_171_1[0][0][1] + arr_171_1[0][1][0] + arr_171_1[0][1][1]
+		    + arr_171_1[1][0][0] + arr_171_1[1][0][1] + arr_171_1[1][1][0] + arr_171_1[1][1][1];
+		console.log(sum_171_1);
+		</script>
+		<script>
+		let arr_172_1 = [[1, 2, 3, [4, 5, [6, 7]]], [8, [9, 10]]];
+		
+		let sum_172_1 = arr_172_1[0][0] + arr_172_1[0][1] + arr_172_1[0][2] + arr_172_1[0][3][0] + arr_172_1[0][3][1]
+		    + arr_172_1[0][3][2][0] + arr_172_1[0][3][2][1] + arr_172_1[1][0] + arr_172_1[1][1][0] + arr_172_1[1][1][1];
+		console.log(sum_172_1);
+		</script>
+		<script>
+		let arr_173_1 = [[1, 2, 3], [4, 5], [6]];
+		
+		let sum_173_1 = 0;
+		
+		for (let sub_173_1 of arr_173_1) {
+		    for (let elem_173_1 of sub_173_1) {
+		        sum_173_1 += elem_173_1;
+		    }
+		}
+		
+		console.log(sum_173_1);
+		</script>
+		<script>
+		let arr_173_2 = [[[1, 2], [3, 4]], [[5, 6], [7, 8]]];
+		
+		let sum_173_2 = 0;
+		
+		for (let sub_173_2 of arr_173_2) {
+		    for (let row_173_2 of sub_173_2) {
+		        for (let elem_173_2 of row_173_2) {
+		            sum_173_2 += elem_173_2;
+		        }
+		    }
+		}
+		
+		console.log(sum_173_2);
+		</script>
+		<script>
+		let arr1_174_1 = [[1, 2, 3], [4, 5], [6]];
+		let sum1_174_1 = 0;
+		
+		for (let i_174_1 = 0; i_174_1 < arr1_174_1.length; i_174_1++) {
+		    for (let j_174_1 = 0; j_174_1 < arr1_174_1[i_174_1].length; j_174_1++) {
+		        sum1_174_1 += arr1_174_1[i_174_1][j_174_1];
+		    }
+		}
+		
+		console.log(sum1_174_1);
+		
+		let arr2_174_1 = [[[1, 2], [3, 4]], [[5, 6], [7, 8]]];
+		let sum2_174_1 = 0;
+		
+		for (let a_174_1 = 0; a_174_1 < arr2_174_1.length; a_174_1++) {
+		    for (let b_174_1 = 0; b_174_1 < arr2_174_1[a_174_1].length; b_174_1++) {
+		        for (let c_174_1 = 0; c_174_1 < arr2_174_1[a_174_1][b_174_1].length; c_174_1++) {
+		            sum2_174_1 += arr2_174_1[a_174_1][b_174_1][c_174_1];
+		        }
+		    }
+		}
+		
+		console.log(sum2_174_1);
+		</script>
+		<script>
+		let arr_175_1 = [];
+		
+		for (let i_175_1 = 0; i_175_1 < 3; i_175_1++) {
+		    arr_175_1[i_175_1] = [];
+		
+		    for (let j_175_1 = 1; j_175_1 <= 5; j_175_1++) {
+		        arr_175_1[i_175_1].push(j_175_1);
+		    }
+		}
+		
+		console.log(arr_175_1);
+		</script>
+		<script>
+		let arr_175_2 = [];
+		
+		for (let i_175_2 = 0; i_175_2 < 3; i_175_2++) {
+		    arr_175_2[i_175_2] = [];
+		
+		    for (let j_175_2 = 0; j_175_2 < 4; j_175_2++) {
+		        arr_175_2[i_175_2].push('x');
+		    }
+		}
+		
+		console.log(arr_175_2);
+		</script>
+		<script>
+		let arr_175_3 = [];
+		
+		for (let i_175_3 = 0; i_175_3 < 3; i_175_3++) {
+		    arr_175_3[i_175_3] = [];
+		
+		    for (let j_175_3 = 0; j_175_3 < 2; j_175_3++) {
+		        arr_175_3[i_175_3][j_175_3] = [];
+		
+		        for (let k_175_3 = 1; k_175_3 <= 5; k_175_3++) {
+		            arr_175_3[i_175_3][j_175_3].push(k_175_3);
+		        }
+		    }
+		}
+		
+		console.log(arr_175_3);
+		</script>
+		<script>
+		let arr_176_1 = [];
+		
+		for (let i_176_1 = 0; i_176_1 < 3; i_176_1++) {
+			arr_176_1[i_176_1] = [];
+			for (let j_176_1 = 1; j_176_1 <= 5; j_176_1++) {
+				arr_176_1[i_176_1].push(j_176_1);
+			}
+		}
+		
+		console.log(arr_176_1);
+		</script>
+		<script>
+		let arr_176_2 = [];
+		
+		for (let i_176_2 = 0; i_176_2 < 3; i_176_2++) {
+			arr_176_2[i_176_2] = [];
+		
+			for (let j_176_2 = 1; j_176_2 <= 5; j_176_2++) {
+				arr_176_2[i_176_2].push(j_176_2);
+			}
+		}
+		
+		console.log(arr_176_2);
+		</script>
+		<script>
+		let arr_176_3 = [];
+		
+		for (let i_176_3 = 0; i_176_3 < 3; i_176_3++) {
+			arr_176_3[i_176_3] = [];
+		
+			for (let j_176_3 = 1; j_176_3 <= 5; j_176_3++) {
+				arr_176_3[i_176_3].push(j_176_3);
+			}
+		}
+		
+		console.log(arr_176_3);
+		</script>
+		<script>
+		let arr_176_4 = [];
+		
+		for (let i_176_4 = 0; i_176_4 < 3; i_176_4++) {
+			arr_176_4[i_176_4] = [];
+		
+			for (let j_176_4 = 1; j_176_4 <= 5; j_176_4++) {
+				arr_176_4[i_176_4].push(j_176_4);
+			}
+		}
+		
+		console.log(arr_176_4);
+		</script>
+		<script>
+		let arr_176_5 = [];
+		
+		for (let i_176_5 = 0; i_176_5 < 3; i_176_5++) {
+			arr_176_5[i_176_5] = [];
+		
+			for (let j_176_5 = 1; j_176_5 <= 5; j_176_5++) {
+				arr_176_5[i_176_5].push(j_176_5);
+			}
+		}
+		
+		console.log(arr_176_5);
+		</script>
+		<script>
+		let arr_176_6 = [];
+		
+		for (let i_176_6 = 0; i_176_6 < 3; i_176_6++) {
+			arr_176_6[i_176_6] = [];
+		
+			for (let j_176_6 = 1; j_176_6 <= 5; j_176_6++) {
+				arr_176_6[i_176_6].push(j_176_6);
+			}
+		}
+		
+		console.log(arr_176_6);
+		</script>
+		<script>
+		let arr_177_1 = [];
+		let k_177_1 = 1;
+		
+		for (let i_177_1 = 0; i_177_1 < 4; i_177_1++) {
+		    arr_177_1[i_177_1] = [];
+		
+		    for (let j_177_1 = 0; j_177_1 < 2; j_177_1++) {
+		        arr_177_1[i_177_1][j_177_1] = k_177_1;
+		        k_177_1++;
+		    }
+		}
+		
+		console.log(arr_177_1);
+		</script>
+		<script>
+		let arr_177_2 = [];
+		let k_177_2 = 2;
+		
+		for (let i_177_2 = 0; i_177_2 < 4; i_177_2++) {
+		    arr_177_2[i_177_2] = [];
+		
+		    for (let j_177_2 = 0; j_177_2 < 3; j_177_2++) {
+		        arr_177_2[i_177_2][j_177_2] = k_177_2;
+		        k_177_2 += 2;
+		    }
+		}
+		
+		console.log(arr_177_2);
+		</script>
+		<script>
+		let arr_177_3 = [];
+		let num_177_3 = 1;
+		
+		for (let i_177_3 = 0; i_177_3 < 2; i_177_3++) {
+		    arr_177_3[i_177_3] = [];
+		
+		    for (let j_177_3 = 0; j_177_3 < 2; j_177_3++) {
+		        arr_177_3[i_177_3][j_177_3] = [];
+		
+		        for (let k_177_3 = 0; k_177_3 < 2; k_177_3++) {
+		            arr_177_3[i_177_3][j_177_3][k_177_3] = num_177_3;
+		            num_177_3++;
+		        }
+		    }
+		}
+		
+		console.log(arr_177_3);
+		</script>
+		<script>
+		let arr_177_4 = [];
+		let k_177_4 = 1;
+		
+		for (let i_177_4 = 0; i_177_4 < 3; i_177_4++) {
+			arr_177_4[i_177_4] = [];
+			
+			for (let j_177_4 = 0; j_177_4 < 3; j_177_4++) {
+				arr_177_4[i_177_4][j_177_4] = k_177_4;
+				k_177_4++;
+			}
+		}
+		
+		console.log(arr_177_4);
+		</script>
+		<script>
+		let arr_177_5 = [];
+		let k_177_5 = 1;
+		
+		for (let i_177_5 = 0; i_177_5 < 3; i_177_5++) {
+			arr_177_5[i_177_5] = [];
+			
+			for (let j_177_5 = 0; j_177_5 < 3; j_177_5++) {
+				arr_177_5[i_177_5][j_177_5] = k_177_5;
+				k_177_5++;
+			}
+		}
+		
+		console.log(arr_177_5);
+		</script>
+		<script>
+		let arr_177_6 = [];
+		let k_177_6 = 1;
+		
+		for (let i_177_6 = 0; i_177_6 < 3; i_177_6++) {
+			arr_177_6[i_177_6] = [];
+			
+			for (let j_177_6 = 0; j_177_6 < 3; j_177_6++) {
+				arr_177_6[i_177_6][j_177_6] = k_177_6;
+				k_177_6++;
+			}
+		}
+		
+		console.log(arr_177_6);
+		</script>
+		<script>
+		let arr_177_7 = [];
+		let k_177_7 = 1;
+		
+		for (let i_177_7 = 0; i_177_7 < 3; i_177_7++) {
+			arr_177_7[i_177_7] = [];
+			
+			for (let j_177_7 = 0; j_177_7 < 3; j_177_7++) {
+				arr_177_7[i_177_7][j_177_7] = k_177_7;
+				k_177_7++;
+			}
+		}
+		
+		console.log(arr_177_7);
+		</script>
+		<script>
+		let arr_177_8 = [];
+		
+		let k_177_8 = 1;
+		
+		for (let i_177_8 = 0; i_177_8 < 3; i_177_8++) {
+			arr_177_8[i_177_8] = [];
+			
+			for (let j_177_8 = 0; j_177_8 < 3; j_177_8++) {
+				arr_177_8[i_177_8][j_177_8] = k_177_8;
+				k_177_8++;
+			}
+		}
+		
+		console.log(arr_177_8);
+		</script>
+		<script>
+		let arr_177_9 = [];
+		
+		let k_177_9 = 1;
+		
+		for (let i_177_9 = 0; i_177_9 < 3; i_177_9++) {
+			arr_177_9[i_177_9] = [];
+			
+			for (let j_177_9 = 0; j_177_9 < 3; j_177_9++) {
+				arr_177_9[i_177_9][j_177_9] = k_177_9;
+				k_177_9++;
+			}
+		}
+		
+		console.log(arr_177_9);
+		</script>
+		<script>
+		let arr_177_10 = [];
+		
+		let k_177_10 = 1;
+		
+		for (let i_177_10 = 0; i_177_10 < 3; i_177_10++) {
+			arr_177_10[i_177_10] = [];
+			
+			for (let j_177_10 = 0; j_177_10 < 3; j_177_10++, k_177_10++) {
+				arr_177_10[i_177_10][j_177_10] = k_177_10;
+			}
+		}
+		
+		console.log(arr_177_10);
+		</script>
+		<script>
+		let arr_177_11 = [];
+		
+		let k_177_11 = 1;
+		
+		for (let i_177_11 = 0; i_177_11 < 3; i_177_11++) {
+			arr_177_11[i_177_11] = [];
+			
+			for (let j_177_11 = 0; j_177_11 < 3; j_177_11++) {
+				arr_177_11[i_177_11][j_177_11] = k_177_11++;
+			}
+		}
+		
+		console.log(arr_177_11);
+		</script>
+		<script>
+		let arr_177_12 = [];
+		let k_177_12 = 1;
+		
+		for (let i_177_12 = 0; i_177_12 < 3; i_177_12++) {
+			arr_177_12[i_177_12] = [];
+			
+			for (let j_177_12 = 0; j_177_12 < 3; j_177_12++) {
+				arr_177_12[i_177_12][j_177_12] = k_177_12;
+				k_177_12++;
+			}
+		}
+		
+		console.log(arr_177_12);
+		</script>
+		<script>
+		let arr_177_13 = [];
+		
+		let k_177_13 = 1;
+		
+		for (let i_177_13 = 0; i_177_13 < 3; i_177_13++) {
+			arr_177_13[i_177_13] = [];
+			
+			for (let j_177_13 = 0; j_177_13 < 3; j_177_13++, k_177_13++) {
+				arr_177_13[i_177_13][j_177_13] = k_177_13;
+			}
+		}
+		
+		console.log(arr_177_13);
+		</script>
+		<script>
+		let obj_178_1 = {
+			key1: {
+				key1: 1,
+				key2: 2,
+				key3: 3,
+			},
+			key2: {
+				key1: 4,
+				key2: 5,
+				key3: 6,
+			},
+			key3: {
+				key1: 7,
+				key2: 8,
+				key3: 9,
+			},
+		};
+		
+		let sum_178_1 = obj_178_1.key1.key1 + obj_178_1.key1.key2 + obj_178_1.key1.key3
+		    + obj_178_1.key2.key1 + obj_178_1.key2.key2 + obj_178_1.key2.key3
+		    + obj_178_1.key3.key1 + obj_178_1.key3.key2 + obj_178_1.key3.key3;
+		console.log(sum_178_1);
+		</script>
+		<script>
+		let obj_178_2 = {
+			1: {
+				1: 'a1',
+				2: 'a2',
+				3: 'a3',
+			},
+			2: {
+				1: 'b1',
+				2: 'b2',
+				3: 'b3',
+			},
+			3: {
+				1: 'c1',
+				2: 'c2',
+				3: 'c3',
+			},
+		};
+		
+		document.write(obj_178_2[2][2] + '<br>');
+		document.write(obj_178_2[3][1] + '<br>');
+		</script>
+		<script>
+		let obj_178_3 = {
+			key1: {
+				a: 1, b: 2, c: {
+					d: 3,
+					e: 4,
+				}, f: 5,
+			},
+			key2: {
+				g: 6, h: 7,
+			},
+		};
+		
+		let sum_178_3 = obj_178_3.key1.a + obj_178_3.key1.b + obj_178_3.key1.c.d + obj_178_3.key1.c.e
+		    + obj_178_3.key1.f + obj_178_3.key2.g + obj_178_3.key2.h;
+		console.log(sum_178_3);
+		</script>
+		<script>
+		let obj_179_1 = {
+			1: {
+				1: 11,
+				2: 12,
+				3: 13,
+			},
+			2: {
+				1: 21,
+				2: 22,
+				3: 23,
+			},
+			3: {
+				1: 24,
+				2: 25,
+				3: 26,
+			},
+		};
+		
+		let sum_179_1 = 0;
+		
+		for (let key_179_1 in obj_179_1) {
+		    for (let subkey_179_1 in obj_179_1[key_179_1]) {
+		        sum_179_1 += obj_179_1[key_179_1][subkey_179_1];
+		    }
+		}
+		
+		console.log(sum_179_1);
+		</script>
+		<script>
+		let obj_179_2 = {
+			1: {
+				1: {
+					1: 111,
+					2: 112,
+					3: 113,
+				},
+				2: {
+					1: 121,
+					2: 122,
+					3: 123,
+				},
+			},
+			2: {
+				1: {
+					1: 211,
+					2: 212,
+					3: 213,
+				},
+				2: {
+					1: 221,
+					2: 222,
+					3: 223,
+				},
+			},
+			3: {
+				1: {
+					1: 311,
+					2: 312,
+					3: 313,
+				},
+				2: {
+					1: 321,
+					2: 322,
+					3: 323,
+				},
+			},
+		};
+		
+		let sum_179_2 = 0;
+		
+		for (let key_179_2 in obj_179_2) {
+		    for (let subkey_179_2 in obj_179_2[key_179_2]) {
+		        for (let innerkey_179_2 in obj_179_2[key_179_2][subkey_179_2]) {
+		            sum_179_2 += obj_179_2[key_179_2][subkey_179_2][innerkey_179_2];
+		        }
+		    }
+		}
+		
+		console.log(sum_179_2);
+		</script>
+		<script>
+		let students_180_1 = {
+			'group1': ['name11', 'name12', 'name13'],
+			'group2': ['name21', 'name22', 'name23'],
+			'group3': ['name31', 'name32', 'name33'],
+		};
+		
+		document.write(students_180_1.group3[0] + '<br>');
+		</script>
+		<script>
+		let data_181_1 = {
+			1: [
+				'data11',
+				'data12',
+				'data13',
+			],
+			2: [
+				'data21',
+				'data22',
+				'data23',
+			],
+			3: [
+				'data31',
+				'data32',
+				'data33',
+			],
+			4: [
+				'data41',
+				'data42',
+				'data43',
+			],
+		};
+		
+		for (let key_181_1 in data_181_1) {
+		    for (let elem_181_1 of data_181_1[key_181_1]) {
+		        document.write(elem_181_1 + '<br>');
+		    }
+		}
+		</script>
+		<script>
+		let data_181_2 = [
+			{
+				1: 'data11',
+				2: 'data12',
+				3: 'data13',
+			},
+			{
+				1: 'data21',
+				2: 'data22',
+				3: 'data33',
+			},
+			{
+				1: 'data31',
+				2: 'data32',
+				3: 'data33',
+			},
+		];
+		
+		for (let obj_181_2 of data_181_2) {
+		    for (let key_181_2 in obj_181_2) {
+		        document.write(obj_181_2[key_181_2] + '<br>');
+		    }
+		}
+		</script>
+		<script>
+		let data_181_3 = [
+			{
+				1: [
+					'data111',
+					'data112',
+					'data113',
+				],
+				2: [
+					'data121',
+					'data122',
+					'data123',
+				],
+			},
+			{
+				1: [
+					'data211',
+					'data212',
+					'data213',
+				],
+				2: [
+					'data221',
+					'data222',
+					'data223',
+				],
+			},
+			{
+				1: [
+					'data411',
+					'data412',
+					'data413',
+				],
+				2: [
+					'data421',
+					'data422',
+					'data423',
+				],
+			},
+		];
+		
+		for (let obj_181_3 of data_181_3) {
+		    for (let key_181_3 in obj_181_3) {
+		        for (let elem_181_3 of obj_181_3[key_181_3]) {
+		            document.write(elem_181_3 + '<br>');
+		        }
+		    }
+		}
+		</script>
+		<script>
+		let employees_182_1 = [
+			{
+				name: 'name1',
+				salary: 300,
+			},
+			{
+				name: 'name2',
+				salary: 400,
+			},
+			{
+				name: 'name3',
+				salary: 500,
+			},
+		];
+		
+		for (let employee_182_1 of employees_182_1) {
+		    document.write(employee_182_1.name + ' - ' + employee_182_1.salary + '<br>');
+		}
+		</script>
+		<script>
+		let employees_182_2 = [
+			{
+				name: 'name1',
+				salary: 300,
+			},
+			{
+				name: 'name2',
+				salary: 400,
+			},
+			{
+				name: 'name3',
+				salary: 500,
+			},
+		];
+		
+		let sum_182_2 = 0;
+		
+		for (let employee_182_2 of employees_182_2) {
+		    sum_182_2 += employee_182_2.salary;
+		}
+		
+		document.write(sum_182_2 + '<br>');
+		</script>
+		<script>
+		let employees_182_3 = [
+			{
+				name: 'name1',
+				salary: 300,
+				age: 28,
+			},
+			{
+				name: 'name2',
+				salary: 400,
+				age: 29,
+			},
+			{
+				name: 'name3',
+				salary: 500,
+				age: 30,
+			},
+			{
+				name: 'name4',
+				salary: 600,
+				age: 31,
+			},
+			{
+				name: 'name5',
+				salary: 700,
+				age: 32,
+			},
+		];
+		
+		let sum_182_3 = 0;
+		
+		for (let employee_182_3 of employees_182_3) {
+		    if (employee_182_3.age >= 30) {
+		        sum_182_3 += employee_182_3.salary;
+		    }
+		}
+		
+		document.write(sum_182_3 + '<br>');
+		</script>
+		<script>
+		let affairs_183_1 = {
+			'2018': {
+				11: {
+					29: ['name111', 'name112', 'name113'],
+					30: ['name121', 'name122', 'name123'],
+				},
+				12: {
+					30: ['name211', 'name212', 'name213'],
+					31: ['name221', 'name222', 'name223'],
+				},
+			},
+			'2019': {
+				12: {
+					29: ['name311', 'name312', 'name313'],
+					30: ['name321', 'name322', 'name323'],
+					31: ['name331', 'name332', 'name333'],
+				}
+			},
+		};
+		
+		let year_183_1 = 2018;
+		let month_183_1 = 11;
+		let day_183_1 = 29;
+		
+		for (let affair_183_1 of affairs_183_1[year_183_1][month_183_1][day_183_1]) {
+		    document.write(affair_183_1 + '<br>');
+		}
+		</script>
+		<script>
+		let obj_183_2 = {
+			key1: {
+				key2: '12',
+				key3: '13',
+			},
+			key2: {
+				key4: '24',
+				key5: '25',
+			},
+		}
+		
+		let key1_183_2 = 'key2';
+		let key2_183_2 = 'key4';
+		console.log(obj_183_2[key1_183_2][key2_183_2]);
+		</script>
+		<script>
+		let obj_183_3 = {
+			key1: {
+				key2: '12',
+				key3: '13',
+			},
+			key2: {
+				key4: '24',
+				key5: '25',
+			},
+		}
+		
+		let key1_183_3 = 'key2';
+		let key2_183_3 = 'key4';
+		console.log(obj_183_3[key1_183_3][key2_183_3]);
+		</script>
+		<script>
+		let obj_183_4 = {
+			key1: {
+				key2: '12',
+				key3: '13',
+			},
+			key2: {
+				key4: '24',
+				key5: '25',
+			},
+		}
+		
+		let key1_183_4 = 'key2';
+		let key2_183_4 = 'key4';
+		console.log(obj_183_4[key1_183_4][key2_183_4]);
+		</script>
+		<script>
+		let obj_183_5 = {
+			key1: {
+				key2: '12',
+				key3: '13',
+			},
+			key2: {
+				key4: '24',
+				key5: '25',
+			},
+		}
+		
+		let key1_183_5 = 'key2';
+		console.log(obj_183_5[key1_183_5]['key4']);
+		</script>
+		<script>
+		let employees_184_1 = [
+			{
+				name: 'name1',
+				salary: 300,
+				age: 28,
+			},
+			{
+				name: 'name2',
+				salary: 400,
+				age: 29,
+			},
+			{
+				name: 'name3',
+				salary: 500,
+				age: 30,
+			},
+		];
+		
+		employees_184_1.push({name: 'name4', salary: 600, age: 31});
+		console.log(employees_184_1);
+		</script>
+		<script>
+		let affairs_185_1 = {
+			'2019-12-28': ['data11', 'data12', 'data13'],
+			'2019-12-29': ['data21', 'data22', 'data23'],
+			'2019-12-30': ['data31', 'data32', 'data33'],
+		};
+		</script>
+		<script>
+		let affairs_185_2 = {
+			'2019-12-28': ['data11', 'data12', 'data13'],
+			'2019-12-29': ['data21', 'data22', 'data23'],
+			'2019-12-30': ['data31', 'data32', 'data33'],
+		};
+		
+		affairs_185_2['2019-12-29'].push('data24');
+		console.log(affairs_185_2);
+		</script>
+		<script>
+		let affairs_185_3 = {
+			'2019-12-28': ['data11', 'data12', 'data13'],
+			'2019-12-29': ['data21', 'data22', 'data23'],
+			'2019-12-30': ['data31', 'data32', 'data33'],
+		};
+		
+		affairs_185_3['2019-12-29'].push('data24');
+		affairs_185_3['2019-12-31'] = ['data41', 'data42'];
+		console.log(affairs_185_3);
+		</script>
+		<script>
+		let students_185_4 = {
+			'group1': {
+				'subgroup11': ['student111', 'student112', 'student113'],
+				'subgroup12': ['student121', 'student122', 'student123'],
+			},
+			'group2': {
+				'subgroup21': ['student211', 'student212', 'student213'],
+				'subgroup22': ['student221', 'student222', 'student223'],
+			},
+			'group3': {
+				'subgroup31': ['student311', 'student312', 'student313'],
+				'subgroup32': ['student321', 'student322', 'student323'],
+			},
+		};
+		</script>
+		<script>
+		let students_185_5 = {
+			'group1': {
+				'subgroup11': ['student111', 'student112', 'student113'],
+				'subgroup12': ['student121', 'student122', 'student123'],
+			},
+			'group2': {
+				'subgroup21': ['student211', 'student212', 'student213'],
+				'subgroup22': ['student221', 'student222', 'student223'],
+			},
+			'group3': {
+				'subgroup31': ['student311', 'student312', 'student313'],
+				'subgroup32': ['student321', 'student322', 'student323'],
+			},
+		};
+		
+		students_185_5.group1.subgroup11.push('student114');
+		console.log(students_185_5);
+		</script>
+		<script>
+		let students_185_6 = {
+			'group1': {
+				'subgroup11': ['student111', 'student112', 'student113'],
+				'subgroup12': ['student121', 'student122', 'student123'],
+			},
+			'group2': {
+				'subgroup21': ['student211', 'student212', 'student213'],
+				'subgroup22': ['student221', 'student222', 'student223'],
+			},
+			'group3': {
+				'subgroup31': ['student311', 'student312', 'student313'],
+				'subgroup32': ['student321', 'student322', 'student323'],
+			},
+		};
+		
+		students_185_6.group1.subgroup11.push('student114');
+		students_185_6.group1.subgroup13 = [];
+		console.log(students_185_6);
+		</script>
+		<script>
+		let students_185_7 = {
+			'group1': {
+				'subgroup11': ['student111', 'student112', 'student113'],
+				'subgroup12': ['student121', 'student122', 'student123'],
+			},
+			'group2': {
+				'subgroup21': ['student211', 'student212', 'student213'],
+				'subgroup22': ['student221', 'student222', 'student223'],
+			},
+			'group3': {
+				'subgroup31': ['student311', 'student312', 'student313'],
+				'subgroup32': ['student321', 'student322', 'student323'],
+			},
+		};
+		
+		students_185_7.group1.subgroup11.push('student114');
+		students_185_7.group1.subgroup13 = [];
+		students_185_7.group4 = {};
+		students_185_7.group4.subgroup41 = ['student411', 'student412'];
+		console.log(students_185_7);
+		</script>
+	</body>
+</html>

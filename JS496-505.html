@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>JavaScript 496-505</title></head>
+<body>
+<section id="task_499_1">
+	<h2>499.1</h2>
+	<input id="a_499_1" value="1"><input id="b_499_1" value="2"><input id="c_499_1" value="3"><button id="button_499_1">sum</button>
+</section>
+<script>
+// 499.1
+let module_499_1=(function(){function sum_499_1(){return [a_499_1,b_499_1,c_499_1].reduce((total_499_1,input_499_1)=>total_499_1+Number(input_499_1.value),0);}return{sum:sum_499_1};})();document.querySelector('#button_499_1').onclick=()=>console.log(module_499_1.sum());
+</script>
+
+<section id="task_503_1">
+	<h2>503.1</h2>
+	<p>Модуль экспортирует переменную и две функции через объект window.</p>
+</section>
+<script>
+// 503.1
+;(function(global_503_1){let str_503_1='переменная модуля';function func1_503_1(){alert('функция модуля');}function func2_503_1(){alert('функция модуля');}global_503_1.module_503_1={str:str_503_1,func1:func1_503_1,func2:func2_503_1};})(window);console.log(window.module_503_1.str);
+</script>
+
+<section id="task_504_1">
+	<h2>504.1</h2>
+	<p>Модуль экспортирует объект функций и переменных.</p>
+</section>
+<script>
+// 504.1
+;(function(global_504_1){let str1_504_1='module variable',str2_504_1='module variable';function func1_504_1(){alert('module function');}function func2_504_1(){alert('module function');}function func3_504_1(){alert('module function');}function func4_504_1(){alert('module function');}function func5_504_1(){alert('module function');}global_504_1.module_504_1={str1:str1_504_1,str2:str2_504_1,func1:func1_504_1,func2:func2_504_1,func3:func3_504_1,func4:func4_504_1,func5:func5_504_1};})(window);console.log(window.module_504_1);
+</script>
+
+<section id="task_505_1">
+	<h2>505.1</h2>
+	<p>Библиотека через замыкание.</p>
+</section>
+<script>
+// 505.1
+let lib_505_1=(function(){function sum_505_1(arr_505_1,pow_505_1){return arr_505_1.reduce((res_505_1,elem_505_1)=>res_505_1+elem_505_1**pow_505_1,0);}return{avg1:arr_505_1=>sum_505_1(arr_505_1,1)/arr_505_1.length,avg2:arr_505_1=>sum_505_1(arr_505_1,2)/arr_505_1.length,avg3:arr_505_1=>sum_505_1(arr_505_1,3)/arr_505_1.length};})();console.log(lib_505_1.avg1([1,2,3]));
+</script>
+
+<section id="task_505_2">
+	<h2>505.2</h2>
+	<p>Мини-библиотека методов массивов.</p>
+</section>
+<script>
+// 505.2
+let mini_505_2=(function(){return{first:arr_505_2=>arr_505_2[0],last:arr_505_2=>arr_505_2[arr_505_2.length-1],sum:arr_505_2=>arr_505_2.reduce((a_505_2,b_505_2)=>a_505_2+b_505_2,0),max:arr_505_2=>Math.max(...arr_505_2),min:arr_505_2=>Math.min(...arr_505_2)};})();console.log(mini_505_2.sum([1,2,3]));
+</script>
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<title>JavaScript 298-312</title>
+	</head>
+	<body>
+		<script>
+			// 298.1
+			let [name_298_1, surname_298_1, department_298_1, position_298_1, salary_298_1] = [
+				'John',
+				'Smit',
+				'development',
+				'programmer',
+				2000
+			];
+			console.log(name_298_1, surname_298_1, department_298_1, position_298_1, salary_298_1);
+		</script>
+
+		<script>
+			// 299.1
+			function func_299_1() {
+				return ['John', 'Smit', 'development', 'programmer', 2000];
+			}
+			let [name_299_1, surname_299_1, department_299_1, position_299_1, salary_299_1] = func_299_1();
+			console.log(name_299_1, surname_299_1, department_299_1, position_299_1, salary_299_1);
+		</script>
+
+		<script>
+			// 300.1
+			let [, , department_300_1, position_300_1] = ['John', 'Smit', 'development', 'programmer', 2000];
+			console.log(department_300_1, position_300_1);
+		</script>
+
+		<script>
+			// 302.1
+			let [name_302_1, surname_302_1, ...info_302_1] = ['John', 'Smit', 'development', 'programmer', 2000];
+			console.log(name_302_1, surname_302_1, info_302_1);
+		</script>
+
+		<script>
+			// 303.1
+			let [name_303_1, surname_303_1, department_303_1, position_303_1 = 'trainee'] = [
+				'John',
+				'Smit',
+				'development',
+				'programmer'
+			];
+			console.log(name_303_1, surname_303_1, department_303_1, position_303_1);
+		</script>
+
+		<script>
+			// 304.1
+			function getYear_304_1() {
+				return new Date().getFullYear();
+			}
+
+			function getMonth_304_1() {
+				return new Date().getMonth() + 1;
+			}
+
+			function getDay_304_1() {
+				return new Date().getDate();
+			}
+
+			let arr_304_1 = [];
+			let [year_304_1 = getYear_304_1(), month_304_1 = getMonth_304_1(), day_304_1 = getDay_304_1()] =
+				arr_304_1;
+
+			console.log(year_304_1, month_304_1, day_304_1);
+		</script>
+
+		<script>
+			// 306.1
+			let {
+				color: color_306_1,
+				width: width_306_1,
+				height: height_306_1
+			} = { color: 'red', width: 400, height: 500 };
+			console.log(color_306_1, width_306_1, height_306_1);
+		</script>
+
+		<script>
+			// 307.1
+			let options_307_1 = { color: 'red', width: 400, height: 500 };
+			let { color: c_307_1, width: w_307_1, height: h_307_1 } = options_307_1;
+			console.log(c_307_1, w_307_1, h_307_1);
+		</script>
+
+		<script>
+			// 308.1
+			let {
+				color: color_308_1 = 'black',
+				width: width_308_1,
+				height: height_308_1
+			} = { width: 400, height: 500 };
+			console.log(color_308_1, width_308_1, height_308_1);
+		</script>
+
+		<script>
+			// 309.1
+			let { color: c_309_1 = 'black', width: w_309_1, height: h_309_1 } = { width: 400, height: 500 };
+			console.log(c_309_1, w_309_1, h_309_1);
+		</script>
+
+		<script>
+			// 311.1
+			function func_311_1([name_311_1, surname_311_1, department_311_1, position_311_1, salary_311_1]) {
+				console.log(name_311_1, surname_311_1, department_311_1, position_311_1, salary_311_1);
+			}
+			func_311_1(['John', 'Smit', 'development', 'programmer', 2000]);
+		</script>
+
+		<script>
+			// 311.2
+			function func_311_2([name_311_2, surname_311_2, info_311_2]) {
+				console.log(name_311_2, surname_311_2, info_311_2);
+			}
+			func_311_2(['John', 'Smit', 'development', 'programmer', 2000]);
+		</script>
+
+		<script>
+			// 311.3
+			function func_311_3([name_311_3, surname_311_3, department_311_3, position_311_3 = 'junior']) {
+				console.log(name_311_3, surname_311_3, department_311_3, position_311_3);
+			}
+			func_311_3(['John', 'Smit', 'development']);
+		</script>
+
+		<script>
+			// 311.4
+			function func_311_4(
+				department_311_4,
+				[name_311_4, surname_311_4],
+				[year_311_4, month_311_4, day_311_4]
+			) {
+				console.log(department_311_4, name_311_4, surname_311_4, year_311_4, month_311_4, day_311_4);
+			}
+			func_311_4('development', ['John', 'Smit'], [2018, 12, 31]);
+		</script>
+
+		<script>
+			// 312.1
+			function func_312_1({ color: color_312_1, width: width_312_1, height: height_312_1 }) {
+				console.log(color_312_1, width_312_1, height_312_1);
+			}
+			func_312_1({ color: 'red', width: 400, height: 500 });
+		</script>
+
+		<script>
+			// 312.2
+			function func_312_2({ color: color_312_2 = 'black', width: width_312_2, height: height_312_2 }) {
+				console.log(color_312_2, width_312_2, height_312_2);
+			}
+			func_312_2({ color: 'red', width: 400, height: 500 });
+		</script>
+	</body>
+</html>

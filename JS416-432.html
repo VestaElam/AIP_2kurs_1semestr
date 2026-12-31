@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>JavaScript 416-432</title></head>
+<body>
+<section id="task_416_1">
+	<h2>416.1</h2>
+	<button id="button_416_1">click</button>
+</section>
+<script>
+// 416.1
+document.querySelector('#button_416_1').onclick=event_416_1=>console.log(event_416_1);
+</script>
+
+<section id="task_417_1">
+	<h2>417.1</h2>
+	<p id="result_417_1"></p>
+</section>
+<script>
+// 417.1
+document.addEventListener('mousemove',event_417_1=>document.querySelector('#result_417_1').textContent=event_417_1.clientX+' '+event_417_1.clientY);
+</script>
+
+<section id="task_418_1">
+	<h2>418.1</h2>
+	<button id="elem_418_1">text</button>
+</section>
+<script>
+// 418.1
+let elem_418_1=document.querySelector('#elem_418_1');elem_418_1.onclick=event_418_1=>event_418_1.target.style.color='green';elem_418_1.ondblclick=event_418_1=>event_418_1.target.style.color='red';
+</script>
+
+<section id="task_419_1">
+	<h2>419.1</h2>
+	<ul id="list_419_1"><li>text</li><li>text</li><li>text</li></ul>
+</section>
+<script>
+// 419.1
+document.querySelector('#list_419_1').onclick=event_419_1=>{if(event_419_1.target.tagName==='LI')event_419_1.target.textContent+='!';else console.log('UL');};
+</script>
+
+<section id="task_420_1">
+	<h2>420.1</h2>
+	<input id="input_420_1">
+</section>
+<script>
+// 420.1
+document.querySelector('#input_420_1').onkeydown=event_420_1=>console.log(event_420_1.key,event_420_1.code);
+</script>
+
+<section id="task_420_2">
+	<h2>420.2</h2>
+	<input id="input_420_2">
+</section>
+<script>
+// 420.2
+document.querySelector('#input_420_2').onkeydown=event_420_2=>console.log(event_420_2.key,event_420_2.code);
+</script>
+
+<section id="task_420_3">
+	<h2>420.3</h2>
+	<input id="input_420_3">
+</section>
+<script>
+// 420.3
+document.querySelector('#input_420_3').onkeydown=event_420_3=>console.log(event_420_3.key,event_420_3.code);
+</script>
+
+<section id="task_420_4">
+	<h2>420.4</h2>
+	<input id="input_420_4">
+</section>
+<script>
+// 420.4
+document.querySelector('#input_420_4').onkeydown=event_420_4=>console.log(event_420_4.key,event_420_4.code);
+</script>
+
+<section id="task_420_5">
+	<h2>420.5</h2>
+	<input id="input_420_5">
+</section>
+<script>
+// 420.5
+document.querySelector('#input_420_5').onkeydown=event_420_5=>console.log(event_420_5.key,event_420_5.code);
+</script>
+
+<section id="task_421_1">
+	<h2>421.1</h2>
+	<button id="button_421_1">click</button>
+</section>
+<script>
+// 421.1
+document.querySelector('#button_421_1').onclick=event_421_1=>{if(event_421_1.altKey)event_421_1.target.style.color='red';};
+</script>
+
+<section id="task_421_2">
+	<h2>421.2</h2>
+	<ul id="list_421_2"><li>text</li><li>text</li></ul>
+</section>
+<script>
+// 421.2
+document.querySelector('#list_421_2').onclick=event_421_2=>{if(event_421_2.target.tagName==='LI')event_421_2.target.textContent+=event_421_2.ctrlKey?'1':event_421_2.shiftKey?'2':'';};
+</script>
+
+<section id="task_422_1">
+	<h2>422.1</h2>
+	<a id="link_422_1" href="https://code.mu">link</a>
+</section>
+<script>
+// 422.1
+document.querySelector('#link_422_1').onclick=event_422_1=>{event_422_1.preventDefault();event_422_1.target.textContent+=' '+event_422_1.target.href;};
+</script>
+
+<section id="task_422_2">
+	<h2>422.2</h2>
+	<input id="a_422_2" value="1"><input id="b_422_2" value="2"><p id="result_422_2"></p><a id="link_422_2" href="#">sum</a>
+</section>
+<script>
+// 422.2
+document.querySelector('#link_422_2').onclick=event_422_2=>{event_422_2.preventDefault();document.querySelector('#result_422_2').textContent=Number(document.querySelector('#a_422_2').value)+Number(document.querySelector('#b_422_2').value);};
+</script>
+
+<section id="task_423_1">
+	<h2>423.1</h2>
+	<div id="outer_423_1"><button id="inner_423_1">click</button></div>
+</section>
+<script>
+// 423.1
+document.querySelector('#outer_423_1').onclick=()=>console.log('outer');document.querySelector('#inner_423_1').onclick=()=>console.log('inner');
+</script>
+
+<section id="task_423_2">
+	<h2>423.2</h2>
+	<input id="input_423_2">
+</section>
+<script>
+// 423.2
+document.querySelector('#input_423_2').onfocus=()=>console.log('focus does not bubble like click');
+</script>
+
+<section id="task_424_1">
+	<h2>424.1</h2>
+	<div id="outer_424_1"><ul><li>1</li><li>2</li></ul></div>
+</section>
+<script>
+// 424.1
+document.querySelector('#outer_424_1').onclick=event_424_1=>console.log(event_424_1.target.tagName);
+</script>
+
+<section id="task_424_2">
+	<h2>424.2</h2>
+	<div id="outer_424_2"><ul><li>1</li><li>2</li></ul></div>
+</section>
+<script>
+// 424.2
+document.querySelector('#outer_424_2').onclick=event_424_2=>{if(event_424_2.target.tagName==='LI')event_424_2.target.textContent+='!';else if(event_424_2.target.tagName==='UL')console.log('UL');};
+</script>
+
+<section id="task_428_1">
+	<h2>428.1</h2>
+	<button id="button_428_1">click</button>
+</section>
+<script>
+// 428.1
+document.querySelector('#button_428_1').onclick=event_428_1=>{event_428_1.stopPropagation();console.log('button');};
+</script>
+
+<section id="task_431_1">
+	<h2>431.1</h2>
+	<ul id="list_431_1"><li>1</li><li>2</li></ul><button id="button_431_1">add</button>
+</section>
+<script>
+// 431.1
+let list_431_1=document.querySelector('#list_431_1');list_431_1.onclick=event_431_1=>{if(event_431_1.target.tagName==='LI')event_431_1.target.textContent+='!';};document.querySelector('#button_431_1').onclick=()=>list_431_1.insertAdjacentHTML('beforeend','<li>new</li>');
+</script>
+
+<section id="task_432_1">
+	<h2>432.1</h2>
+	<div id="parent_432_1"><button>click</button></div>
+</section>
+<script>
+// 432.1
+document.querySelector('#parent_432_1').onclick=event_432_1=>{let target_432_1=event_432_1.target;if(target_432_1.matches('button'))target_432_1.textContent+='!';};
+</script>
+</body>
+</html>

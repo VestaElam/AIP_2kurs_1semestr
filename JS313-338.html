@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8" />
+		<title>JavaScript 313-338</title>
+	</head>
+	<body>
+		<script>
+			// 313.1
+			let date_313_1 = new Date();
+			console.log(date_313_1.getDate());
+		</script>
+
+		<script>
+			// 313.2
+			let date_313_2 = new Date();
+			console.log(date_313_2.getMonth() + 1);
+		</script>
+
+		<script>
+			// 313.3
+			let date_313_3 = new Date();
+			console.log(date_313_3.getFullYear());
+		</script>
+
+		<script>
+			// 314.1
+			function addZero_314_1(number_314_1) {
+				return number_314_1 < 10 ? '0' + number_314_1 : number_314_1;
+			}
+			let date_314_1 = new Date();
+			console.log(
+				addZero_314_1(date_314_1.getHours()) +
+					':' +
+					addZero_314_1(date_314_1.getMinutes()) +
+					':' +
+					addZero_314_1(date_314_1.getSeconds()) +
+					' ' +
+					addZero_314_1(date_314_1.getDate()) +
+					'.' +
+					addZero_314_1(date_314_1.getMonth() + 1) +
+					'.' +
+					date_314_1.getFullYear()
+			);
+		</script>
+
+		<script>
+			// 315.1
+			let dateString_315_1 = '2025-03-09';
+			let dateParts_315_1 = dateString_315_1.split('-');
+			console.log(dateParts_315_1[2] + '.' + dateParts_315_1[1] + '.' + dateParts_315_1[0]);
+		</script>
+
+		<script>
+			// 316.1
+			let date_316_1 = new Date();
+			console.log(date_316_1.getDay());
+		</script>
+
+		<script>
+			// 316.2
+			let day_316_2 = new Date().getDay();
+			console.log(day_316_2 === 0 || day_316_2 === 6 ? 'выходной' : 'рабочий');
+		</script>
+
+		<script>
+			// 316.3
+			let days_316_3 = (7 - new Date().getDay()) % 7;
+			console.log(days_316_3);
+		</script>
+
+		<script>
+			// 317.1
+			let months_317_1 = ['янв', 'фев', 'мар', 'апр', 'май', 'июн', 'июл', 'авг', 'сен', 'окт', 'ноя', 'дек'];
+			console.log(months_317_1[new Date().getMonth()]);
+		</script>
+
+		<script>
+			// 318.1
+			// Пример даты рождения. Здесь можно подставить свою дату.
+			let birthday_318_1 = new Date(2005, 4, 15);
+			let days_318_1 = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
+			console.log(days_318_1[birthday_318_1.getDay()]);
+		</script>
+
+		<script>
+			// 319.1
+			console.log(new Date(2025, 0, 1).getTime());
+		</script>
+
+		<script>
+			// 320.1
+			let first_320_1 = new Date(1988, 2, 1).getTime();
+			let second_320_1 = new Date(2000, 0, 10).getTime();
+			console.log(Math.round((second_320_1 - first_320_1) / (1000 * 60 * 60 * 24)));
+		</script>
+
+		<script>
+			// 320.2
+			// Пример даты рождения. Здесь можно подставить свою дату.
+			let birth_320_2 = new Date(2005, 4, 15);
+			let now_320_2 = new Date();
+			let months_320_2 = (now_320_2.getFullYear() - birth_320_2.getFullYear()) * 12;
+			months_320_2 += now_320_2.getMonth() - birth_320_2.getMonth();
+
+			if (now_320_2.getDate() < birth_320_2.getDate()) {
+				months_320_2--;
+			}
+
+			console.log(months_320_2);
+		</script>
+
+		<script>
+			// 321.1
+			let first_321_1 = new Date(2000, 8, 1);
+			let second_321_1 = new Date(2010, 1, 15);
+			console.log(second_321_1 - first_321_1);
+		</script>
+
+		<script>
+			// 321.2
+			let first_321_2 = new Date(2000, 8, 1);
+			let second_321_2 = new Date(2010, 1, 15);
+			console.log(Math.round((second_321_2 - first_321_2) / (1000 * 60 * 60 * 24)));
+		</script>
+
+		<script>
+			// 321.3
+			let first_321_3 = new Date(2000, 8, 1);
+			let second_321_3 = new Date(2010, 1, 15);
+			let months_321_3 = (second_321_3.getFullYear() - first_321_3.getFullYear()) * 12;
+			months_321_3 += second_321_3.getMonth() - first_321_3.getMonth();
+			if (second_321_3.getDate() < first_321_3.getDate()) {
+				months_321_3--;
+			}
+			console.log(months_321_3);
+		</script>
+
+		<script>
+			// 321.4
+			let first_321_4 = new Date(2000, 8, 1);
+			let second_321_4 = new Date(2010, 1, 15);
+			let years_321_4 = second_321_4.getFullYear() - first_321_4.getFullYear();
+			let anniversary_321_4 = new Date(
+				second_321_4.getFullYear(),
+				first_321_4.getMonth(),
+				first_321_4.getDate()
+			);
+			if (second_321_4 < anniversary_321_4) {
+				years_321_4--;
+			}
+			console.log(years_321_4);
+		</script>
+
+		<script>
+			// 322.1
+			// Результат: 07.03.2018.
+			console.log(new Date(2018, 1, 35));
+		</script>
+
+		<script>
+			// 322.2
+			// Результат: 01.04.2019.
+			console.log(new Date(2018, 15, 1));
+		</script>
+
+		<script>
+			// 322.3
+			// Результат: 01.05.2018.
+			console.log(new Date(2018, 3, 31));
+		</script>
+
+		<script>
+			// 322.4
+			// Результат: 03.03.2018.
+			console.log(new Date(2018, 1, 31));
+		</script>
+
+		<script>
+			// 322.5
+			// Результат: 02.02.2019.
+			console.log(new Date(2018, 12, 33));
+		</script>
+
+		<script>
+			// 322.6
+			// Результат: 02.11.2020.
+			console.log(new Date(2018, 33, 33));
+		</script>
+
+		<script>
+			// 322.7
+			// Результат: 31.05.2018.
+			console.log(new Date(2018, 5, 0));
+		</script>
+
+		<script>
+			// 322.8
+			// Результат: 31.12.2017.
+			console.log(new Date(2018, 0, 0));
+		</script>
+
+		<script>
+			// 322.9
+			// Результат: 28.11.2016.
+			console.log(new Date(2018, -12, -33));
+		</script>
+
+		<script>
+			// 322.10
+			// Результат: 01.01.2018 23:01:00.
+			console.log(new Date(2018, 0, 1, 23, 0, 60));
+		</script>
+
+		<script>
+			// 322.11
+			// Результат: 02.01.2018 00:00:00.
+			console.log(new Date(2018, 0, 1, 23, 60, 0));
+		</script>
+
+		<script>
+			// 322.12
+			// Результат: 05.01.2018 05:41:40.
+			console.log(new Date(2018, 0, 1, 100, 100, 100));
+		</script>
+
+		<script>
+			// 323.1
+			function lastDay_323_1(month_323_1, year_323_1) {
+				return new Date(year_323_1, month_323_1, 0).getDate();
+			}
+
+			console.log(lastDay_323_1(2, 2025));
+		</script>
+
+		<script>
+			// 323.2
+			let date_323_2 = new Date(2025, 5, 0);
+			let days_323_2 = ['вс', 'пн', 'вт', 'ср', 'чт', 'пт', 'сб'];
+			console.log(days_323_2[date_323_2.getDay()]);
+		</script>
+
+		<script>
+			// 324.1
+			function isLeap_324_1(year_324_1) {
+				let lastDay_324_1 = new Date(2000, 0, 1);
+				lastDay_324_1.setFullYear(year_324_1, 2, 0);
+				return lastDay_324_1.getDate() === 29;
+			}
+
+			console.log(isLeap_324_1(2024), isLeap_324_1(2025));
+		</script>
+
+		<script>
+			// 325.1
+			function checkDate_325_1(year_325_1, month_325_1, day_325_1) {
+				let date_325_1 = new Date(2000, 0, 1);
+				date_325_1.setFullYear(year_325_1, month_325_1, day_325_1);
+				return (
+					date_325_1.getFullYear() === year_325_1 &&
+					date_325_1.getMonth() === month_325_1 &&
+					date_325_1.getDate() === day_325_1
+				);
+			}
+
+			console.log(checkDate_325_1(2025, 0, 31), checkDate_325_1(2025, 0, 32));
+		</script>
+
+		<script>
+			// 326.1
+			let date_326_1 = new Date(new Date().getFullYear(), 11, 31);
+			console.log(date_326_1.getDay());
+		</script>
+
+		<script>
+			// 327.1
+			// Date корректно переходит через январь. Месяц перед 0 становится декабрем прошлого года.
+		</script>
+
+		<script>
+			// 327.2
+			let now_327_2 = new Date();
+			let lastDay_327_2 = new Date(now_327_2.getFullYear(), now_327_2.getMonth(), 0).getDate();
+			let day_327_2 = Math.min(now_327_2.getDate(), lastDay_327_2);
+			let date_327_2 = new Date(now_327_2.getFullYear(), now_327_2.getMonth() - 1, day_327_2);
+			console.log(date_327_2.getDay());
+		</script>
+
+		<script>
+			// 328.1
+			let date_328_1 = new Date(new Date().getFullYear() + 1, 11, 31);
+			console.log(date_328_1.getDay());
+		</script>
+
+		<script>
+			// 328.2
+			let now_328_2 = new Date();
+			let year_328_2 = now_328_2.getFullYear() + 1;
+			let month_328_2 = now_328_2.getMonth();
+			let lastDay_328_2 = new Date(year_328_2, month_328_2 + 1, 0).getDate();
+			let day_328_2 = Math.min(now_328_2.getDate(), lastDay_328_2);
+			let date_328_2 = new Date(year_328_2, month_328_2, day_328_2);
+			console.log(date_328_2.getDay());
+		</script>
+
+		<script>
+			// 328.3
+			let now_328_3 = new Date();
+			let year_328_3 = now_328_3.getFullYear() - 1;
+			let month_328_3 = now_328_3.getMonth();
+			let lastDay_328_3 = new Date(year_328_3, month_328_3 + 1, 0).getDate();
+			let day_328_3 = Math.min(now_328_3.getDate(), lastDay_328_3);
+			let date_328_3 = new Date(year_328_3, month_328_3, day_328_3);
+			console.log(date_328_3.getDay());
+		</script>
+
+		<script>
+			// 329.1
+			let year_329_1 = new Date().getFullYear();
+			let start_329_1 = new Date(year_329_1, 0, 1);
+			let end_329_1 = new Date(year_329_1, 8, 10);
+			console.log(Math.round((end_329_1 - start_329_1) / (1000 * 60 * 60 * 24)));
+		</script>
+
+		<script>
+			// 329.2
+			let now_329_2 = new Date();
+			let start_329_2 = new Date(now_329_2.getFullYear(), now_329_2.getMonth(), 20);
+			let end_329_2 = new Date(now_329_2.getFullYear(), now_329_2.getMonth() + 1, 10);
+			console.log(Math.round((end_329_2 - start_329_2) / (1000 * 60 * 60 * 24)));
+		</script>
+
+		<script>
+			// 330.1
+			let noon_330_1 = new Date();
+			noon_330_1.setDate(noon_330_1.getDate() - 1);
+			noon_330_1.setHours(12, 0, 0, 0);
+			console.log((new Date() - noon_330_1) / 3600000);
+		</script>
+
+		<script>
+			// 331.1
+			let startDay_331_1 = new Date();
+			startDay_331_1.setHours(0, 0, 0, 0);
+			console.log((new Date() - startDay_331_1) / 3600000);
+		</script>
+
+		<script>
+			// 332.1
+			let now_332_1 = new Date();
+			let midnight_332_1 = new Date(now_332_1.getFullYear(), now_332_1.getMonth(), now_332_1.getDate() + 1);
+			console.log((midnight_332_1 - now_332_1) / (1000 * 60 * 60));
+		</script>
+
+		<script>
+			// 333.1
+			let count_333_1 = 0;
+			let currentYear_333_1 = new Date().getFullYear();
+			for (let year_333_1 = 2000; year_333_1 <= currentYear_333_1; year_333_1++) {
+				let day_333_1 = new Date(year_333_1, 0, 1).getDay();
+				if (day_333_1 === 0 || day_333_1 === 6) {
+					count_333_1++;
+				}
+			}
+			console.log(count_333_1);
+		</script>
+
+		<script>
+			// 334.1
+			let now_334_1 = new Date(),
+				start_334_1 = new Date();
+			start_334_1.setHours(0, 0, 0, 0);
+			console.log(Math.floor((now_334_1 - start_334_1) / 1000));
+		</script>
+
+		<script>
+			// 334.2
+			let now_334_2 = new Date();
+			let midnight_334_2 = new Date(now_334_2.getFullYear(), now_334_2.getMonth(), now_334_2.getDate() + 1);
+			console.log(Math.ceil((midnight_334_2 - now_334_2) / 1000));
+		</script>
+
+		<script>
+			// 334.3
+			let newYear_334_3 = new Date(new Date().getFullYear() + 1, 0, 1);
+			console.log(Math.ceil((newYear_334_3 - new Date()) / 86400000));
+		</script>
+
+		<script>
+			// 334.4
+			let fridays_334_4 = 0,
+				year_334_4 = new Date().getFullYear();
+			for (let month_334_4 = 0; month_334_4 < 12; month_334_4++)
+				if (new Date(year_334_4, month_334_4, 13).getDay() === 5) fridays_334_4++;
+			console.log(fridays_334_4);
+		</script>
+
+		<script>
+			// 334.5
+			let now_334_5 = new Date();
+			let date_334_5 = new Date(now_334_5.getFullYear(), now_334_5.getMonth() - 3, 1);
+			console.log(date_334_5.getFullYear());
+		</script>
+
+		<script>
+			// 334.6
+			let date_334_6 = new Date(new Date().getFullYear(), new Date().getMonth() + 1, 0);
+			console.log(date_334_6.getDay());
+		</script>
+
+		<script>
+			// 334.7
+			console.log(
+				new Date().getFullYear() % 4 === 0 &&
+					(new Date().getFullYear() % 100 !== 0 || new Date().getFullYear() % 400 === 0)
+			);
+		</script>
+
+		<script>
+			// 334.8
+			let year_334_8 = new Date().getFullYear() - 1;
+			while (!(year_334_8 % 400 === 0 || (year_334_8 % 4 === 0 && year_334_8 % 100 !== 0))) year_334_8--;
+			console.log(year_334_8);
+		</script>
+
+		<script>
+			// 334.9
+			let year_334_9 = new Date().getFullYear() + 1;
+			while (!(year_334_9 % 400 === 0 || (year_334_9 % 4 === 0 && year_334_9 % 100 !== 0))) year_334_9++;
+			console.log(year_334_9);
+		</script>
+
+		<script>
+			// 335.1
+			let date1_335_1 = '2020-11-30';
+			let date2_335_1 = '2020-12-01';
+
+			if (date1_335_1 > date2_335_1) {
+				console.log(date1_335_1 + ' позже ' + date2_335_1);
+			} else if (date2_335_1 > date1_335_1) {
+				console.log(date2_335_1 + ' позже ' + date1_335_1);
+			} else {
+				console.log('Даты совпадают');
+			}
+		</script>
+
+		<script>
+			// 336.1
+			let date1_336_1 = '09-21';
+			let date2_336_1 = '09-23';
+
+			if (date1_336_1 > date2_336_1) {
+				console.log(date1_336_1 + ' позже ' + date2_336_1);
+			} else if (date2_336_1 > date1_336_1) {
+				console.log(date2_336_1 + ' позже ' + date1_336_1);
+			} else {
+				console.log('Даты совпадают');
+			}
+		</script>
+
+		<script>
+			// 337.1
+			let date_337_1 = '02-04';
+
+			function getZodiac_337_1(day_337_1) {
+				if (day_337_1 >= '12-22' || day_337_1 <= '01-19') return 'Козерог';
+				if (day_337_1 <= '02-18') return 'Водолей';
+				if (day_337_1 <= '03-20') return 'Рыбы';
+				if (day_337_1 <= '04-19') return 'Овен';
+				if (day_337_1 <= '05-20') return 'Телец';
+				if (day_337_1 <= '06-20') return 'Близнецы';
+				if (day_337_1 <= '07-22') return 'Рак';
+				if (day_337_1 <= '08-22') return 'Лев';
+				if (day_337_1 <= '09-22') return 'Дева';
+				if (day_337_1 <= '10-22') return 'Весы';
+				if (day_337_1 <= '11-21') return 'Скорпион';
+				return 'Стрелец';
+			}
+
+			console.log(getZodiac_337_1(date_337_1));
+		</script>
+
+		<script>
+			// 338.1
+			let now_338_1 = new Date(),
+				noon_338_1 = new Date();
+			noon_338_1.setHours(12, 0, 0, 0);
+			console.log(now_338_1 >= noon_338_1 ? 'полдень уже был' : 'полдень еще не наступил');
+		</script>
+
+		<script>
+			// 338.2
+			let now_338_2 = new Date(),
+				half_338_2 = new Date(now_338_2.getFullYear(), now_338_2.getMonth(), 15);
+			console.log(now_338_2 >= half_338_2 ? 'половина месяца прошла' : 'половина месяца еще не прошла');
+		</script>
+	</body>
+</html>

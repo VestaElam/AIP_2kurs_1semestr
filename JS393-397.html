@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>JavaScript 393-397</title></head>
+<body>
+<section id="task_393_1">
+	<h2>393.1</h2>
+	<div id="node_393_1">txt<b>tag</b>tail</div>
+</section>
+<script>
+// 393.1
+let elem_393_1 = document.querySelector('#node_393_1'); console.log(elem_393_1.lastChild, elem_393_1.lastElementChild);
+</script>
+
+<section id="task_393_2">
+	<h2>393.2</h2>
+	<p><span id="a_393_2">A</span><span id="b_393_2">B</span></p>
+</section>
+<script>
+// 393.2
+let elem_393_2 = document.querySelector('#b_393_2'); console.log(elem_393_2.nextSibling, elem_393_2.nextElementSibling);
+</script>
+
+<section id="task_393_3">
+	<h2>393.3</h2>
+	<p><span id="a_393_3">A</span><span id="b_393_3">B</span></p>
+</section>
+<script>
+// 393.3
+let elem_393_3 = document.querySelector('#b_393_3'); console.log(elem_393_3.previousSibling, elem_393_3.previousElementSibling);
+</script>
+
+<section id="task_394_1">
+	<h2>394.1</h2>
+	<div id="node_394_1">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</section>
+<script>
+// 394.1
+let elem_394_1 = document.querySelector('#node_394_1'); for (let node_394_1 of elem_394_1.childNodes) console.log(node_394_1);
+</script>
+
+<section id="task_395_1">
+	<h2>395.1</h2>
+	<div id="node_395_1">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</section>
+<script>
+// 395.1
+let elem_395_1 = document.querySelector('#node_395_1'); for (let node_395_1 of elem_395_1.childNodes) console.log(node_395_1.nodeName);
+</script>
+
+<section id="task_396_1">
+	<h2>396.1</h2>
+	<div id="node_396_1">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</section>
+<script>
+// 396.1
+let elem_396_1 = document.querySelector('#node_396_1'); for (let node_396_1 of elem_396_1.childNodes) if (node_396_1.nodeType === 1 || node_396_1.nodeType === 3) console.log(node_396_1);
+</script>
+
+<section id="task_397_1">
+	<h2>397.1</h2>
+	<div id="node_397_1">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</section>
+<script>
+// 397.1
+let elem_397_1 = document.querySelector('#node_397_1'); for (let node_397_1 of elem_397_1.childNodes) console.log(node_397_1.textContent);
+</script>
+
+<section id="task_397_2">
+	<h2>397.2</h2>
+	<div id="node_397_2">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</section>
+<script>
+// 397.2
+let elem_397_2 = document.querySelector('#node_397_2'); for (let node_397_2 of elem_397_2.childNodes) if (node_397_2.nodeType === 3 || node_397_2.nodeType === 8) console.log(node_397_2.textContent);
+</script>
+
+<section id="task_397_3">
+	<h2>397.3</h2>
+	<div id="node_397_3">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</section>
+<script>
+// 397.3
+let elem_397_3 = document.querySelector('#node_397_3'); for (let node_397_3 of elem_397_3.childNodes) if (node_397_3.nodeType === 1 || node_397_3.nodeType === 3) console.log(node_397_3.textContent);
+</script>
+
+<section id="task_397_4">
+	<h2>397.4</h2>
+	<div id="node_397_4">txt<b>tag</b><!--com-->txt<b>tag</b><!--com--></div>
+</section>
+<script>
+// 397.4
+let elem_397_4 = document.querySelector('#node_397_4'); for (let node_397_4 of elem_397_4.childNodes) node_397_4.textContent += ' type=' + node_397_4.nodeType;
+</script>
+</body>
+</html>
